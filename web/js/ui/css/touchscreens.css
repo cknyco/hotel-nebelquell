@@ -1,0 +1,168 @@
+/* All other screens for fingers. .touch: a finger is what he plays with, so everything that can be tapped is at least 44 pixels high and wide.
+   html.compact: a telephone. There a rem is larger, and 30 of them instead of 40 fill the height, so every screen is laid out more tightly. */
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; overscroll-behavior: none; }
+html, body, #game { touch-action: none; }           /* no scrolling, no zoom; what may be scrolled says so itself */
+html.compact { --u: max(11.5px, min(100vw / 60, 100vh / 32)); --u: max(11.5px, min(100vw / 60, 100dvh / 32)); font-size: var(--u); }
+.touch { --tap: 44px; --l: env(safe-area-inset-left, 0px); --r: env(safe-area-inset-right, 0px); --t: env(safe-area-inset-top, 0px); --b: env(safe-area-inset-bottom, 0px);
+  -webkit-touch-callout: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; }
+.touch .screen { padding: max(1rem, var(--t)) max(1.4rem, var(--r)) max(1rem, var(--b)) max(1.4rem, var(--l)); }
+.touch :is(.title, .intro, .train, .terrace) { padding: 0; }
+
+/* Keys and controller close a page with the button that opened it; a finger needs a sign for that. */
+.only-touch { display: none; } .touch .only-touch { display: flex; } .touch .bar .clock:has(+ .only-touch) { margin-left: 0; }
+
+/* Targets */
+.touch :is(.sign, .sign.small, .ink-button, .tab, .setting, .log-row, .floor, .key-item, .paper-title, .intro-key, .herb, .hook, button.tea) { min-height: var(--tap); }
+.touch :is(.sign, .intro-key, .ink-button) { min-width: var(--tap); } .touch .sign { align-items: center; }
+.touch .turn { width: max(2.4rem, var(--tap)) !important; height: max(2.4rem, var(--tap)) !important; }
+/* What was tapped does not stay lit as under a mouse; it lights up while the finger is on it. */
+.ui.touch .sign:is(:focus, :hover):not(:active, :disabled) { color: inherit; background: linear-gradient(170deg, #22403b, #13211f 60%); } .ui.touch .sign:active:not(:disabled) { color: var(--ink); background: var(--bone); }
+.ui.touch :is(.ending, .guest-answers, .paper) .sign:is(:focus, :hover):not(:active) { color: var(--bone); }
+.ui.touch :focus, .ui.touch .paper button:focus { outline-color: transparent; } .ui.touch .hook:focus .disc { background: radial-gradient(circle at 35% 30%, #fff, #ddd7c5); } .ui.touch .hook.chosen .disc { background: var(--verdigris); }
+.ui.touch .ink-button:is(:focus, :hover):not(:active, :disabled) { background: transparent; color: inherit; } .ui.touch .turn:hover:not(:active) { background: var(--deep); color: inherit; }
+.ui.touch :is(.setting, .log-row, .paper-title, .tea, .herb):is(:focus, :hover):not(:active) { background-color: transparent; }
+/* Scrolling with a finger, only where there is something to scroll */
+.touch :is(.settings-rows, .paper-list, .reader-sheet, .credits-sheet, .help-steps, .pause-plate, .key-ring, .card, .trunk, .teas, .log-rows) { touch-action: pan-y; overscroll-behavior: contain; }
+.touch .slider input { height: var(--tap); border: 0; touch-action: pan-y; background: linear-gradient(90deg, #4f9c89 var(--fill), #37433f var(--fill)) center / 100% .7rem no-repeat; }
+.touch .slider input::-webkit-slider-thumb { width: 1.5rem; height: 2.1rem; } .touch .slider input::-moz-range-thumb { width: 1.4rem; height: 2rem; }
+.touch .sk-place { min-height: var(--tap); } .touch .tongues button { min-height: var(--tap); min-width: var(--tap); }
+
+/* ---------------------------------------------------------------- telephones */
+.compact .touch :is(.inventory, .storage, .stove, .puzzle, .credits, .pause) { gap: .7rem; } .compact .touch :is(.inventory, .storage, .stove, .puzzle) > * { width: 100%; }
+.compact .touch :is(.settings, .saves, .night, .help, .guestbook) { place-content: stretch center; grid-template-rows: minmax(0, 1fr); }
+
+.compact .touch .title > header { left: max(2.4rem, var(--l) + .6rem); top: 1.7rem; width: 26rem; } .compact .touch .title > header p { margin-top: .2rem; }
+.compact .touch .poster-frame { inset: .6rem; }
+.compact .touch .title-menu { left: max(2.4rem, var(--l) + .6rem); bottom: calc(max(1.2rem, var(--b)) + 2.1rem); width: 33rem; grid-template-columns: 1fr 1fr; gap: .8rem 1rem; }
+.compact .touch .title-menu .sign { gap: .3rem .8rem; padding-inline: 1.5rem; } .compact .touch .title-menu .sign:has(.sign-hint) { grid-column: 1 / -1; }
+.compact .touch .title-foot { left: max(2.4rem, var(--l) + .6rem); bottom: max(1.2rem, var(--b)); }
+.compact .touch .tongues { right: max(2.4rem, var(--r) + .6rem); bottom: max(1.5rem, var(--b)); }
+@media (max-width: 720px) { .compact .touch .tongues { top: 1.7rem; bottom: auto; right: max(1.4rem, var(--r)); } }
+
+.compact .touch .night-plate { width: 100%; max-width: 64rem; align-self: center; padding: 1rem 1.6rem; } .compact .touch .night-page { gap: .7rem; margin-bottom: .7rem; }
+.compact .touch .night-choices { grid-template-columns: repeat(3, 1fr); gap: 1.1rem; margin-block: .7rem; } .compact .touch .night-choices .sign { align-content: start; padding: .7rem 1.3rem .8rem; } .compact .touch .night-choices .sign::before, .compact .touch .night-choices .sign::after { display: none; }
+
+.compact .touch .credits-sheet { width: 100%; } .compact .touch .credits .wordmark { width: 18rem; height: 4.4rem; } .compact .touch .dedication { font-size: 1.9rem; }
+.compact .touch .settings-plate { width: 100%; min-width: min(48rem, 100vw - 6rem); max-height: 100%; height: 100%; padding: .8rem 1.6rem .7rem; } .compact .touch .settings-rows { flex: 1; min-height: 0; margin-block: .4rem; }
+.compact .touch .log { width: 100%; min-width: min(50rem, 100vw - 8rem); max-height: 100%; align-self: center; padding: .9rem 1.6rem .8rem; } .compact .touch .log-rows { margin: .5rem 0; min-height: 0; overflow-y: auto; } .compact .touch .log-row { padding-block: .35rem; align-content: center; } .touch .log footer { display: flex; justify-content: space-between; } .touch .ink-button.quiet { border-color: currentColor; }
+
+.compact .touch .pause { grid-template-columns: 17rem 1fr; gap: 1.6rem; } .compact .touch .pause-menu { gap: .75rem; } .compact .touch .pause-menu h2 { margin-bottom: 0; }
+.compact .touch .pause-plate { max-height: 100%; height: 100%; padding: .9rem 1.4rem; } .compact .touch .controls :is(th, td) { padding-block: .22rem; }
+
+.compact .touch .help { padding-block: .6rem max(.6rem, var(--b)); } .compact .touch .help-plate { width: 100%; min-width: min(60rem, 100vw - 6rem); max-height: 100%; height: 100%; padding: .7rem 1.5rem; gap: .5rem; } .compact .touch .help-steps { flex: 1; min-height: 0; align-content: start; gap: .8rem; }
+
+.compact .touch .reader { gap: .7rem; padding-top: .6rem; } .compact .touch .reader-sheet { flex: 0 1 auto; min-height: 0; max-height: none; width: min(50rem, 100%); } .compact .touch .note { min-height: 0; padding: 1.4rem 2.4rem 1.7rem; font-size: 1.3rem; }
+
+.compact .touch .bar { min-height: 0; gap: 1rem; } .compact .touch .tabs { gap: .7rem; } .compact .touch .goal-line { font-size: 1rem; line-height: 1.2; max-height: 2.4em; overflow: hidden; }
+.compact .touch .rail { padding-top: 0; gap: .4rem; } .compact .touch .rail::before { display: none; }
+.compact .touch :is(.pockets .hook, .storage .rail .hook) { min-height: 0; height: 8.4rem; padding: 0; border-radius: .3rem; background: rgb(236 232 220 / .07); } .compact .touch .hook .disc { position: absolute; left: .2rem; top: .2rem; width: 1.5rem; height: 1.5rem; font-size: .9rem; }
+.compact .touch .hook .tag { margin: 0; height: 100%; padding: .4rem .2rem .3rem; clip-path: none; border-radius: .3rem; } .compact .touch .tag::before, .compact .touch .hook.empty::after { display: none; }
+.compact .touch .tag .icon { width: 3.6rem; height: 3.6rem; } .compact .touch .tag-name { font-size: 1.02rem; line-height: 1.05; } .compact .touch .tag-count { font-size: 1.05rem; }
+.compact .touch .hook.chosen .tag { box-shadow: inset 0 0 0 .22rem #4f9c89; } .compact .touch .hook.held .tag { box-shadow: inset 0 -.35rem 0 #4f9c89; } .compact .touch .hook.held.chosen .tag { box-shadow: inset 0 0 0 .22rem #4f9c89, inset 0 -.45rem 0 #4f9c89; }
+.compact .touch .pockets { gap: .7rem; } .compact .touch .pockets-low { grid-template-columns: 5rem 1fr 15rem; gap: 1rem; } .compact .touch .health .glass { width: 4.4rem; }
+.compact .touch .card { grid-template: 1fr auto / 6rem 1fr; gap: .3rem 1.1rem; padding: .7rem 1.1rem; } .compact .touch .card-picture { height: 6rem; } .compact .touch .card h3 { font-size: 1.4rem; margin-bottom: .1rem; } .compact .touch .card-text { line-height: 1.3; } .compact .touch .card-text > p { margin-bottom: .1rem; }
+.compact .touch .papers { grid-template-columns: 21rem 1fr; gap: 1.1rem; } .compact .touch .paper-title { align-items: center; } .compact .touch .paper-preview .note { padding: 1rem 1.6rem; }
+/* The slate takes the whole height; the two sheets, the signs and the help stand beside it. */
+.compact .touch .map { display: grid; grid-template: auto 1fr auto / 1fr 14rem; gap: .5rem 1rem; } .compact .touch .slate { grid-area: 1 / 1 / -1 / 2; border-width: .25rem; } .compact .touch .sheets { flex-direction: column; gap: .5rem; padding: 0; }
+.compact .touch .sheets .tab { width: 100%; justify-content: flex-start; padding-inline: 1.3rem .7rem; line-height: 1.1; } .compact .touch .sheets .m-key { flex: none; } .compact .touch .sheets .tab::after { display: none; }
+.compact .touch .map-foot { display: contents; } .compact .touch .map .legend { grid-area: 2 / 2; min-height: 0; display: grid; grid-template-columns: 1fr 1fr; align-content: center; gap: .3rem .6rem; font-size: 1rem; line-height: 1.1; white-space: normal; } .compact .touch .map-foot .sign { grid-area: 3 / 2; } .compact .touch .map:lang(de) { grid-template-columns: 1fr 15.8rem; } .compact .touch .map:lang(de) .legend { grid-template-columns: auto auto; gap: .3rem .4rem; } .compact .touch .map:lang(de) .legend li { gap: .3rem; }
+.compact .touch .plan text { font-size: 1.42px; } .compact .touch .plan .m-head { font-size: 1.5px; } .compact .touch .plan .m-stair { font-size: 1.7px; }
+/* A tap on the slate holds it before his eyes, as large as the glass; the next one puts it back. */
+.touch .slate { position: relative; } .touch .slate::after { content: ""; position: absolute; right: 9px; bottom: 9px; width: 13px; height: 13px; border: solid var(--chalk); border-width: 0 2px 2px 0; opacity: .8; } .touch .slate::before { content: ""; position: absolute; left: 9px; top: 9px; width: 13px; height: 13px; border: solid var(--chalk); border-width: 2px 0 0 2px; opacity: .8; }
+.touch .slate.near { position: absolute; z-index: 4; inset: 0; border: 0; border-radius: 0; padding: max(6px, var(--t)) max(6px, var(--r)) max(6px, var(--b)) max(6px, var(--l)); background: #1b2624; } .touch .slate.near::before, .touch .slate.near::after { display: none; } .touch .map:has(.near) > :not(.slate) { visibility: hidden; }
+.compact .touch .trunk { gap: .4rem; padding: .7rem; } .compact .touch .trunk .hook { height: 7.6rem; } :lang(es).compact .touch .trunk .tag { height: 100%; }
+
+.compact .touch .stove { padding-top: .7rem; } .compact .touch .stove-row { grid-template: minmax(0, 1fr) / 17rem 1fr 19rem; gap: 1rem; } .compact .touch :is(.stove .bar, .cups) { flex: none; } .compact .touch .tin { gap: .35rem; padding: .4rem; } .compact .touch .herb { grid-template-columns: 3.8rem 1fr auto; } .compact .touch .hearth { gap: .5rem; }
+.compact .touch .mixture { min-height: 0; padding: .5rem 1rem; } .compact .touch .mixture h3 { font-size: 1.25rem; } .compact .touch .teas { padding: .5rem .8rem; } .compact .touch .tea { padding-block: .25rem; }
+.compact .touch .cups { min-height: 0; padding: .15rem .9rem; } .compact .touch .cup .icon { width: 2rem; height: 2rem; } .compact .touch .hearth .sign { padding-block: .2rem; }
+
+.compact .touch .puzzle { gap: .5rem; padding-top: .6rem; } .compact .touch .puzzle header { min-height: var(--tap); padding-right: 13.5rem; text-align: left; } .compact .touch .puzzle-prompt { margin-top: .1rem; line-height: 1.25; } .compact .touch .puzzle-stage { flex: 1; } .compact .touch .puzzle-remark { min-height: 1.3em; line-height: 1.3; font-size: 1.1rem; }
+.compact .touch .cabinet { gap: .6rem; padding: .5rem; }
+.touch .cabinet .control, .touch .valve-row .control { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; justify-items: center; align-items: center; align-content: center; gap: .3rem .5rem; } .touch .control .control-row { display: contents; }
+.touch .control > .control-name { grid-area: 1 / 1 / auto / -1; } .touch .control > .knob { grid-area: 2 / 2; } .touch .control .turn:first-child { grid-area: 2 / 1; } .touch .control .turn:last-child { grid-area: 2 / 3; } .touch .control .control-value { grid-area: 3 / 1 / auto / -1; }
+.touch .cabinet .knob { width: min(100%, 11rem); } .compact .touch .cabinet .knob { width: min(100%, 100dvh - 2 * var(--tap) - 11.8rem); }
+.touch .valves .control .pips { grid-area: 4 / 1 / auto / -1; } .compact .touch .valves .control { gap: .25rem .2rem; } .compact .touch .valves .control-name { min-height: 0; max-width: 100%; } .compact .touch .valves .control-value { grid-area: 3 / 1 / auto / 3; justify-self: start; } .compact .touch .valves .control .pips { grid-area: 3 / 2 / auto / -1; justify-self: end; }
+.touch .valves .knob { width: min(100%, 8rem); } .compact .touch .valves .knob { width: min(100%, 100dvh - 2 * var(--tap) - 11.8rem); } .compact .touch .valves .pips { gap: .25rem; } .compact .touch .valves .pips i { width: .8rem; }
+.touch .control-value, .touch .pips { position: relative; } .compact .touch .mix .gauge { width: 9rem; } .compact .touch .mix { gap: .25rem; } .compact .touch .valves { grid-template-columns: minmax(0, 1fr) 9.6rem; }
+.compact .touch .bells { gap: .1rem; } .compact .touch .bell-row .control { gap: .1rem; } .compact .touch .bell-button { width: min(100%, (100dvh - 2 * var(--tap) - 12.4rem) * .83); }
+
+/* The sketchbook fills the glass. --u is a rem of a telephone; the Midnight Clock has smaller ones, and the same page lies over it. */
+.compact .touch .inventory.with-book { gap: .5rem; padding-block: .5rem max(.5rem, var(--b)); } .compact .touch .nb-foot { min-height: var(--tap); gap: .8rem; } .compact .touch .nb-foot .sign { padding-inline: 1.3rem; } .compact .touch .nb-book { padding: .4rem .7rem .7rem .2rem; } .compact .touch :is(.nb-under, .nb-leaf) { inset: .4rem .7rem .7rem .2rem; }
+.compact .touch .nb-page { padding: calc(.45 * var(--u)) calc(1.1 * var(--u)) calc(.3 * var(--u)) calc(4.6 * var(--u)); } .compact .touch .nb-page h3 { font-size: calc(1.4 * var(--u) * var(--small-text)); padding-bottom: calc(.25 * var(--u)); } .compact .touch .sk-columns { gap: calc(1.1 * var(--u)); }
+.compact .touch .sk-dedication { gap: .5rem; padding: 0 4rem 0 2rem; } .compact .touch .sk-dedication p { font-size: calc(3.1rem * var(--small-text)); line-height: 1.25; } .compact .touch .sk-dedication .sk-sign { font-size: calc(2.9rem * var(--small-text)); line-height: 1; }
+.compact .touch .nb-evidence .sk-columns { height: calc(100% - 1.7rem); } .compact .touch .sk-foot { height: 1.7rem; font-size: 1.05rem; } .compact .touch .sk-place { gap: .6rem; } .compact .touch .sk-place .sk-picture { width: 4.9rem; height: 4.9rem; } .compact .touch .sk-place p { font-size: calc(1.35rem * var(--small-text)); line-height: 1.08; }
+.compact .touch .sk-option { gap: calc(.55 * var(--u)); } .compact .touch .sk-option .sk-picture { width: calc(2.75 * var(--u)); height: calc(2.75 * var(--u)); } .compact .touch .sk-option b { font-size: calc(1.2 * var(--u) * min(var(--text), 1.05)); line-height: 1.05; } .compact .touch .nb-page .sk-option small { font-size: var(--u); line-height: 1.05; }
+.compact .touch .sk-option.glow::before { inset: calc(.2 * var(--u)) 0 calc(.2 * var(--u)) calc(3.1 * var(--u)); } .compact .touch .sk-option.glow::after { inset: calc(-.1 * var(--u)) calc(-.4 * var(--u)); }
+.compact .touch .nb-slip { grid-template-columns: 1fr 12.5rem; gap: 1.8rem; } .compact .touch .black-slip { padding: 1rem 1.6rem .8rem; border-width: .16rem; font-size: calc(1.45rem * var(--text)); line-height: 1.32; } .compact .touch .black-slip h2 { margin-bottom: .3rem; font-size: calc(1.45rem * var(--text)); }
+.compact .touch .sk-means { gap: .4rem; justify-items: center; text-align: center; } .compact .touch .sk-means .sk-picture { width: 9rem; } .compact .touch .sk-means p { font-size: calc(1.35rem * var(--small-text)); line-height: 1.1; }
+
+/* The names that a finger strikes out: the first tap chooses one, whose description then stands under the page, and nothing moves meanwhile. On a telephone
+   they stand two by two, so that each is as high as a thumb; on Hard the slips are three pictures in a row, and a tap opens the slip itself. */
+.nb-reading { display: none; } .touch .nb-reading { display: block; flex: 1; min-width: 0; align-self: center; font: 400 calc(1.25rem * min(var(--text), 1.05)) / 1.12 var(--hand); text-wrap: pretty; }
+.touch button.sk-option:focus { flex: 1; padding-block: 0; } .touch button.sk-option:focus .sk-read { display: none; } .touch button.sk-option:focus .sk-picture { width: 3.4rem; height: 3.4rem; }
+.touch div.sk-clue { cursor: default; } .touch button.sk-clue { min-height: var(--tap); }
+.compact .touch .nb-reading { font-size: calc(1.2rem * min(var(--text), 1.05)); line-height: 1.06; }
+.compact .touch .notebook .nb-case .sk-columns section { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); align-content: stretch; gap: 0 .2rem; } .compact .touch .notebook .nb-case :is(h3, .sk-clue) { grid-column: 1 / -1; }
+.compact .touch .notebook .nb-case .sk-option { grid-column: span 3; min-height: var(--tap); gap: .4rem; padding: 0 .1rem; } .compact .touch .notebook .nb-case .sk-option .sk-picture { width: 2.5rem; height: 2.5rem; }
+.compact .touch .notebook .nb-case .sk-option.glow::before { inset: .5rem 0 .5rem 2.7rem; } .compact .touch .notebook .nb-case .sk-option.glow::after { inset: -.1rem -.3rem; }
+.compact .touch .notebook .nb-case button.sk-option:focus::before { inset: .1rem -.1rem; }
+.compact .touch .sk-clue { gap: .4rem; padding: .1rem; } .compact .touch .sk-clue:has(+ .sk-option) { margin-bottom: 0; } .compact .touch .sk-clue .case-picture { width: 1.8rem; height: 1.8rem; } .compact .touch .sk-clue-text { padding: 0; font-size: 1.02rem; line-height: 1.02; }
+.compact .touch .notebook .nb-case .sk-clue.long { grid-column: span 2; justify-content: center; border: 0; } .compact .touch .sk-clue.long .sk-clue-text { display: none; } .compact .touch .sk-clue.long .case-picture { width: 2.9rem; height: 2.9rem; }
+/* The narrowest telephones: the names without their pictures, and what is said about them on lines of its own */
+.compact .touch .notebook .nb-case .sk-name { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 700px) {
+  .compact .touch .notebook:has(.nb-case) { gap: .3rem; } .compact .touch .notebook:has(.nb-case) .nb-foot { flex-wrap: wrap; gap: .3rem .8rem; } .compact .touch .nb-reading { flex: 1 0 100%; min-height: 2.12em; align-content: center; }
+  .compact .touch .notebook .nb-case { padding-bottom: 0; } .compact .touch .notebook .nb-case .sk-option .sk-picture { display: none; } .compact .touch .notebook .nb-case .sk-option.glow::before { inset: .5rem 0; } .compact .touch .notebook .nb-case .sk-clue:not(.long) .case-picture { width: 1.4rem; height: 1.4rem; }
+  .compact .touch .notebook .nb-case .sk-clue-text { font-size: 1rem; line-height: 1; }
+}
+@media (max-width: 600px) { .compact .touch .notebook .nb-case { overflow: hidden auto; overscroll-behavior: contain; touch-action: pan-y; } }      /* the first iPhone SE: here one has to push the page up */
+/* "How it is solved" */
+.compact .touch .sk-how { gap: .3rem; } .compact .touch .sk-how > h3 { font-size: 1.6rem; } .compact .touch .sk-step { gap: .9rem; } .compact .touch .sk-num { width: 1.5rem; font-size: 2rem; } .compact .touch .sk-step p { font-size: calc(1.3rem * min(var(--text), 1.1)); line-height: 1.1; }
+.compact .touch .sk-how-pics { width: 12.5rem; } .compact .touch .sk-how-pics .case-picture { width: 3.9rem; height: 3.9rem; } .compact .touch .sk-rule-svg { width: 12.5rem; } .compact .touch .sk-clock { width: 4.4rem; height: 4.4rem; margin-inline: 4.05rem; }
+
+/* The Midnight Clock is laid out by its camera in 40 rem of height, so here a rem is a fortieth of the glass; what is tapped and read keeps its size. */
+html.compact:has(.touch:is([data-screen="accuse"], [data-screen="verdict"])) { font-size: min(100vw / 64, 100vh / 40); font-size: min(100vw / 64, 100dvh / 40); }
+.touch .accuse { padding: 0; touch-action: none; } .touch .clock-key { min-height: var(--tap); } .touch .clock-key kbd { display: none; } .touch .clock-keys { left: max(1.6rem, var(--l)); right: max(1.6rem, var(--r)); bottom: max(1.2rem, var(--b)); } .touch .clock-key { padding-inline: 1.1em; }
+.ui.touch .clock-key:focus { outline-color: transparent; } .touch .clock-key:active { filter: brightness(1.3); }
+.compact .touch .clock-keys { bottom: max(6px, var(--b)); gap: 8px; } .compact .touch .clock-key { font-size: calc(14px * var(--small-text)); border-radius: 7px; } .compact .touch .clock-key.main { min-height: 46px; font-size: calc(17px * var(--small-text)); border-radius: 8px; }
+.compact .touch .clock-asked > div { top: 24.6rem; gap: .2rem; } .compact .touch .asked-name { font-size: calc(3.7rem * var(--small-text)); } .compact .touch .asked-more { font-size: calc(max(1.75rem, 13.5px) * var(--small-text)); } .touch .asked-more kbd { font-size: 1em; }
+/* The painted ballroom is not as wide as a telephone: it ends in the dark. */
+@media (min-aspect-ratio: 19/10) { .touch .clock-room.far { mask: linear-gradient(90deg, transparent 1%, #000 14%, #000 86%, transparent 99%); } }
+/* On a tablet, which is higher than 40 rem, the words keep their place in the scene. */
+.touch .accuse { --low: max(0px, 50vh - 20rem); } .touch :is(.clock-asked, .clock-names) { inset: var(--low) 0 auto; height: 40rem; } .touch .clock-names::before { inset: -6rem 0; } .touch .clock-verdict { top: calc(5.4rem + var(--low)); }
+.touch :is(.clock-names p, .clock-verdict, .accuse[data-scene="whole"] header) { right: max(1.5rem, var(--r)); } .compact .touch .accuse:is([data-scene="whole"], [data-scene="whole-verdict"]) .clock-names { translate: 0 -.4rem; } .compact .touch .accuse:is([data-scene="whole"], [data-scene="whole-verdict"]) .clock-names p:nth-child(3) { top: 29rem; }
+.compact .touch .clock-names p { font-size: calc(3.1rem * min(var(--text), 1.05)); } .compact .touch .clock-verdict { font-size: calc(2.8rem * var(--small-text)); }
+.compact .touch .clock-book { left: max(8px, var(--l)); right: max(8px, var(--r)); width: auto; margin: 0; top: 6px; height: auto; bottom: calc(max(6px, var(--b)) + 52px); }
+
+.compact .touch .guest-book { width: min(57rem, 100%); min-height: 0; } .compact .touch .guest-book > div { padding: 1.2rem 1.8rem; gap: .8rem; } .compact .touch .guest-book h2 { font-size: 1.6rem; } .compact .touch .guest-book > div > p { font-size: 1.35rem; }
+.compact .touch .gone { gap: .5rem; } .compact .touch .phone { width: 5rem; } .compact .touch .gone h1 { font-size: 1.9rem; } .compact .touch .gone > p { margin-bottom: .4rem; font-size: 1.15rem; } .compact .touch .gone-menu { gap: .7rem; }
+.compact .touch .ending { gap: .6rem; padding-block: .8rem max(.8rem, var(--b)); } .compact .touch .ending-words { grid-template-columns: 13rem 1fr auto; gap: 1.2rem; min-height: 10rem; padding: 0; } .compact .touch .ending h1 { font-size: 1.8rem; } .compact .touch .ending-lines { font-size: 1.12rem; line-height: 1.32; max-height: 12rem; overflow-y: auto; touch-action: pan-y; }
+
+.touch .intro-key kbd { display: none; } .touch .intro:not(.named) .intro-key { pointer-events: none; } .touch .intro-foot { left: max(5vw, var(--l)); right: max(5vw, var(--r)); width: auto; margin: 0; bottom: max(1.6rem, var(--b) + .4rem); } .touch .intro-foot::before { left: -50vw; width: 200vw; bottom: -4rem; } .touch .intro-key { padding: .3rem 1.2rem; justify-content: center; border: .08rem solid rgb(236 232 220 / .35); } .compact .touch .intro-foot { gap: .5rem 1.4rem; } .compact .touch .intro-words { font-size: 1.45rem; line-height: 1.4; }
+.compact .touch .pad { overflow-y: auto; touch-action: pan-y; padding-block: .8rem; grid-template: auto auto auto / 20rem 1fr; } .compact .touch .pad-list { grid-template-rows: repeat(5, 1.9rem); }
+/* A picture of theirs from near by, and the way out of the picture at the end */
+.compact .closeup { gap: .6rem; } .compact .closeup-picture { max-width: 94vw; height: calc(100vh - 4.6rem - env(safe-area-inset-bottom, 0px)); height: calc(100dvh - 4.6rem - env(safe-area-inset-bottom, 0px)); } .closeup { touch-action: none; }
+/* No letter smaller than eleven and a half pixels */
+.compact .touch :is(small, .way small, .help-papers i, .help-answer dt, .door-sign, .sign-hint, .line-more, .herb-state, .paper-title small, .tea small) { font-size: 1rem; } .compact .touch .hook .disc { font-size: 1rem; }
+.touch .paper-preview { overflow-y: auto; touch-action: pan-y; }
+/* Very low windows: Android with the address line of the browser */
+@media (max-height: 345px) { .compact .touch .night-plate p:not(.night-notebook) { display: none; } }
+@media (max-height: 320px) { .compact .touch .notebook .nb-case .sk-clue:not(.long) { padding-block: 0; } .compact .touch .notebook .nb-case .sk-clue:not(.long) .case-picture { width: 1.35rem; height: 1.35rem; } .compact .touch .notebook .nb-case .sk-clue-text { line-height: 1; }
+  .compact .touch .pause-menu h2, .compact .touch .title-foot { display: none; } .compact .touch .pause-menu { gap: .5rem; } .compact .touch .title-menu { bottom: max(1.4rem, var(--b)); }
+  .compact .touch :is(.pockets .hook, .storage .rail .hook) { height: 7rem; } .compact .touch .tag .icon { width: 2.6rem; height: 2.6rem; } .compact .touch .trunk .hook { height: 6.6rem; } .compact .touch .hook .tag { padding-top: .2rem; }
+  .compact .touch .card { padding-block: .4rem; } .compact .touch .card-picture { height: 4.4rem; } .compact .touch .cups { display: none; } }
+
+/* The browsers of telephones have lines that come and go: dvh is what they leave. On a computer it is the same as vh. */
+@supports (height: 100dvh) {
+  :root:not(.compact) { font-size: min(calc(100vw / 64), calc(100dvh / 40)); }
+  #game { width: min(100vw, calc(100dvh * 16 / 9)); }
+}
+
+/* Please turn */
+.turn-sign { position: absolute; inset: 0; z-index: 9; display: grid; place-content: center; padding: 24px; pointer-events: auto; background: var(--night); color: var(--bone); text-align: center; touch-action: none; }
+.ts-plate { max-width: 22rem; max-width: min(340px, 86vw); padding: 26px 24px 28px; border: 2px solid var(--bone); border-radius: 18px; background: linear-gradient(165deg, #2a5f56, #1a3f39); box-shadow: 0 0 0 6px #1a3f39, 0 0 0 7.5px var(--brass), 0 16px 40px rgb(0 0 0 / .6); }
+.ts-picture { width: 190px; max-width: 60vw; fill: none; stroke: var(--bone); stroke-width: 4; stroke-linecap: round; stroke-linejoin: round; } .ts-picture .ts-tip { fill: var(--brass); stroke: none; } .ts-picture .ts-way { stroke: var(--brass); } .ts-picture .ts-hill { stroke: none; fill: var(--verdigris); } .ts-picture .ts-lit { stroke: none; fill: #ffd98a; }
+.ts-phone { transform-origin: 100px 80px; animation: ts-turn 3.6s ease-in-out infinite; } @keyframes ts-turn { 0%, 22% { transform: none; } 48%, 84% { transform: rotate(90deg); } 100% { transform: rotate(90deg); opacity: 0; } }
+.ts-house { transform-origin: 100px 80px; animation: ts-stay 3.6s ease-in-out infinite; } @keyframes ts-stay { 0%, 22% { transform: none; } 48%, 100% { transform: rotate(-90deg); } }
+.turn-sign p { text-wrap: balance; } .turn-sign h2 { margin: 14px 0 8px; font: 24px / 1.2 var(--sign); } .turn-sign p { font: 17px / 1.4 var(--print); } .turn-sign .ts-lock { margin-top: 12px; font-size: 15px; color: var(--chalk); }

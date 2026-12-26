@@ -1,0 +1,126 @@
+{
+ "mus_intro_1": {
+  "loop": true,
+  "gains": [
+   0.5772,
+   0.5772,
+   0.3175,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bus": "music",
+  "files": [
+   "intro/bed.m4a",
+   "intro/tune.m4a",
+   "intro/box.m4a",
+   "intro/sour.m4a",
+   "intro/thin.m4a",
+   "intro/motif.m4a"
+  ],
+  "seconds": 103.68,
+  "loopStart": 0.25,
+  "loopEnd": 103.93
+ },
+ "mus_intro_2": {
+  "loop": true,
+  "gains": [
+   0.2679,
+   0.1042,
+   0.7442,
+   0.5581,
+   0.3349,
+   0.0
+  ],
+  "bus": "music",
+  "files": [
+   "intro/bed.m4a",
+   "intro/tune.m4a",
+   "intro/box.m4a",
+   "intro/sour.m4a",
+   "intro/thin.m4a",
+   "intro/motif.m4a"
+  ],
+  "seconds": 103.68,
+  "loopStart": 0.25,
+  "loopEnd": 103.93
+ },
+ "mus_intro_3": {
+  "loop": true,
+  "gains": [
+   0.0,
+   0.0,
+   0.6556,
+   0.0,
+   0.8741,
+   0.0
+  ],
+  "bus": "music",
+  "files": [
+   "intro/bed.m4a",
+   "intro/tune.m4a",
+   "intro/box.m4a",
+   "intro/sour.m4a",
+   "intro/thin.m4a",
+   "intro/motif.m4a"
+  ],
+  "seconds": 103.68,
+  "loopStart": 0.25,
+  "loopEnd": 103.93
+ },
+ "mus_intro_4": {
+  "loop": true,
+  "gains": [
+   0.7708,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.9068
+  ],
+  "bus": "music",
+  "files": [
+   "intro/bed.m4a",
+   "intro/tune.m4a",
+   "intro/box.m4a",
+   "intro/sour.m4a",
+   "intro/thin.m4a",
+   "intro/motif.m4a"
+  ],
+  "seconds": 103.68,
+  "loopStart": 0.25,
+  "loopEnd": 103.93
+ },
+ "mus_intro_5": {
+  "loop": true,
+  "gains": [
+   0.2156,
+   0.0,
+   0.0,
+   0.0,
+   0.5389,
+   0.6859
+  ],
+  "bus": "music",
+  "files": [
+   "intro/bed.m4a",
+   "intro/tune.m4a",
+   "intro/box.m4a",
+   "intro/sour.m4a",
+   "intro/thin.m4a",
+   "intro/motif.m4a"
+  ],
+  "seconds": 103.68,
+  "loopStart": 0.25,
+  "loopEnd": 103.93
+ },
+ "intro_toll": {
+  "loop": false,
+  "gain": 1,
+  "bus": "sfx",
+  "files": [
+   "intro/intro_toll.m4a"
+  ],
+  "seconds": 10.25
+ }
+}

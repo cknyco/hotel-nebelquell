@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Controller check</title>
+  <meta name="viewport" content="width=device-width">
+  <meta name="color-scheme" content="dark">
+  <style>
+    body { margin: 0 auto; max-width: 62rem; padding: 1.5rem; font: 1rem/1.5 system-ui, sans-serif; background: #0a0f10; color: #ece8dc; }
+    h1 { margin: 0; font-size: 1.6rem; } h2 { margin: 1.6rem 0 .4rem; font-size: 1.1rem; color: #86cbb6; }
+    p { margin: .3rem 0; } code, textarea, .cells { font-family: ui-monospace, Menlo, monospace; font-size: .9rem; }
+    .cells { display: flex; flex-wrap: wrap; gap: .35rem; } .cells span { min-width: 5.4rem; padding: .2rem .5rem; border: 1px solid #45524d; border-radius: .3rem; }
+    .cells .on { background: #86cbb6; color: #0a0f10; }
+    button { margin: .8rem .6rem .8rem 0; padding: .6rem 1.2rem; font: inherit; color: inherit; background: #22403b; border: 2px solid #ece8dc; border-radius: .4rem; cursor: pointer; }
+    button:focus-visible, textarea:focus-visible { outline: 3px solid #86cbb6; outline-offset: 2px; }
+    textarea { width: 100%; height: 16rem; box-sizing: border-box; background: #121b1b; color: inherit; border: 1px solid #45524d; padding: .6rem; }
+  </style>
+</head>
+<body>
+  <h1>Controller check</h1>
+  <p id="ask">Connect the controller and press any button on it.</p>
+  <p>Then press these one after the other, and let each one go: <b>A, B, X, Y, LB, RB, left trigger, right trigger, View, Menu, d-pad up, right, down, left,
+    left stick up and right, right stick up and right.</b> At the end press "Copy as text" and keep the text.</p>
+  <h2>What the browser sees</h2>
+  <p><code id="id">no controller</code></p>
+  <div class="cells" id="buttons"></div><p></p><div class="cells" id="axes"></div>
+  <h2>What the game makes of it</h2>
+  <p id="known"></p>
+  <div class="cells" id="result"></div>
+  <button id="copy">Copy as text</button><button id="clear">Start again</button><span id="said" role="status"></span>
+  <textarea id="text" readonly aria-label="What the browser reports"></textarea>
+  <script type="module">
+    import { createGamepads } from './js/gamepad.js';
+    import { loadTexts, pickLanguage, speak, t } from './js/i18n.js';
+
+    await loadTexts();
+    speak(pickLanguage(JSON.parse(localStorage.getItem('nebelquell.settings'))?.language));
+    const tidy = (text) => text.replace(/\s+/g, ' ');
+    document.title = t(document.title);
+    for (const el of document.querySelectorAll('h1, h2, p, b, code, button')) {
+      for (const node of el.childNodes) if (node.nodeType === Node.TEXT_NODE) node.data = tidy(node.data).replace(/\S.*\S/, (text) => t(text));
+    }
+
+    const $ = (id) => document.getElementById(id), round = (value) => Math.round(value * 100) / 100;
+    const pads = createGamepads();
+    let lines = [], id = null, buttons = [], axes = [], on = '';
+
+    const cells = (el, list) => el.replaceChildren(...list.map(([text, lit]) => Object.assign(document.createElement('span'), { textContent: text, className: lit ? 'on' : '' })));
+
+    function text(pad) {
+      const { name, kind } = pads.current;
+      return [`Controller: ${pad.id}`, `Mapping: "${pad.mapping}", ${pad.buttons.length} buttons, ${pad.axes.length} axes`, `Game: ${name}, ${kind}`,
+        `Browser: ${navigator.userAgent}`, `Axes now: ${pad.axes.map(round).join(' ')}`, '', 'Raw change -> what the game sees', ...lines].join('\n');
+    }
+
+    /** One line for each press: the raw number first, then the name the game has for it. Returns true if there was one. */
+    function record(pad, now) {
+      const raw = [];
+      pad.buttons.forEach(({ value }, i) => { if (value > 0.5 && !(buttons[i] > 0.5)) raw.push(`button ${i}`); });
+      pad.axes.forEach((value, i) => { if (Math.abs(value - axes[i]) > 0.4) { raw.push(`axis ${i}: ${round(axes[i])} to ${round(value)}`); axes[i] = value; } });
+      buttons = pad.buttons.map(({ value }) => value);
+      const news = raw.length > 0 || (now !== on && now !== '');
+      if (news) lines.push(`${raw.join(', ') || '-'}  ->  ${now || 'nothing'}`);
+      on = now;
+      return news;
+    }
+
+    function draw() {
+      requestAnimationFrame(draw);
+      const state = pads.read(), pad = pads.raw();
+      if (!pad) return;
+      if (pad.id !== id) {
+        [id, lines, buttons, axes, on] = [pad.id, [], [], [...pad.axes], ''];
+        $('ask').textContent = t('Found it.');
+        $('text').value = text(pad);
+      }
+      if (record(pad, Object.keys(state.on).join(' '))) $('text').value = text(pad);
+      $('id').textContent = `${pad.id}   mapping "${pad.mapping}"`;
+      cells($('buttons'), pad.buttons.map(({ value }, i) => [`b${i} ${round(value)}`, value > 0.5]));
+      cells($('axes'), pad.axes.map((value, i) => [`a${i} ${round(value)}`]));
+      $('known').textContent = `${pads.current.name}: ${t({ standard: 'the browser knows its layout', luna: 'our layout for the Luna, a guess', learned: 'the layout taught in the game',
+        unknown: 'unknown, the usual layout is only assumed' }[pads.current.kind])}`;
+      cells($('result'), [...Object.keys(state.on).map((name) => [name, true]), [`stick ${round(state.stick.x)} ${round(state.stick.y)}`], [`look ${round(state.look.x)} ${round(state.look.y)}`],
+        [`lt ${round(state.lt)}`], [`rt ${round(state.rt)}`]]);
+    }
+
+    $('text').ariaLabel = t('What the browser reports');
+    $('clear').onclick = () => { id = null; };
+    $('copy').onclick = async () => {
+      $('text').select();
+      try {
+        await navigator.clipboard.writeText($('text').value);
+        $('said').textContent = t('Copied.');
+      } catch {
+        $('said').textContent = t('The browser did not allow it. The text is selected: press Cmd and C.');
+      }
+    };
+    draw();
+  </script>
+</body>
+</html>

@@ -1,0 +1,2456 @@
+{
+  "rooms": {
+    "lobby": {
+      "name": "Gran vestíbulo",
+      "doors": {
+        "lobby_front": {
+          "lock": {
+            "text": "Al otro lado hay dos metros de nieve. Por aquí no sale nadie."
+          }
+        },
+        "lobby_gallery": {
+          "lock": {
+            "text": "La galería de invierno. Cerrada con llave, y la cerradura es de las buenas.",
+            "openText": "La llave de la galería gira. Detrás de la puerta, el aire está helado."
+          }
+        },
+        "lobby_corridor": {
+          "lock": {
+            "text": "El ascensor funciona con la presión del agua, y no hay presión. Alguien tendría que poner en marcha la bomba de Hidroterapia.",
+            "openText": "El agua corre dentro de la pared. El ascensor baja, despacio y con la luz encendida."
+          }
+        }
+      },
+      "interact": {
+        "lobby_packing": {
+          "label": "Nuestro equipaje"
+        },
+        "lobby_guestbook": {
+          "label": "Libro de huéspedes",
+          "data": {
+            "text": "La última anotación es de la Nochevieja de 1962: “Agua excelente. Personal atento”."
+          }
+        },
+        "lobby_clock": {
+          "label": "Reloj de pared",
+          "data": {
+            "text": "Funciona, y marca bien la hora. Alguien ha seguido dándole cuerda."
+          }
+        },
+        "lobby_stairs": {
+          "label": "Escalera",
+          "data": {
+            "text": "El techo se ha hundido sobre el rellano. Nadie volverá a subir por aquí."
+          }
+        },
+        "lobby_fire": {
+          "label": "Chimenea",
+          "data": {
+            "text": "Brasas, después de sesenta años. A esta casa no le gusta apagarse."
+          }
+        },
+        "lobby_sign": {
+          "label": "Libro de huéspedes"
+        }
+      }
+    },
+    "office": {
+      "name": "Conserjería",
+      "interact": {
+        "office_call_1": {
+          "label": "Teléfono interno"
+        },
+        "office_call_3": {
+          "label": "Teléfono interno"
+        },
+        "office_quiet_line": {
+          "label": "Teléfono interno",
+          "data": {
+            "text": "Ya no queda nadie a quien llamar. Christoph está justo detrás de mí."
+          }
+        },
+        "office_log": {
+          "label": "Libro del conserje"
+        },
+        "office_radio": {
+          "label": "Radio"
+        },
+        "office_trunk": {
+          "label": "Baúl"
+        },
+        "office_stove": {
+          "label": "Estufa"
+        }
+      }
+    },
+    "dining": {
+      "name": "Comedor",
+      "interact": {
+        "dining_menu": {
+          "label": "Menú"
+        },
+        "dining_piano": {
+          "label": "Piano",
+          "data": {
+            "text": "La costra blanca cubre todas las teclas. Una todavía suena. Es una nota triste."
+          }
+        },
+        "dining_mirror": {
+          "label": "Espejo",
+          "data": {
+            "text": "Tengo cara de cansado. Christoph diría “distinguido”."
+          }
+        }
+      }
+    },
+    "kitchen": {
+      "name": "Cocina",
+      "doors": {
+        "kitchen_boiler": {
+          "lock": {
+            "text": "La escalera de servicio baja desde aquí. El cerrojo está echado por el otro lado, y la puerta está tibia."
+          }
+        },
+        "kitchen_winecellar": {
+          "lock": {
+            "text": "La escalera de la bodega. El cerrojo está echado por el otro lado. Huele a vino y a piedra mojada."
+          }
+        }
+      },
+      "interact": {
+        "kitchen_cook": {
+          "label": "Nota de la cocinera"
+        },
+        "kitchen_locker": {
+          "label": "Cámara fría",
+          "data": {
+            "text": "Una cámara fría que todavía zumba. Tiene su propia llavecita."
+          }
+        },
+        "kitchen_locker_empty": {
+          "label": "Cámara fría",
+          "data": {
+            "text": "Ya solo queda mantequilla. Muchísima mantequilla."
+          }
+        },
+        "kitchen_range": {
+          "label": "Fogón",
+          "data": {
+            "text": "La sopa de la última noche. Se ha puesto dura como el mármol."
+          }
+        }
+      }
+    },
+    "gallery": {
+      "name": "Galería de invierno",
+      "doors": {
+        "gallery_lobby": {
+          "lock": {
+            "text": "Cerrada con llave."
+          }
+        },
+        "gallery_treatment": {
+          "lock": {
+            "text": "Hidroterapia, cerrada. Una tarjeta en la puerta: “La llave del doctor se guarda con los tres barómetros, en la sala de lectura”.",
+            "openText": "Hidroterapia está abierta."
+          }
+        },
+        "gallery_station": {
+          "lock": {
+            "text": "El puente al teleférico. Quien lo cerró se llevó la llave.",
+            "openText": "La puerta del puente se abre. Primero entra el viento."
+          }
+        }
+      },
+      "interact": {
+        "gallery_page": {
+          "label": "Hoja arrancada"
+        },
+        "gallery_drift": {
+          "label": "Montón de nieve",
+          "data": {
+            "text": "La ventana cedió hace años. En la nieve hay un par de zapatillas de baño."
+          }
+        },
+        "gallery_case": {
+          "label": "Vitrina de caza",
+          "data": {
+            "text": "Ya está vacía. La marmota disecada parece decepcionada conmigo."
+          }
+        }
+      }
+    },
+    "library": {
+      "name": "Sala de lectura",
+      "interact": {
+        "library_diary": {
+          "label": "Diario de una huésped"
+        },
+        "library_glasses": {
+          "label": "Tres barómetros"
+        },
+        "library_glasses_done": {
+          "label": "Tres barómetros",
+          "data": {
+            "text": "Buen tiempo en el valle, lluvia en la casa, tempestad en la cumbre. No van desencaminados."
+          }
+        },
+        "library_books": {
+          "label": "Estantería",
+          "data": {
+            "text": "Seiscientos libros sobre el poder curativo del agua. Ni uno solo sobre cómo pararla."
+          }
+        },
+        "library_picture": {
+          "label": "Chimenea",
+          "data": {
+            "text": "Alguien dejó la leña bien colocada antes de bajar a la gran piscina."
+          }
+        }
+      }
+    },
+    "treatment": {
+      "name": "Hidroterapia",
+      "doors": {
+        "treatment_gallery": {
+          "lock": {
+            "text": "Cerrada con llave."
+          }
+        },
+        "treatment_baths": {
+          "lock": {
+            "text": "La costra blanca ha sellado la puerta de la casa de baños. Está dura como la piedra.",
+            "openText": "El agua tibia corre por el marco, y la costra se suelta."
+          }
+        }
+      },
+      "interact": {
+        "treatment_call": {
+          "label": "Teléfono de pared"
+        },
+        "treatment_order": {
+          "label": "Instrucciones del doctor"
+        },
+        "treatment_no_pressure": {
+          "label": "Tres válvulas",
+          "data": {
+            "text": "Tres válvulas y un frasco de cobre con cadena. No hay presión. El panel de la bomba está junto a la puerta de la escalera."
+          }
+        },
+        "treatment_valves": {
+          "label": "Tres válvulas"
+        },
+        "treatment_pump": {
+          "label": "Panel de la bomba",
+          "data": {
+            "text": "La bomba de circulación. El fusible está quemado. Según una etiqueta, hay repuestos en la sala de calderas."
+          }
+        },
+        "treatment_rule": {
+          "label": "Norma de la casa"
+        },
+        "treatment_shower": {
+          "label": "Ducha circular",
+          "data": {
+            "text": "Cuarenta chorros de agua fría por todos lados. Y la gente pagaba extra por esto."
+          }
+        }
+      }
+    },
+    "boiler": {
+      "name": "Sala de calderas",
+      "doors": {
+        "boiler_kitchen": {
+          "lock": {
+            "openText": "El cerrojo se descorre. La escalera sube a la cocina."
+          }
+        }
+      },
+      "interact": {
+        "boiler_file": {
+          "label": "Expediente personal"
+        },
+        "boiler_strainer_full": {
+          "label": "Filtro",
+          "data": {
+            "text": "Una placa: “Aquí llega todo lo que se pierde en la gran piscina. Se seca cuando la piscina se vacía”. Bajo un metro de agua gris brilla algo pequeño."
+          }
+        },
+        "boiler_ring": {
+          "label": "Filtro"
+        },
+        "boiler_ring_together": {
+          "label": "Filtro"
+        },
+        "boiler_fire": {
+          "label": "Caldera",
+          "data": {
+            "text": "Hace décadas que nadie le echa carbón. Arde de todos modos."
+          }
+        }
+      }
+    },
+    "baths": {
+      "name": "Casa de baños",
+      "doors": {
+        "baths_treatment": {
+          "lock": {
+            "text": "La costra todavía no ha cedido."
+          }
+        },
+        "baths_spring": {
+          "lock": {
+            "text": "Una compuerta de bronce. El peso de la piscina la mantiene cerrada.",
+            "openText": "Con la piscina vacía, la compuerta se mueve sin esfuerzo."
+          }
+        }
+      },
+      "interact": {
+        "baths_bells": {
+          "label": "Cuatro campanas"
+        },
+        "baths_bells_done": {
+          "label": "Cuatro campanas",
+          "data": {
+            "text": "Alondra, Ciervo, Mirlo, Buey. Todavía vibran."
+          }
+        },
+        "baths_cabins": {
+          "label": "Vestuarios",
+          "data": {
+            "text": "La ropa de cuarenta y una personas, toda muy bien doblada."
+          }
+        }
+      }
+    },
+    "spring": {
+      "name": "Cámara del manantial",
+      "doors": {
+        "spring_baths": {
+          "lock": {
+            "text": "El agua la mantiene cerrada."
+          }
+        }
+      },
+      "interact": {
+        "spring_christoph": {
+          "label": "Christoph",
+          "data": {
+            "text": "La costra le sujeta las botas como si fuera piedra."
+          }
+        },
+        "spring_basin": {
+          "label": "El manantial",
+          "data": {
+            "text": "Es muy hondo, y me devuelve la mirada."
+          }
+        },
+        "spring_rack": {
+          "label": "Equipo de buzo",
+          "data": {
+            "text": "El soporte de una campana de buzo de bronce. Vacío. Ahora la lleva puesta él."
+          }
+        }
+      }
+    },
+    "station": {
+      "name": "Estación del teleférico",
+      "doors": {
+        "station_gallery": {
+          "lock": {
+            "text": "Cerrada con llave."
+          }
+        }
+      },
+      "interact": {
+        "station_notice": {
+          "label": "Aviso al personal"
+        },
+        "station_desk": {
+          "label": "Panel de control"
+        },
+        "station_car": {
+          "label": "Cabina",
+          "data": {
+            "text": "Aún no hay corriente. Se maneja desde el panel, en la pared izquierda."
+          }
+        },
+        "station_board": {
+          "label": "Subir, los dos"
+        }
+      }
+    },
+    "corridor": {
+      "name": "Pasillo de arriba",
+      "doors": {
+        "corridor_lobby": {
+          "lock": {
+            "text": "El ascensor está en otro piso."
+          }
+        },
+        "corridor_ballroom": {
+          "lock": {
+            "text": "El portero mecánico cruza un brazo delante de la puerta. En la placa del pecho dice: solo con máscara.",
+            "openText": "Levanto la liebre. El portero mecánico la mira un buen rato. Luego hace una reverencia."
+          }
+        }
+      },
+      "interact": {
+        "corridor_call": {
+          "label": "Teléfono interno"
+        },
+        "corridor_pipes": {
+          "label": "Teléfono interno",
+          "data": {
+            "text": "No hay nadie en la línea. Solo las tuberías, y siguen preguntando lo mismo. ¿Quién?"
+          }
+        },
+        "corridor_invitation": {
+          "label": "Invitación"
+        },
+        "corridor_doorman": {
+          "label": "Portero mecánico",
+          "data": {
+            "text": "Un portero mecánico, y todavía le queda cuerda. Sin máscara no pasa nadie."
+          }
+        },
+        "corridor_shoes": {
+          "label": "Marcas en el suelo",
+          "data": {
+            "text": "Marcas limpias en el polvo, delante de cada puerta. Ahí había zapatos. Alguien los ha recogido."
+          }
+        }
+      }
+    },
+    "room22": {
+      "name": "Habitación 22",
+      "interact": {
+        "room22_radio": {
+          "label": "Radio de viaje"
+        },
+        "room22_trunk": {
+          "label": "Baúl"
+        },
+        "room22_coffee": {
+          "label": "Café",
+          "data": {
+            "text": "Dos tazas, y la de Christoph sigue medio llena."
+          }
+        },
+        "room22_rest": {
+          "label": "Sentarse un momento"
+        },
+        "room22_book": {
+          "label": "Libro",
+          "data": {
+            "text": "Nuestro libro."
+          }
+        },
+        "room22_drawings": {
+          "label": "Dibujos",
+          "data": {
+            "text": "Los dibujé yo."
+          }
+        },
+        "room22_painting": {
+          "label": "Cuadro",
+          "data": {
+            "text": "Todos nosotros."
+          }
+        }
+      }
+    },
+    "room14": {
+      "name": "Habitación 14",
+      "interact": {
+        "room14_card": {
+          "label": "Carné de baile"
+        },
+        "room14_mirror": {
+          "label": "Espejo",
+          "data": {
+            "text": "Escarcha por todas partes, menos donde alguien la ha limpiado. Desde dentro."
+          }
+        },
+        "room14_gown": {
+          "label": "Vestido de baile",
+          "data": {
+            "text": "Usado una sola noche, y colgado para la siguiente. Se balancea un poco. Aquí no hay corriente de aire."
+          }
+        }
+      }
+    },
+    "cardroom": {
+      "name": "Sala de juegos",
+      "doors": {
+        "cardroom_ballroom": {
+          "lock": {
+            "text": "El cerrojo está echado por el lado del salón de baile. Detrás suena un gramófono, muy despacio."
+          }
+        }
+      },
+      "interact": {
+        "cardroom_book": {
+          "label": "Libro de la casa"
+        },
+        "cardroom_masks": {
+          "label": "Máscaras",
+          "data": {
+            "text": "Garza, tejón, trucha, polilla. Un gancho está vacío, y en su etiqueta dice “Liebre”."
+          }
+        },
+        "cardroom_table": {
+          "label": "Mesa de juego",
+          "data": {
+            "text": "Seis sillas, y tres aros de latón metidos en el tapete. Quién, con qué, dónde. Solo era un juego."
+          }
+        }
+      }
+    },
+    "ballroom": {
+      "name": "Salón de baile",
+      "doors": {
+        "ballroom_corridor": {
+          "lock": {
+            "text": "Cerrada con llave."
+          }
+        },
+        "ballroom_cardroom": {
+          "lock": {
+            "openText": "El cerrojo se descorre. Al lado está la sala de juegos."
+          }
+        }
+      },
+      "interact": {
+        "ballroom_clock": {
+          "label": "Reloj de Medianoche"
+        },
+        "ballroom_clock_done": {
+          "label": "Reloj de Medianoche",
+          "data": {
+            "text": "Tres nombres encendidos. Por primera vez en sesenta años ya es más de medianoche."
+          }
+        },
+        "ballroom_gramophone": {
+          "label": "Gramófono",
+          "data": {
+            "text": "Nadie le da cuerda, y no ha parado. Un vals a media velocidad. Todavía se puede bailar, si uno está muerto."
+          }
+        },
+        "ballroom_glasses": {
+          "label": "Champán",
+          "data": {
+            "text": "Una pirámide de copas, servidas un cuarto de hora antes de medianoche. No bebió nadie. Los llamaron al agua."
+          }
+        }
+      }
+    },
+    "direction": {
+      "name": "Dirección",
+      "interact": {
+        "direction_safe": {
+          "label": "Caja fuerte"
+        },
+        "direction_safe_open": {
+          "label": "Caja fuerte",
+          "data": {
+            "text": "Vacía, salvo cuarenta y una facturas de la cena de Nochevieja. Ninguna está pagada."
+          }
+        },
+        "direction_plan": {
+          "label": "Plano del manantial"
+        },
+        "direction_portrait": {
+          "label": "Retrato",
+          "data": {
+            "text": "El director Quell. Al pintor todavía le debe el cuadro."
+          }
+        }
+      }
+    },
+    "surgery": {
+      "name": "Consulta",
+      "interact": {
+        "surgery_card": {
+          "label": "Ficha del paciente"
+        },
+        "surgery_lamp": {
+          "label": "Lámpara del doctor",
+          "data": {
+            "text": "Tiene sesenta años, y da más luz que todas las que tenemos en casa."
+          }
+        },
+        "surgery_skeleton": {
+          "label": "Esqueleto",
+          "data": {
+            "text": "Alguien le puso un gorro de papel. Es el único de aquí con cara de haberlo pasado bien."
+          }
+        }
+      }
+    },
+    "chapel": {
+      "name": "Capilla",
+      "doors": {
+        "chapel_tower": {
+          "lock": {
+            "text": "El campanario. Cerrado con llave. El escalón está gastado de tantas pisadas.",
+            "openText": "La llave gira con suavidad. Alguien ha seguido engrasando la cerradura."
+          }
+        }
+      },
+      "interact": {
+        "chapel_crack": {
+          "label": "Grieta en el suelo",
+          "data": {
+            "text": "Es muy honda, y respira. El manantial también ha estado aquí arriba."
+          }
+        },
+        "chapel_candles": {
+          "label": "Velas",
+          "data": {
+            "text": "Cuarenta y una velas, y todas son nuevas. Alguien viene aquí cada noche."
+          }
+        }
+      }
+    },
+    "tower": {
+      "name": "Campanario",
+      "doors": {
+        "tower_chapel": {
+          "lock": {
+            "text": "Cerrada con llave."
+          }
+        }
+      },
+      "interact": {
+        "tower_bed": {
+          "label": "Cama",
+          "data": {
+            "text": "Una cama de niño. La manta está tan bien doblada que duele mirarla."
+          }
+        },
+        "tower_shoes": {
+          "label": "Zapatos",
+          "data": {
+            "text": "Cuarenta y un pares, secos y lustrados, en filas y por tallas. Esperan a que alguien vuelva a subir."
+          }
+        },
+        "tower_list": {
+          "label": "Lista en el banco de trabajo"
+        }
+      }
+    },
+    "laundry": {
+      "name": "Lavandería",
+      "interact": {
+        "laundry_book": {
+          "label": "Libro de la lavandería"
+        },
+        "laundry_copper": {
+          "label": "Caldero",
+          "data": {
+            "text": "Batas de baño, hirviendo desde 1962. Ya deberían estar limpias."
+          }
+        },
+        "laundry_mangle": {
+          "label": "Rodillos",
+          "data": {
+            "text": "Cuidado con los dedos, dice el cartel. Debajo, alguien ha rayado “demasiado tarde”."
+          }
+        }
+      }
+    },
+    "winecellar": {
+      "name": "Bodega",
+      "doors": {
+        "winecellar_kitchen": {
+          "lock": {
+            "openText": "El cerrojo se descorre. La escalera sube a la cocina."
+          }
+        }
+      },
+      "interact": {
+        "winecellar_tuns": {
+          "label": "Gran tonel",
+          "data": {
+            "text": "Nueve mil litros. Y la mesa seis, según el menú, solo quería agua."
+          }
+        },
+        "winecellar_flood": {
+          "label": "Rincón hundido",
+          "data": {
+            "text": "El suelo ha cedido. El agua es negra, y está un poco más tibia de lo que debería."
+          }
+        }
+      }
+    }
+  },
+  "items": {
+    "knife": {
+      "name": "Navaja",
+      "text": "Para el queso, casi siempre. Con la costra también sirve, si tienes paciencia."
+    },
+    "pistol": {
+      "name": "Pistola del conserje",
+      "text": "Vieja, bien engrasada y precisa. Caben ocho balas."
+    },
+    "shotgun": {
+      "name": "Escopeta de caza",
+      "text": "Dos cañones, culata de nogal. De cerca resulta convincente."
+    },
+    "flare_gun": {
+      "name": "Pistola de bengalas",
+      "text": "Para llamar al rescate de montaña. Una bengala cada vez."
+    },
+    "pistol_ammo": {
+      "name": "Balas de pistola",
+      "text": "Para la pistola del conserje."
+    },
+    "shells": {
+      "name": "Cartuchos",
+      "text": "Para la escopeta de caza. En la caja dice “para gamuzas y liebres”."
+    },
+    "flares": {
+      "name": "Bengalas",
+      "text": "Mucha luz, mucho calor y nada de humedad. El bañero alto no las soporta."
+    },
+    "bandage": {
+      "name": "Vendas",
+      "text": "Del botiquín del hotel, aún estériles. Arreglan buena parte del daño."
+    },
+    "tonic": {
+      "name": "Amargo de genciana",
+      "text": "Sabe a bosque mojado. Te deja como nuevo."
+    },
+    "freezer_key": {
+      "name": "Llave de la cámara fría",
+      "text": "Pequeña, y huele a mantequilla. Abre la cámara fría de la cocina."
+    },
+    "gallery_key": {
+      "name": "Llave de la galería",
+      "text": "Está helada. Abre la galería de invierno, al norte del vestíbulo."
+    },
+    "treatment_key": {
+      "name": "Llave del doctor",
+      "text": "Abre Hidroterapia, en el extremo este de la galería de invierno."
+    },
+    "fuse": {
+      "name": "Fusible de cerámica",
+      "text": "Encaja en el panel de la bomba, en Hidroterapia."
+    },
+    "flask": {
+      "name": "Frasco de cobre tibio",
+      "text": "Agua termal a 38 grados exactos. Disuelve la costra blanca."
+    },
+    "station_key": {
+      "name": "Llave del puente",
+      "text": "Christoph se la quitó del cinturón a Herr Glocke. Abre el puente al teleférico."
+    },
+    "ring": {
+      "name": "Anillo de oro",
+      "text": "El anillo de bodas de Christoph. Vuelve a donde debe estar."
+    },
+    "arnica": {
+      "name": "Árnica seca",
+      "text": "Flores amarillas, recogidas donde ya no crecen árboles. En crudo solo hacen estornudar."
+    },
+    "sage": {
+      "name": "Salvia de montaña",
+      "text": "Hojas grises que huelen a armario limpio. Piden agua caliente."
+    },
+    "pine_honey": {
+      "name": "Miel de pino",
+      "text": "Oscura, lenta y más vieja que nosotros dos. A la miel no le importa."
+    },
+    "mender_tea": {
+      "name": "Té reparador",
+      "text": "Árnica y miel de pino. Sabe a “siéntate y no te muevas”."
+    },
+    "steady_tea": {
+      "name": "Té de pulso firme",
+      "text": "Salvia y miel de pino. La cocinera lo bebía antes de trinchar."
+    },
+    "breath_tea": {
+      "name": "Té de largo aliento",
+      "text": "Árnica y salvia. Tan amargo que uno camina más deprisa."
+    },
+    "holy_tea": {
+      "name": "Té de Nochebuena",
+      "text": "Todo lo que hay en la lata. Una vez al año, y es esta noche."
+    },
+    "gingerbread": {
+      "name": "Pan de jengibre",
+      "text": "Horneado en 1962 y duro como una teja. Las especias siguen ahí dentro."
+    },
+    "stollen": {
+      "name": "Stollen navideño",
+      "text": "Dicen que mejora con los años. Este ha tenido tiempo de sobra."
+    },
+    "gingerbread_heart": {
+      "name": "Corazón glaseado",
+      "text": "“Für Jhon”, con el mejor glaseado de Christoph. Es de este año. Le falta un mordisco."
+    },
+    "hare_mask": {
+      "name": "Máscara de liebre",
+      "text": "De papel maché, con una oreja doblada. Con ella, el portero mecánico te deja entrar en el salón de baile."
+    },
+    "tower_key": {
+      "name": "Llave del campanario",
+      "text": "Grande y muy gastada. Abre el campanario, detrás de la capilla."
+    }
+  },
+  "notes": {
+    "packing_list": {
+      "title": "Lista de equipaje, con letra de Christoph",
+      "pages": [
+        "Calcetines buenos, 4 pares (J. metió uno)\nCárdigan verde azulado. El otro cárdigan verde azulado\nGafas, gafas de repuesto\nCafé. El nuestro, no el del hotel\nEl chaleco de esquí de J., que según él no le hace falta\nAnillo: puesto. También en el agua. Sobre todo en el agua.\n\nJ. dice que un balneario aislado por la nieve es romántico. El folleto dice “cerrado desde 1963”. Ya veremos quién tiene razón."
+      ]
+    },
+    "porter_log": {
+      "title": "Libro del conserje",
+      "pages": [
+        "30 de diciembre de 1962. Nieve hasta los alféizares. El teleférico aún funciona, pero nadie quiere irse antes del baño de Año Nuevo. Cuarenta y un huéspedes, nueve empleados.",
+        "31 de diciembre. A medianoche bajaron todos a la gran piscina, como cada año. Esta vez el manantial subió a su encuentro, blanco y espeso como la leche. Salieron despacio y no respondían a sus nombres. Los llamamos los Encalados. Se tumban cuando el manantial está bajo, y se levantan cuando sube.",
+        "Son lentos y oyen mal. Quédese quieto, apunte recto, tómese su tiempo. Mi pistola está sobre el escritorio. Nunca me gustó.\n\nLa radio todavía llega al valle. Deje un informe cada vez que pase, para que alguien sepa hasta dónde ha llegado.",
+        "El bañero alto es otro asunto. Primero se oye su campana. Una bengala lo detuvo más o menos lo que se tarda en subir un tramo de escalera. Vuelve a levantarse. Siempre vuelve a levantarse.\n\nNunca ha entrado en esta conserjería. Mantengo la estufa encendida. Creo que no soporta el calor seco."
+      ]
+    },
+    "menu": {
+      "title": "Menú de Nochevieja de 1962",
+      "pages": [
+        "Caldo claro con bolitas de sémola\nTrucha alpina en mantequilla dorada\nTernera con knödel de pan\nManzana asada\n\nA las 23:45 invitamos a nuestros huéspedes a la gran piscina. Se facilitan batas de baño. Rogamos dejen sus objetos de valor al cuidado del bañero.\n\nDebajo, a lápiz: La mesa seis no probó el vino. Solo querían agua, y luego más agua."
+      ]
+    },
+    "cook_note": {
+      "title": "A quien cocine aquí después de mí",
+      "pages": [
+        "Por las noches, el bañero alto registra todos los cajones de la casa en busca de llaves. Lo he visto con mis propios ojos. Lo único que no abre nunca es la cámara fría. Así que lo que él no debe encontrar lo guardo en frío.\n\nAhí está la llave de la galería, detrás de la mantequilla. La llave de la cámara cuelga de la barra de ganchos, junto al fogón.\n\nCierre la puerta después. Esa mantequilla tiene más años que usted.",
+        "Una cosa más. La estufa del conserje no se apaga nunca, y él nunca cuenta sus tazas.\n\nTé reparador: árnica y miel de pino. Para lo que duela.\nTé de pulso firme: salvia y miel de pino. Yo lo bebo antes de trinchar.\nTé de largo aliento: árnica y salvia. Para las escaleras, y para la gente que no suelta.\nTé de Nochebuena: las tres cosas. Una vez al año, porque se lo lleva todo.",
+        "Con una de cada basta. Dos iguales solo dan agua de lavar platos, pero más cargada.\n\nEl doctor dice que el árnica va sobre un golpe y nunca en una taza. En cualquier otro lugar tendría razón. Pero nuestra agua viene de ahí abajo, y tiene su propia opinión.\n\nMis hierbas están por toda la casa. Los huéspedes las recogen, las huelen y las dejan en cualquier parte."
+      ]
+    },
+    "diary": {
+      "title": "Diario de Adele Wimmer, habitación 14",
+      "pages": [
+        "28 de diciembre. Llegada con los pies mojados y buen apetito. En la sala de lectura hay tres barómetros. Uno está conectado con el valle, otro con la casa y otro con la cumbre. El conserje les da unos golpecitos cada mañana. Hoy los tres marcaban Buen tiempo. Dice que eso es tan raro como una cocinera callada.",
+        "30 de diciembre. El tiempo está cambiando. Desde el día 28, el barómetro del valle ha bajado una marca, el de la casa dos y el de la cumbre tres. La terraza está cerrada.\n\nEl doctor guarda la llave de Hidroterapia en el armario, debajo de los barómetros. Se abre, dice, para quien presta atención.",
+        "La hoja del día 31 está arrancada. Alguien ha escrito en el margen: “Galería. El banco junto a la ventana. Quería ver la nieve”."
+      ]
+    },
+    "diary_page": {
+      "title": "Hoja arrancada de un diario",
+      "pages": [
+        "31 de diciembre, tarde. He arrancado esta hoja para tener algo a lo que aferrarme.\n\nAl bajar pasé por delante de los barómetros. El del valle había recuperado la única marca que perdió. El de la casa no se había movido desde ayer. Al de la cumbre ya no le quedaba adónde caer.\n\nEl doctor me vio mirarlos. “Recuerde esta noche”, me dijo. Ahora nos llaman al agua."
+      ]
+    },
+    "standing_order": {
+      "title": "Instrucciones permanentes del Dr. Tobler",
+      "pages": [
+        "La costra blanca que crece sobre azulejos, madera y piel se ablanda a 38 grados. A 37 queda como está. A 39 se endurece como la piedra. No sé explicarlo, y ya he dejado de intentarlo.\n\nLa puerta de la casa de baños vuelve a estar cubierta. Llene el frasco de cobre con agua a 38 y viértala a lo largo del marco.",
+        "Sobre la mezcla. El agua del manantial entra a 60 grados, el retorno templado a 40 y el deshielo a 10. Abra cinco vueltas en total, ni una más ni una menos, o las viejas tuberías darán golpes.\n\nEjemplo: dos vueltas de 60 y tres de 10 hacen 30 grados. Si eso le sorprende, mejor que lo haga la cocinera."
+      ]
+    },
+    "bell_rule": {
+      "title": "Norma de la casa n.º 9: vaciado de la gran piscina",
+      "pages": [
+        "Las cuatro campanas junto a la piscina accionan el desagüe. Toque cada campana una sola vez.\n\nLa Alondra se levanta antes que nadie.\nEl Mirlo nunca canta justo después de la Alondra.\nEl Buey es el último en volver del campo.\n\nEn cualquier otro orden solo despertará a los huéspedes."
+      ]
+    },
+    "attendant_file": {
+      "title": "Expediente personal: bañero G.",
+      "pages": [
+        "Contratado en 1949. Medía dos metros al entrar, y desde entonces ha crecido. Habla poco. Los huéspedes lo llaman Herr Glocke, señor Campana, por la campana de buzo de bronce que lleva para limpiar la boca del manantial. Responde a ese nombre.",
+        "Nochevieja de 1962. Bajó con la campana puesta para ver qué subía del fondo con el manantial. Volvió cuatro horas después, sin la manguera del aire, y siguió con su trabajo. No quiere quitarse la campana.\n\nBusca a quienes todavía están secos y los lleva al agua. Me temo que cree ayudarlos."
+      ]
+    },
+    "car_notice": {
+      "title": "Aviso al personal de la estación",
+      "pages": [
+        "En frío, el motor necesita un minuto y medio. Alguien debe permanecer en el panel todo ese tiempo.\n\nDos toques de la campana de salida: la cabina está lista. Solo espera cuarenta segundos.\n\nCon la primera luz el freno cae solo, y la línea queda cerrada hasta el anochecer. Fue idea de la compañía de seguros."
+      ]
+    },
+    "invitation": {
+      "title": "Invitación, Nochevieja de 1962",
+      "pages": [
+        "El director Leopold Quell tiene el placer de invitarle a un baile de máscaras.\n\nSalón de baile, planta de arriba, a las ocho. Sin máscara no entra nadie. El portero es mecánico y no hace excepciones. A quien venga sin máscara le prestamos una. Tenemos una liebre.",
+        "A las 23:00: el Juego de Medianoche.\n\nAlguien con máscara comete un crimen. Los demás averiguan quién, con qué y dónde. Quien se dé cuenta de algo lo escribe en una nota negra y la deja allí mismo, para que todos tengan la misma oportunidad.\n\nA las 23:45: a la gran piscina, todos juntos.\n\nDebajo, a lápiz: La liebre está en mi caja fuerte. Q."
+      ]
+    },
+    "house_book": {
+      "title": "Libro de la casa: el Juego de Medianoche",
+      "pages": [
+        "Para el juego se apaga la luz durante un minuto. Cada uno conserva su máscara hasta medianoche, y ninguna nota puede decir qué máscara era. Sería demasiado fácil.\n\nUna de las seis personas comete un crimen. Usa uno de los seis objetos, en uno de los seis lugares. Quien sepa las tres cosas va al Reloj de Medianoche, en el salón de baile, gira los tres aros de latón y lo dice en voz alta.",
+        "Quién\n\nDr. Emil Tobler, el doctor. Fuma, y se lo prohíbe a sus pacientes. Usa la mano derecha; sus recetas no hay quien las lea. No cojea: camina recto como una regla.\n\nAdele Wimmer, la huésped de la habitación 14. No fuma, ni ha fumado nunca. Usa la mano izquierda, y a mucha honra. No cojea: baila hasta que se le rompen los zapatos.\n\nAlois Kern, el conserje. Fuma en la puerta de atrás, haga el tiempo que haga. Usa la mano derecha. Cojea desde que un baúl le cayó en el pie.",
+        "Resi Moser, la cocinera. No fuma, ni deja que nadie fume en su cocina. Usa la mano izquierda para remover la sopa. Cojea, y más cuando nieva.\n\nLeopold Quell, el director. Fuma los puros de los demás. Usa la mano izquierda para firmar, y ninguna de las dos para pagar. No cojea: camina como si la casa fuera suya.\n\nOttilie Lenz, la ingeniera del teleférico. No fuma, con tanta grasa alrededor. Usa la mano derecha, y sus herramientas también. Cojea: una vez bajó al valle subida al techo de la cabina.",
+        "Con qué\n\nPiolet. Suena a metal: es de acero de punta a punta. Pesa poco y cabe en una mochila. No deja hollín: solo ha visto nieve.\n\nBarril de salmuera. No suena a metal: es de roble y está lleno hasta arriba. Pesa mucho. No deja hollín, solo olor a pepinillos.\n\nAtizador. Suena a metal: es de hierro. Pesa poco. Deja hollín, porque vive en la chimenea.",
+        "Pala de carbón. No suena a metal: es de una sola pieza de roble, para el carbón mojado. Pesa mucho. Deja hollín en todo.\n\nRueda de la compuerta. Suena a metal: es de bronce, y si se cae resuena un minuto entero. Pesa mucho. No deja hollín: siempre está limpia y pulida.\n\nCarga explosiva. No suena a metal: va envuelta en papel encerado. Otro ruido sí que hace. Pesa poco, como una barra de pan. Deja hollín.",
+        "Dónde\n\nBodega. Está bajo tierra. No tiene azulejos, solo piedra. Hace frío; si no, el vino se quejaría.\n\nConsulta. No está bajo tierra. Tiene azulejos, fáciles de limpiar. Hace frío: se ruega a los pacientes que sean breves.\n\nSala de calderas. Está bajo tierra. No tiene azulejos, solo ladrillo y piedra. Hace calor en cualquier época del año.",
+        "Gran piscina. No está bajo tierra: tiene el techo de cristal. Tiene azulejos. Hace calor, y las palmeras lo agradecen.\n\nLavandería. Está bajo tierra. Tiene azulejos, siempre mojados. Hace calor, con tanta ropa hirviendo.\n\nCapilla. No está bajo tierra. No tiene azulejos, solo piedra. Hace frío, tanto que los himnos se ven."
+      ]
+    },
+    "dance_card": {
+      "title": "Carné de baile de Adele Wimmer",
+      "pages": [
+        "1. Vals: Dr. Tobler\n2. Polca: nadie, gracias a Dios\n3. Ländler: Herr Kern, todo un valiente\n4. Foxtrot: el director Quell\n5. Vals: se me rompió el zapato",
+        "Herr Quell no apunta nunca un número. Durante nuestro baile me contó cómo se las arregla. Su caja fuerte se abre con tres números: primero el número de nuestro baile, y después los dos números de su ficha en la consulta del doctor, de arriba abajo.\n\nLe parecía muy astuto. Dentro no hay nada, dijo, salvo facturas y una liebre."
+      ]
+    },
+    "patient_card": {
+      "title": "Ficha del paciente: Leopold Quell, director",
+      "pages": [
+        "Duerme mal. Le preocupa el dinero.\n\nPrescripción:\nCopas de vino al día: 1\nHoras de sueño por noche: 8\n\nSe rio al ver los dos números, y me pidió que no los cambiara nunca. Dr. T."
+      ]
+    },
+    "spring_plan": {
+      "title": "Plano del viejo manantial, 1891",
+      "pages": [
+        "Antes de que hubiera una casa, el manantial salía en seis lugares. Cada uno se cerró con una tapa de piedra, y de cada uno sube un pozo hasta una sala: la bodega, la consulta, la sala de calderas, la gran piscina, la lavandería y la capilla.\n\nMientras las seis tapas estén cerradas, el manantial se queda donde debe estar.",
+        "En tinta roja: Con una basta. Quien abre una tapa abre la casa.\n\nDebajo, en letras grandes y cuidadosas: Abrieron una. Nochevieja, un cuarto de hora antes de medianoche. Yo bajé y la cerré. Era demasiado tarde. G."
+      ]
+    },
+    "washing_book": {
+      "title": "Libro de la lavandería",
+      "pages": [
+        "Lunes: 41 batas de baño, blancas.\nMartes: las mismas 41. Siempre vuelven mojadas.\nMiércoles: 1 delantal, encerado, muy grande. En el bolsillo, una llave con una etiqueta: “Campanario”. La colgué del gancho del fondo, detrás de las sábanas.\nJueves: Él vino a buscar el delantal. No preguntó por la llave. Debe de tener otra. Dio las gracias."
+      ]
+    },
+    "shoe_list": {
+      "title": "Una lista, en letras grandes y cuidadosas",
+      "pages": [
+        "De señora, rojos. El izquierdo estaba en la piscina. Lo encontré a los once días. Ya está seco.\nDe caballero, marrones. Cordones nuevos.\nDe baile, plateados. El tacón está pegado.\nLas botas del conserje. Dice que no las necesita. Yo las lustro igual.\n\nCuarenta y un pares, y las botas. Todo seco.",
+        "Están tan fríos cuando se levantan. Los llevo de vuelta al agua, porque allí hace calor.\n\nCuando alguien diga quién fue, querrán irse a casa. Entonces necesitarán sus zapatos.\n\nG."
+      ]
+    }
+  },
+  "puzzles": {
+    "barometers": {
+      "title": "Tres barómetros",
+      "prompt": "Una placa de latón en el armario: “Ponga los barómetros como estaban la última noche del año”.",
+      "labels": [
+        "Valle",
+        "Casa",
+        "Cumbre"
+      ],
+      "marks": [
+        "Tempestad",
+        "Lluvia",
+        "Variable",
+        "Buen tiempo",
+        "Muy seco"
+      ],
+      "wrong": "Algo encaja en el armario, y vuelve a soltarse."
+    },
+    "valves": {
+      "title": "Tres válvulas",
+      "prompt": "Tres entradas, un caño, un frasco de cobre. El termómetro muestra la temperatura de la mezcla.",
+      "labels": [
+        "Manantial, 60",
+        "Retorno templado, 40",
+        "Deshielo, 10"
+      ],
+      "wrong": "Las tuberías dan golpes y el frasco se vacía. Esa no era la mezcla."
+    },
+    "bells": {
+      "title": "Cuatro campanas",
+      "prompt": "Cuatro campanas en un armazón de roble, cada una con un animal fundido en el bronce. Las cuerdas se pierden en el suelo.",
+      "labels": [
+        "Alondra",
+        "Buey",
+        "Mirlo",
+        "Ciervo"
+      ],
+      "wrong": "La última nota queda flotando en el aire. El agua no se mueve."
+    },
+    "safe": {
+      "title": "La caja fuerte del director",
+      "prompt": "Tres ruedas de números en una puerta de hierro. Debajo, alguien ha rayado: “Primero el baile. Después el doctor”.",
+      "labels": [
+        "Primera",
+        "Segunda",
+        "Tercera"
+      ],
+      "wrong": "La manija cede un poco, y luego ya no."
+    }
+  },
+  "dialogue": {
+    "opening": {
+      "lines": [
+        {
+          "text": "Kurhaus Nebelquell. La una y diez de la madrugada."
+        },
+        {
+          "text": "¿Christoph?"
+        },
+        {
+          "text": "Primero esa campana. Después las luces. Después algo altísimo se llevó a mi marido, y él le fue protestando por todo el pasillo."
+        },
+        {
+          "text": "La nieve bloquea la puerta principal. Muy bien. De todos modos no me voy sin él."
+        },
+        {
+          "text": "Hay luz en la conserjería."
+        }
+      ]
+    },
+    "call_1": {
+      "lines": [
+        {
+          "text": "¿Recepción? Quisiera presentar una queja sobre mi habitación."
+        },
+        {
+          "text": "¡Christoph! ¿Estás herido?"
+        },
+        {
+          "text": "Tengo los pies fríos. El resto está bien. Me han dejado junto a un manantial, debajo de la casa de baños, y se han ido. Hay un teléfono interno en la pared, así que llevo un rato llamando a todo el mundo."
+        },
+        {
+          "text": "Quédate ahí. Voy para allá."
+        },
+        {
+          "text": "Tengo las botas atrapadas en piedra blanca. Quedarme es lo único que puedo prometer."
+        },
+        {
+          "text": "A la casa de baños se llega por la galería de invierno. Está cerrada. Según esta lista, la llave la tiene la cocinera. La cocina está al otro lado del comedor."
+        },
+        {
+          "text": "¿Y la gente en bata?"
+        },
+        {
+          "text": "Va despacio. No dejes que te tome de la mano."
+        },
+        {
+          "text": "¿Jhon? Llévate la pistola del conserje. Y sin prisas. Más vale tarde que valiente."
+        }
+      ]
+    },
+    "locker": {
+      "lines": [
+        {
+          "text": "Detrás de la mantequilla. Gracias, cocinera."
+        },
+        {
+          "text": "Ahora, la galería de invierno. Al norte del vestíbulo."
+        }
+      ]
+    },
+    "cabinet": {
+      "lines": [
+        {
+          "text": "La llave del doctor. Al extremo este de la galería."
+        },
+        {
+          "text": "Y no soy el único que ha oído ese clic."
+        }
+      ]
+    },
+    "call_2": {
+      "lines": [
+        {
+          "text": "Hidroterapia, buenas noches."
+        },
+        {
+          "text": "¿Cómo sabías que era yo?"
+        },
+        {
+          "text": "Eres el único huésped que contesta."
+        },
+        {
+          "text": "Escucha. La costra ha sellado la puerta de ahí a la casa de baños. El agua tibia la abre, pero la bomba necesita un fusible. Hay repuestos abajo, en la sala de calderas, en el banco de trabajo."
+        },
+        {
+          "text": "¿Qué tal los pies?"
+        },
+        {
+          "text": "Se siguen quejando, así que siguen siendo míos. Otra cosa."
+        },
+        {
+          "text": "He perdido el anillo. Se me salió cuando él me llevaba por la casa de baños. Lo oí caer por el desagüe."
+        },
+        {
+          "text": "Lo encontraré."
+        },
+        {
+          "text": "Primero el fusible. Después yo. El anillo va tercero."
+        },
+        {
+          "text": "Pero va."
+        }
+      ]
+    },
+    "glocke": {
+      "lines": [
+        {
+          "text": "Un fusible. Casi ha sido demasiado fácil."
+        },
+        {
+          "text": "Una campana dobla. Cerca, y luego más cerca."
+        },
+        {
+          "text": "Tú eres el que se lo llevó."
+        },
+        {
+          "text": "Está entre la escalera y yo. Hay otra puerta, junto a la luz verde."
+        }
+      ]
+    },
+    "shaken": {
+      "lines": [
+        {
+          "text": "Sigue caminando como si nada. Para él soy una toalla tirada en el suelo."
+        },
+        {
+          "text": "La conserjería. La estufa. Un minuto, y de vuelta a esa bomba."
+        }
+      ]
+    },
+    "call_3": {
+      "lines": [
+        {
+          "text": "He oído la campana. ¿Estás ahí?"
+        },
+        {
+          "text": "Aquí estoy. Él y yo ya nos conocemos."
+        },
+        {
+          "text": "¿Y?"
+        },
+        {
+          "text": "Es muy alto."
+        },
+        {
+          "text": "Tararea, ¿sabes? Cuando cree que nadie lo escucha. Le he dicho que desafina."
+        },
+        {
+          "text": "Una bengala lo frena. Muchos perdigones también. No intentes ganar, Jhon. Tú procura estar en otra parte."
+        },
+        {
+          "text": "Tengo el fusible. Ya casi estoy."
+        },
+        {
+          "text": "Bien. Yo no me muevo de aquí. Literalmente."
+        }
+      ]
+    },
+    "pump_on": {
+      "lines": [
+        {
+          "text": "Las tuberías han despertado. Y el ascensor del vestíbulo, por lo que se oye. Ahora, las válvulas."
+        }
+      ]
+    },
+    "flask": {
+      "lines": [
+        {
+          "text": "Treinta y ocho grados exactos."
+        },
+        {
+          "text": "Aguanta, Christoph. Te llevo un baño de pies."
+        }
+      ]
+    },
+    "baths_enter": {
+      "lines": [
+        {
+          "text": "Al norte hay una compuerta, y toda la piscina se apoya en ella."
+        },
+        {
+          "text": "Cuatro campanas. La norma de la casa, ahí al lado, hablaba de campanas."
+        }
+      ]
+    },
+    "drained": {
+      "lines": [
+        {
+          "text": "Ya se va el agua. La compuerta está libre."
+        },
+        {
+          "text": "Lo que cayó por este desagüe ya estará en el filtro de la sala de calderas."
+        }
+      ]
+    },
+    "found": {
+      "lines": [
+        {
+          "text": "Llegas tarde."
+        },
+        {
+          "text": "Dijiste que más valía tarde."
+        },
+        {
+          "text": "Lo dije. He tenido tiempo de pensarlo mejor. Ven aquí, y cuidado con el borde."
+        }
+      ]
+    },
+    "rescue": {
+      "lines": [
+        {
+          "text": "El agua tibia corre sobre la costra, que se agrieta y se desprende como cáscara de huevo."
+        },
+        {
+          "text": "Ah, qué gusto. ¿Treinta y ocho?"
+        },
+        {
+          "text": "Treinta y ocho exactos."
+        },
+        {
+          "text": "Me casé con un profesional."
+        },
+        {
+          "text": "¿Puedes caminar?"
+        },
+        {
+          "text": "Puedo caminar, puedo correr y puedo abrir el teleférico. Cuando él me dejó aquí, le quité esto del cinturón. Iba tarareando. Ni se enteró."
+        },
+        {
+          "text": "Christoph."
+        },
+        {
+          "text": "Si me abrazas ahora, lloro, y entonces nos atrapan a los dos. En el teleférico. ¿Prometido?"
+        },
+        {
+          "text": "Prometido."
+        }
+      ]
+    },
+    "ring_alone": {
+      "lines": [
+        {
+          "text": "El filtro ya está seco. Entre horquillas de pelo y la llave de una habitación hay un sencillo anillo de oro."
+        },
+        {
+          "text": "Ahí estás."
+        },
+        {
+          "text": "Dirá que nunca lo dudó."
+        }
+      ]
+    },
+    "ring_together": {
+      "lines": [
+        {
+          "text": "El filtro ya está seco. Entre horquillas de pelo y la llave de una habitación hay un sencillo anillo de oro."
+        },
+        {
+          "text": "¿Qué era eso?"
+        },
+        {
+          "text": "Una arandela."
+        },
+        {
+          "text": "No has conseguido mentirme ni una sola vez."
+        },
+        {
+          "text": "Es una arandela muy bonita."
+        }
+      ]
+    },
+    "walk_baths": {
+      "lines": [
+        {
+          "text": "Se han levantado otra vez."
+        },
+        {
+          "text": "Quédate detrás de mí."
+        },
+        {
+          "text": "Estoy detrás de ti. El mismo acuerdo que con las arañas."
+        }
+      ]
+    },
+    "walk_gallery": {
+      "lines": [
+        {
+          "text": "Mira esa nieve. Cualquier otra noche me parecería romántica."
+        },
+        {
+          "text": "El año que viene, al mar."
+        }
+      ]
+    },
+    "walk_lobby": {
+      "lines": [
+        {
+          "text": "¿Sigue encendida la estufa de la conserjería? Siéntate un minuto. Yo vigilo la puerta."
+        }
+      ]
+    },
+    "station_enter": {
+      "lines": [
+        {
+          "text": "Ahí está la cabina. El panel, en la pared izquierda. Déjame un minuto a solas con ella."
+        },
+        {
+          "text": "Los del andén no se mueven."
+        },
+        {
+          "text": "Echemos un buen vistazo antes de que yo haga ruido."
+        }
+      ]
+    },
+    "start_car": {
+      "lines": [
+        {
+          "text": "Un motor viejo, con el mal genio de los motores viejos. Tengo que quedarme en el panel. Tú no dejes que se acerquen."
+        },
+        {
+          "text": "¿Cuánto tiempo?"
+        },
+        {
+          "text": "Un minuto y medio. Menos, si le hablo con educación."
+        },
+        {
+          "text": "¡Jhon! Ahora sí se mueven."
+        }
+      ]
+    },
+    "finale_quarter": {
+      "lines": [
+        {
+          "text": "¡Está arrancando! ¡Le caigo bien!"
+        }
+      ]
+    },
+    "finale_bell": {
+      "lines": [
+        {
+          "text": "Esa es su campana. Creo que quiere recuperar su llave."
+        }
+      ]
+    },
+    "finale_flare": {
+      "lines": [
+        {
+          "text": "¡Hay una caja de emergencia bajo el panel! ¡Atrápala!"
+        }
+      ]
+    },
+    "finale_soon": {
+      "lines": [
+        {
+          "text": "¡Ya casi! ¡Ve caminando hacia la cabina!"
+        }
+      ]
+    },
+    "finale_ready": {
+      "lines": [
+        {
+          "text": "¡Ya está! ¡Adentro, adentro, adentro!"
+        }
+      ]
+    },
+    "end_ring": {
+      "lines": [
+        {
+          "text": "El freno se suelta. La cabina deja el andén y se balancea sobre la nieve."
+        },
+        {
+          "text": "Dame la mano. No, la otra."
+        },
+        {
+          "text": "Jhon."
+        },
+        {
+          "text": "Ha dado un buen rodeo. Igual que yo."
+        },
+        {
+          "text": "A oscuras, en esa casa, con él detrás. Y te detuviste a buscar mi anillo."
+        },
+        {
+          "text": "Dijiste que iba tercero."
+        },
+        {
+          "text": "Ven aquí."
+        },
+        {
+          "text": "Muy abajo, la campana dobla una vez. No vuelve a sonar."
+        }
+      ]
+    },
+    "end_rescued": {
+      "lines": [
+        {
+          "text": "El freno se suelta. La cabina deja el andén y se balancea sobre la nieve."
+        },
+        {
+          "text": "Siento la mano rara sin el anillo."
+        },
+        {
+          "text": "Encontraremos otro."
+        },
+        {
+          "text": "Ese no habrá estado en el fondo de un balneario."
+        },
+        {
+          "text": "No. Pero tú estás aquí. Yo vine por ti."
+        },
+        {
+          "text": "Hazme sitio. Tengo frío, y tú das calor."
+        }
+      ]
+    },
+    "end_late": {
+      "lines": [
+        {
+          "text": "La primera luz toca el cable. Arriba, en alguna parte, cae el freno."
+        },
+        {
+          "text": "No. No, no, no."
+        },
+        {
+          "text": "Cerrado hasta el anochecer. Idea de la compañía de seguros."
+        },
+        {
+          "text": "Lo siento. He sido demasiado lento."
+        },
+        {
+          "text": "Has pasado por todo eso para sentarte conmigo en un banco. He tenido mañanas mucho peores."
+        }
+      ]
+    },
+    "heart": {
+      "lines": [
+        {
+          "text": "“Für Jhon”. Le falta un mordisco."
+        },
+        {
+          "text": "Era para mañana por la mañana. Ha sido una noche larga."
+        },
+        {
+          "text": "Escribiste mi nombre con glaseado."
+        },
+        {
+          "text": "Y mordí con cuidado de no tocarlo."
+        }
+      ]
+    },
+    "upstairs": {
+      "lines": [
+        {
+          "text": "Funciona. Una bomba, y el ascensor vuelve a saber para qué sirve."
+        },
+        {
+          "text": "Cuántas puertas. Será mejor que lo apunte todo."
+        },
+        {
+          "text": "El cuaderno que me regaló Christoph por Navidad. Era para dibujar. Tendrá que servir."
+        }
+      ]
+    },
+    "call_4": {
+      "lines": [
+        {
+          "text": "Planta de arriba, buenas noches. ¿Tiene usted reserva?"
+        },
+        {
+          "text": "¡Christoph! ¿Aquí arriba también puedes llamar?"
+        },
+        {
+          "text": "He repasado toda la lista dos veces. Aquí abajo no hay mucho más que hacer. Jhon, ¿las tuberías también te hablan a ti?"
+        },
+        {
+          "text": "Sisean."
+        },
+        {
+          "text": "Preguntan. Toda la noche, y siempre la misma palabra. ¿Quién?"
+        },
+        {
+          "text": "¿Quién qué?"
+        },
+        {
+          "text": "En mi manantial flota una vieja invitación. En la Nochevieja de 1962 hubo un baile de máscaras, y a las once empezaba un juego. Alguien con máscara comete un crimen. Los demás averiguan quién, con qué y dónde."
+        },
+        {
+          "text": "Esa noche alguien cometió uno de verdad. Abrió el viejo manantial, a propósito. Y nadie ha dicho nunca quién fue."
+        },
+        {
+          "text": "Y eso es lo que no los deja dormir."
+        },
+        {
+          "text": "A mí tampoco me dejaría."
+        },
+        {
+          "text": "Los huéspedes escribieron lo que vieron. Notas negras con el borde plateado. Deben de estar por toda la casa, también abajo."
+        },
+        {
+          "text": "He pasado junto a ellas toda la noche. Pensaba que eran facturas."
+        },
+        {
+          "text": "Léelas. Y apúntalo todo."
+        },
+        {
+          "text": "Tengo aquí tu cuaderno. Iba a dibujar montañas en él."
+        },
+        {
+          "text": "No se van a ir a ninguna parte. ¿Jhon? Esto puede esperar. Yo también puedo esperar."
+        }
+      ]
+    },
+    "room22_enter": {
+      "lines": [
+        {},
+        {}
+      ]
+    },
+    "mask_taken": {
+      "lines": [
+        {
+          "text": "Una liebre. De todos los animales de esta casa me toca el que sale corriendo."
+        },
+        {
+          "text": "Ahora el portero mecánico me dejará entrar en el salón de baile."
+        }
+      ]
+    },
+    "tower_key": {
+      "lines": [
+        {
+          "text": "“Campanario”. Es la puerta de la capilla."
+        },
+        {
+          "text": "Y detrás de mí, alguien acaba de salir del lavado."
+        }
+      ]
+    },
+    "ballroom_enter": {
+      "lines": [
+        {
+          "text": "Volvieron a subir para bailar."
+        },
+        {
+          "text": "El reloj grande tiene tres aros de latón. Quién. Con qué. Dónde."
+        }
+      ]
+    },
+    "tower_enter": {
+      "lines": [
+        {
+          "text": "Aquí vive él."
+        },
+        {
+          "text": "Cuántos zapatos. Se los quitó a todos para que no se mojaran."
+        }
+      ]
+    },
+    "accuse_wrong": {
+      "lines": [
+        {
+          "text": "No del todo. Pero el aro que se enciende está bien, y encendido se queda."
+        }
+      ]
+    },
+    "confess_tobler": {
+      "lines": [
+        {
+          "text": "El reloj da las doce. Esta vez sigue andando. Entre dos espejos, alguien con máscara se separa de la pared."
+        },
+        {
+          "text": "El agua cerró todas las heridas que le enseñé. Yo solo quería ver de qué era capaz si había más."
+        },
+        {
+          "text": "Nadie había pedido un doctor."
+        },
+        {
+          "text": "Cuarenta y un pacientes, y en sesenta años no se ha muerto ni uno. A eso lo llamé un éxito."
+        },
+        {
+          "text": "No están bien. Quisiera que eso constara en la ficha."
+        },
+        {
+          "text": "Por toda la casa se van tumbando, uno tras otro. Solo la máscara sigue en pie."
+        }
+      ]
+    },
+    "confess_wimmer": {
+      "lines": [
+        {
+          "text": "El reloj da las doce. Esta vez sigue andando. Entre dos espejos, alguien con máscara se separa de la pared."
+        },
+        {
+          "text": "Yo tenía veintitrés años. Era la mejor noche de mi vida, y a medianoche iban a encender las luces."
+        },
+        {
+          "text": "Abrí el manantial para que no se acabara."
+        },
+        {
+          "text": "Y no se acabó."
+        },
+        {
+          "text": "No. Resulta que eso es lo peor que le puede pasar a una fiesta."
+        },
+        {
+          "text": "Por toda la casa se van tumbando, uno tras otro. Solo la máscara sigue en pie."
+        }
+      ]
+    },
+    "confess_kern": {
+      "lines": [
+        {
+          "text": "El reloj da las doce. Esta vez sigue andando. Entre dos espejos, alguien con máscara se separa de la pared."
+        },
+        {
+          "text": "Cada temporada se iban todos, y yo me quedaba en la puerta sosteniendo el paraguas. Un invierno quise que se quedaran."
+        },
+        {
+          "text": "Usted llevaba el libro. Lo apuntó todo."
+        },
+        {
+          "text": "Todo menos una línea. Dejé la pistola, la radio y la estufa encendida para quien supiera leer ese hueco."
+        },
+        {
+          "text": "Se ha tomado usted su tiempo, señor. Gracias por venir."
+        },
+        {
+          "text": "Por toda la casa se van tumbando, uno tras otro. Solo la máscara sigue en pie."
+        }
+      ]
+    },
+    "confess_moser": {
+      "lines": [
+        {
+          "text": "El reloj da las doce. Esta vez sigue andando. Entre dos espejos, alguien con máscara se separa de la pared."
+        },
+        {
+          "text": "Me lo devolvieron todo. El caldo, la trucha, la ternera. Agua, decían. Solo agua."
+        },
+        {
+          "text": "Así que les di agua."
+        },
+        {
+          "text": "Usted guardó la llave en frío, para que él no la encontrara. Y nos dejó las recetas."
+        },
+        {
+          "text": "Se cocina para quien queda. ¿Cerró usted la puerta de la cámara fría?"
+        },
+        {
+          "text": "Por toda la casa se van tumbando, uno tras otro. Solo la máscara sigue en pie."
+        }
+      ]
+    },
+    "confess_quell": {
+      "lines": [
+        {
+          "text": "El reloj da las doce. Esta vez sigue andando. Entre dos espejos, alguien con máscara se separa de la pared."
+        },
+        {
+          "text": "La casa estaba en la ruina. El seguro pagaba los daños por agua. Lo había leído dos veces."
+        },
+        {
+          "text": "Un sótano mojado, pensé. Un pequeño escándalo, y en primavera un tejado nuevo."
+        },
+        {
+          "text": "Cuarenta y una personas."
+        },
+        {
+          "text": "Llevo sesenta años haciendo la suma. Nunca me sale."
+        },
+        {
+          "text": "Por toda la casa se van tumbando, uno tras otro. Solo la máscara sigue en pie."
+        }
+      ]
+    },
+    "confess_lenz": {
+      "lines": [
+        {
+          "text": "El reloj da las doce. Esta vez sigue andando. Entre dos espejos, alguien con máscara se separa de la pared."
+        },
+        {
+          "text": "El cable tenía una grieta. Se lo dije al director, se lo dije al doctor, se lo dije a la cocinera. Todos tenían que ir al baile."
+        },
+        {
+          "text": "Pasada la medianoche, cuarenta y una personas iban a querer bajar. Pensé: con el sótano mojado se quedarán arriba."
+        },
+        {
+          "text": "No bajó nadie."
+        },
+        {
+          "text": "Lo arreglé a la mañana siguiente. Aguanta. Pueden fiarse, los dos."
+        },
+        {
+          "text": "Por toda la casa se van tumbando, uno tras otro. Solo la máscara sigue en pie."
+        }
+      ]
+    },
+    "truth_told": {
+      "lines": [
+        {
+          "text": "Escucha. Se están tumbando. Todos."
+        },
+        {
+          "text": "Todos menos la máscara."
+        }
+      ]
+    },
+    "truth_told_together": {
+      "lines": [
+        {
+          "text": "Cuarenta y uno. He contado los golpes."
+        },
+        {
+          "text": "¿Y la máscara?"
+        },
+        {
+          "text": "La máscara no tiene sueño. Corre, por favor."
+        }
+      ]
+    },
+    "office_22": {
+      "lines": [
+        {
+          "text": "Era Olivia. No quiere que la molesten."
+        }
+      ]
+    },
+    "walk_corridor": {
+      "lines": [
+        {
+          "text": "Llamé a recepción para quejarme de mi habitación. Ahora puedo quejarme en persona."
+        },
+        {
+          "text": "La tuya era la del manantial."
+        }
+      ]
+    },
+    "walk_room22": {
+      "lines": [
+        {},
+        {},
+        {}
+      ]
+    },
+    "room22_rest": {
+      "lines": [
+        {
+          "text": "Se sientan en el borde de la cama, uno al lado del otro. Fuera casi ha dejado de nevar."
+        },
+        {
+          "text": "El café está frío."
+        },
+        {
+          "text": "Lleva ahí desde medianoche."
+        },
+        {
+          "text": "Los he tomado peores. He tomado el del hotel."
+        },
+        {
+          "text": "He tenido miedo todo el tiempo."
+        },
+        {
+          "text": "Yo también. ¿Por qué crees que no dejaba de llamar?"
+        },
+        {
+          "text": "Dos minutos más. Y luego, a casa."
+        },
+        {
+          "text": "Dos minutos más."
+        }
+      ]
+    },
+    "walk_room14": {
+      "lines": [
+        {
+          "text": "Adele Wimmer. El diario de la sala de lectura era suyo."
+        },
+        {
+          "text": "Colgó el vestido para el próximo baile."
+        },
+        {
+          "text": "Pues vamos a averiguar por qué no lo hubo."
+        }
+      ]
+    },
+    "walk_cardroom": {
+      "lines": [
+        {
+          "text": "Alguien comete un crimen, y todos a adivinar hasta medianoche. Yo a las diez ya estaría en la cama."
+        },
+        {
+          "text": "Tú lo habrías sabido antes de la sopa."
+        },
+        {
+          "text": "Y a las diez, en la cama."
+        }
+      ]
+    },
+    "walk_ballroom": {
+      "lines": [
+        {
+          "text": "Todavía me debes un baile. El de nuestra boda."
+        },
+        {
+          "text": "Yo bailé. Tú contabas los pasos."
+        },
+        {
+          "text": "Alguien tiene que hacerlo."
+        }
+      ]
+    },
+    "walk_direction": {
+      "lines": [
+        {
+          "text": "El director le debía dinero hasta a su afinador de piano."
+        },
+        {
+          "text": "¿Eso es un motivo?"
+        },
+        {
+          "text": "En mi familia lo sería."
+        }
+      ]
+    },
+    "walk_surgery": {
+      "lines": [
+        {
+          "text": "Una tabla de letras, como en el oculista. La última línea, por favor."
+        },
+        {
+          "text": "“No beba el agua”."
+        },
+        {
+          "text": "Excelente. Tú no necesitas gafas. Yo sí."
+        }
+      ]
+    },
+    "walk_chapel": {
+      "lines": [
+        {
+          "text": "Las enciende él. Una por cada huésped. Cada noche."
+        },
+        {
+          "text": "Y tú le dijiste que desafina."
+        },
+        {
+          "text": "Le pediré perdón."
+        }
+      ]
+    },
+    "walk_tower": {
+      "lines": [
+        {
+          "text": "Mira las esquinas de esa cama. Alguien le enseñó el oficio, y se lo enseñó bien."
+        },
+        {
+          "text": "Y lleva sesenta años cuidando los zapatos de todos, para que estén secos."
+        },
+        {
+          "text": "Jhon, creo que ya no le guardo rencor."
+        }
+      ]
+    },
+    "walk_laundry": {
+      "lines": [
+        {
+          "text": "Solo veo pies."
+        },
+        {
+          "text": "Los de las botas de esquí son los míos."
+        },
+        {
+          "text": "¿Y de quién son los de al lado?"
+        }
+      ]
+    },
+    "walk_winecellar": {
+      "lines": [
+        {
+          "text": "Un 1959. Fue un año muy bueno."
+        },
+        {
+          "text": "No vamos a parar por el vino."
+        },
+        {
+          "text": "Solo leo la etiqueta. Estoy de vacaciones."
+        }
+      ]
+    },
+    "start_car_quiet": {
+      "lines": [
+        {
+          "text": "Un motor viejo, con el mal genio de los motores viejos. Un minuto y medio, si le hablo con educación."
+        },
+        {
+          "text": "En el andén no se levanta nadie."
+        },
+        {
+          "text": "Están dormidos. A eso podría acostumbrarme."
+        },
+        {
+          "text": "Pero la máscara nunca se tumbó. Vigila la puerta, Jhon."
+        }
+      ]
+    },
+    "finale_mask": {
+      "lines": [
+        {
+          "text": "¡Ahí está la máscara! ¡No dejes que se te acerque!"
+        }
+      ]
+    },
+    "finale_his_bell": {
+      "lines": [
+        {
+          "text": "Esa es su campana."
+        },
+        {
+          "text": "¡Jhon! No te está mirando a ti."
+        }
+      ]
+    },
+    "finale_taken": {
+      "lines": [
+        {
+          "text": "Ha levantado a la máscara y se la ha llevado, sin más."
+        },
+        {
+          "text": "Lleva sesenta años buscando a la persona correcta."
+        }
+      ]
+    },
+    "end_peace": {
+      "lines": [
+        {
+          "text": "El freno se suelta. La cabina deja el andén y se balancea sobre la nieve."
+        },
+        {
+          "text": "Escucha."
+        },
+        {
+          "text": "No oigo nada."
+        },
+        {
+          "text": "A eso me refiero."
+        },
+        {
+          "text": "No he encontrado tu anillo, Christoph."
+        },
+        {
+          "text": "Entonces tendrás que pedirme la mano otra vez."
+        },
+        {
+          "text": "¿Ahora?"
+        },
+        {
+          "text": "No tengo otros planes."
+        }
+      ]
+    },
+    "end_midnight": {
+      "lines": [
+        {
+          "text": "La cabina está lista. En el andén, junto a su puerta, hay una campana de bronce."
+        },
+        {
+          "text": "Es la suya."
+        },
+        {
+          "text": "Detrás del torno, alguien muy alto les da la espalda. Sin la campana parece casi tímido."
+        },
+        {
+          "text": "¿Herr Glocke? Cuando tararea, ¿es porque está contento?"
+        },
+        {
+          "text": "Durante un rato solo se oye el viento. Luego tararea. No falla ni una nota."
+        },
+        {
+          "text": "Lo retiro. Nunca desafinó. Era la campana."
+        },
+        {
+          "text": "El freno se suelta. La cabina sale sobre la nieve, y el tarareo se va haciendo pequeño detrás de ellos."
+        },
+        {
+          "text": "Dame la mano. Dijiste que el anillo iba tercero."
+        },
+        {
+          "text": "Jhon."
+        },
+        {
+          "text": "Ven aquí."
+        }
+      ]
+    },
+    "end_guests": {
+      "lines": [
+        {
+          "text": "Dos nombres en el libro de huéspedes, uno debajo del otro. La tinta se seca al instante."
+        },
+        {
+          "text": "Entonces se encienden las luces. Todas, en todas las plantas. Y en el salón de baile, el gramófono da un salto."
+        },
+        {
+          "text": "Eso ya no es un vals."
+        },
+        {
+          "text": "Eso es salsa. Dame las manos."
+        },
+        {
+          "text": "Uno, dos, tres. Cinco, seis, siete. ¿Qué ha sido del cuatro?"
+        },
+        {
+          "text": "En el cuatro se sonríe."
+        },
+        {
+          "text": "Cuarenta y tres personas bailan salsa, y nadie pisa a nadie. Una de ellas cuenta en voz alta."
+        }
+      ]
+    },
+    "upstairs_together": {
+      "lines": [
+        {
+          "text": "Las tuberías de ahí abajo me han preguntado lo mismo toda la noche. ¿Quién?"
+        },
+        {
+          "text": "¿Quién qué?"
+        },
+        {
+          "text": "Quién abrió el viejo manantial. Nochevieja de 1962, en un baile de máscaras, a propósito. Y nadie ha dicho nunca quién fue."
+        },
+        {
+          "text": "Y eso es lo que no los deja dormir."
+        },
+        {
+          "text": "A mí tampoco me dejaría."
+        },
+        {
+          "text": "Los huéspedes escribieron lo que vieron. Notas negras con el borde plateado. Deben de estar por toda la casa, también abajo."
+        },
+        {
+          "text": "He pasado junto a ellas toda la noche. Pensaba que eran facturas."
+        },
+        {
+          "text": "Será mejor apuntarlo todo."
+        },
+        {
+          "text": "En el cuaderno que me regalaste. Iba a dibujar montañas en él."
+        },
+        {
+          "text": "No se van a ir a ninguna parte."
+        }
+      ]
+    }
+  },
+  "goals": [
+    {
+      "text": "Hay luz en la conserjería, al oeste del vestíbulo. Mira allí primero."
+    },
+    {
+      "text": "La cocinera tiene la llave de la galería. La cocina está más allá del comedor."
+    },
+    {
+      "text": "La llave del doctor está en la sala de lectura, en el extremo oeste de la galería de invierno. Ajusta los tres barómetros."
+    },
+    {
+      "text": "Hidroterapia está en el extremo este de la galería. Su bomba necesita un fusible. Hay repuestos abajo, en la sala de calderas."
+    },
+    {
+      "text": "Aléjate de Herr Glocke. Hay otra puerta junto a la luz verde."
+    },
+    {
+      "text": "Pon el fusible en el panel de la bomba, en Hidroterapia."
+    },
+    {
+      "text": "Mezcla agua a 38 grados exactos con las tres válvulas."
+    },
+    {
+      "text": "Vierte el agua tibia en la puerta de la casa de baños. Luego vacía la gran piscina con las cuatro campanas."
+    },
+    {
+      "text": "Por la compuerta de la casa de baños se baja hasta Christoph."
+    },
+    {
+      "text": "Lleva a Christoph al teleférico: por la galería y el puente."
+    },
+    {
+      "text": "Aguanta hasta que la cabina tenga corriente."
+    },
+    {
+      "text": "Sube a la cabina con Christoph antes de la primera luz."
+    }
+  ],
+  "endings": {
+    "ring": {
+      "title": "Donde debe estar",
+      "text": [
+        "El sol asomó por la cresta cuando iban a medio camino, y todo el valle se tiñó de rosa.",
+        "Abajo, alguien les preguntó qué tal el hotel. Christoph lo pensó. “Tranquilo”, dijo, “salvo por el personal”.",
+        "No soltó la mano de Jhon en todo el camino a casa. El anillo se quedó en su dedo."
+      ]
+    },
+    "rescued": {
+      "title": "En casa por la mañana",
+      "text": [
+        "Vieron cómo el Kurhaus se hacía pequeño, hasta no ser más que una ventana oscura en la nieve.",
+        "Jhon se durmió en el hombro de Christoph antes de llegar al valle.",
+        "En la sala de calderas, en un filtro seco desde hacía horas, quedó un sencillo anillo de oro."
+      ]
+    },
+    "late": {
+      "title": "Hasta el anochecer",
+      "text": [
+        "Salió el sol. Abajo, en la casa, las campanas callaron una tras otra.",
+        "Atrancaron la puerta de la estación, compartieron lo que quedaba del café bueno y se sentaron muy juntos a esperar.",
+        "Al anochecer volvería a andar el teleférico. Y él también."
+      ]
+    },
+    "peace": {
+      "title": "La casa duerme",
+      "text": [
+        "Detrás de ellos, las ventanas se fueron apagando una tras otra, como cuando la gente simplemente se va a dormir.",
+        "“Daños por agua”, dijo Christoph cuando alguien preguntó por el hotel. “Pero ya se ha secado”.",
+        "El dos de enero se pararon delante del escaparate de una joyería. Christoph eligió el anillo más sencillo de todos."
+      ]
+    },
+    "midnight": {
+      "title": "Cuarenta y uno, y dos",
+      "text": [
+        "En primavera volvieron los dos, con flores. En la capilla había cuarenta y un nombres, y todos los picaportes de la casa brillaban.",
+        "En el andén había una campana de bronce, puesta boca arriba. Alguien había plantado en ella campanillas de invierno.",
+        "El anillo siguió en su dedo. También en el agua. Sobre todo en el agua."
+      ]
+    },
+    "guests": {
+      "title": "Huéspedes permanentes",
+      "text": [
+        "Algunas noches, la radio del valle capta salsa de una emisora que nadie conoce.",
+        "En el libro de huéspedes hay una anotación nueva, debajo de la de Nochevieja: “Agua excelente. Personal atento. Nos quedamos”.",
+        "El desayuno se sirve hasta el mediodía. Nadie ha pedido nunca la cuenta."
+      ]
+    }
+  },
+  "enemyTypes": {
+    "steeped_a": {
+      "name": "Huésped encalado"
+    },
+    "steeped_b": {
+      "name": "Empleado encalado"
+    },
+    "steeped_c": {
+      "name": "Bañista encalado"
+    },
+    "steeped_d": {
+      "name": "Bailarín encalado"
+    },
+    "guilty": {
+      "name": "Alguien con máscara"
+    }
+  },
+  "finale": {
+    "doorText": "Ahora no. A la cabina, los dos."
+  },
+  "case": {
+    "columns": {
+      "who": {
+        "title": "Quién",
+        "options": {
+          "tobler": {
+            "name": "Dr. Emil Tobler",
+            "role": "el doctor",
+            "text": "Fuma, y se lo prohíbe a sus pacientes. Usa la mano derecha; sus recetas no hay quien las lea. No cojea: camina recto como una regla."
+          },
+          "wimmer": {
+            "name": "Adele Wimmer",
+            "role": "la huésped de la habitación 14",
+            "text": "No fuma, ni ha fumado nunca. Usa la mano izquierda, y a mucha honra. No cojea: baila hasta que se le rompen los zapatos."
+          },
+          "kern": {
+            "name": "Alois Kern",
+            "role": "el conserje",
+            "text": "Fuma en la puerta de atrás, haga el tiempo que haga. Usa la mano derecha. Cojea desde que un baúl le cayó en el pie."
+          },
+          "moser": {
+            "name": "Resi Moser",
+            "role": "la cocinera",
+            "text": "No fuma, ni deja que nadie fume en su cocina. Usa la mano izquierda para remover la sopa. Cojea, y más cuando nieva."
+          },
+          "quell": {
+            "name": "Leopold Quell",
+            "role": "el director",
+            "text": "Fuma los puros de los demás. Usa la mano izquierda para firmar, y ninguna de las dos para pagar. No cojea: camina como si la casa fuera suya."
+          },
+          "lenz": {
+            "name": "Ottilie Lenz",
+            "role": "la ingeniera del teleférico",
+            "text": "No fuma, con tanta grasa alrededor. Usa la mano derecha, y sus herramientas también. Cojea: una vez bajó al valle subida al techo de la cabina."
+          }
+        }
+      },
+      "tool": {
+        "title": "Con qué",
+        "options": {
+          "ice_axe": {
+            "name": "Piolet",
+            "text": "Suena a metal: es de acero de punta a punta. Pesa poco y cabe en una mochila. No deja hollín: solo ha visto nieve."
+          },
+          "brine_cask": {
+            "name": "Barril de salmuera",
+            "text": "No suena a metal: es de roble y está lleno hasta arriba. Pesa mucho. No deja hollín, solo olor a pepinillos."
+          },
+          "poker": {
+            "name": "Atizador",
+            "text": "Suena a metal: es de hierro. Pesa poco. Deja hollín, porque vive en la chimenea."
+          },
+          "coal_shovel": {
+            "name": "Pala de carbón",
+            "text": "No suena a metal: es de una sola pieza de roble, para el carbón mojado. Pesa mucho. Deja hollín en todo."
+          },
+          "sluice_wheel": {
+            "name": "Rueda de la compuerta",
+            "text": "Suena a metal: es de bronce, y si se cae resuena un minuto entero. Pesa mucho. No deja hollín: siempre está limpia y pulida."
+          },
+          "blasting_charge": {
+            "name": "Carga explosiva",
+            "text": "No suena a metal: va envuelta en papel encerado. Otro ruido sí que hace. Pesa poco, como una barra de pan. Deja hollín."
+          }
+        }
+      },
+      "place": {
+        "title": "Dónde",
+        "options": {
+          "winecellar": {
+            "name": "Bodega",
+            "text": "Está bajo tierra. No tiene azulejos, solo piedra. Hace frío; si no, el vino se quejaría."
+          },
+          "surgery": {
+            "name": "Consulta",
+            "text": "No está bajo tierra. Tiene azulejos, fáciles de limpiar. Hace frío: se ruega a los pacientes que sean breves."
+          },
+          "boiler": {
+            "name": "Sala de calderas",
+            "text": "Está bajo tierra. No tiene azulejos, solo ladrillo y piedra. Hace calor en cualquier época del año."
+          },
+          "baths": {
+            "name": "Gran piscina",
+            "text": "No está bajo tierra: tiene el techo de cristal. Tiene azulejos. Hace calor, y las palmeras lo agradecen."
+          },
+          "laundry": {
+            "name": "Lavandería",
+            "text": "Está bajo tierra. Tiene azulejos, siempre mojados. Hace calor, con tanta ropa hirviendo."
+          },
+          "chapel": {
+            "name": "Capilla",
+            "text": "No está bajo tierra. No tiene azulejos, solo piedra. Hace frío, tanto que los himnos se ven."
+          }
+        }
+      }
+    },
+    "facts": {
+      "smokes": {
+        "title": "El guante",
+        "yes": {
+          "label": "fuma",
+          "means": "La persona culpable fuma.",
+          "text": "Recogí un guante blanco delante de la sala de juegos. Se le había caído a la persona de la máscara. Dentro había ceniza, y dos de los dedos estaban amarillos.\n\nMesa cuatro"
+        },
+        "no": {
+          "label": "no fuma",
+          "means": "La persona culpable no fuma.",
+          "text": "Le ofrecí un puro a la persona de la máscara, por cortesía. Un guante blanco lo apartó, y el otro espantó mi humo.\n\nMesa cuatro"
+        }
+      },
+      "left": {
+        "title": "La firma",
+        "yes": {
+          "label": "usa la mano izquierda",
+          "means": "La persona culpable usa la mano izquierda.",
+          "text": "Todos firmamos el menú de nuestra mesa, de recuerdo. La firma de la persona de la máscara está corrida de la primera letra a la última. Eso pasa cuando se escribe con la mano izquierda, que va pasando sobre la tinta fresca.\n\nMesa uno"
+        },
+        "no": {
+          "label": "usa la mano derecha",
+          "means": "La persona culpable usa la mano derecha.",
+          "text": "Todos firmamos el menú de nuestra mesa, de recuerdo. La persona de la máscara escribió con la mano derecha, y en la izquierda sostenía una copa llena. Ni una gota derramada, ni una letra corrida.\n\nMesa uno"
+        }
+      },
+      "limps": {
+        "title": "La escalera",
+        "yes": {
+          "label": "cojea",
+          "means": "La persona culpable cojea.",
+          "text": "Estaba en la escalera, con los zapatos quitados, cuando subió la persona de la máscara. Un pie subía cada escalón. El otro iba detrás, a rastras.\n\nMesa seis"
+        },
+        "no": {
+          "label": "no cojea",
+          "means": "La persona culpable no cojea.",
+          "text": "Estaba en la escalera, con los zapatos quitados, cuando subió la persona de la máscara. Izquierda, derecha, izquierda, derecha, y cada paso igual que el anterior.\n\nMesa seis"
+        }
+      },
+      "rings": {
+        "title": "El ruido",
+        "yes": {
+          "label": "suena a metal",
+          "means": "El objeto suena a metal.",
+          "text": "Le di un golpecito al objeto con la cuchara, de broma. Resonó tan claro que todos se callaron. Creyeron que iba a dar un discurso.\n\nMesa dos"
+        },
+        "no": {
+          "label": "no suena a metal",
+          "means": "El objeto no suena a metal.",
+          "text": "Le di un golpecito al objeto con la cuchara, de broma. Un golpe sordo, y nada más. Nadie levantó siquiera la vista. Y yo que quería dar un discurso.\n\nMesa dos"
+        }
+      },
+      "heavy": {
+        "title": "El peso",
+        "yes": {
+          "label": "pesa mucho",
+          "means": "El objeto pesa mucho.",
+          "text": "La persona de la máscara me dejó sostener el objeto un momento. Casi atravieso el suelo. Tuvimos que bajarlo entre dos.\n\nLa orquesta"
+        },
+        "no": {
+          "label": "pesa poco",
+          "means": "El objeto pesa poco.",
+          "text": "La persona de la máscara me dejó sostener el objeto un momento. Lo sujeté con una mano y seguí tocando la trompeta con la otra.\n\nLa orquesta"
+        }
+      },
+      "soot": {
+        "title": "El mantel",
+        "yes": {
+          "label": "deja hollín",
+          "means": "El objeto deja hollín.",
+          "text": "La persona de la máscara llevaba el objeto envuelto en uno de mis manteles blancos. Me devolvieron el mantel. Estaba negro de hollín.\n\nEl jefe de sala"
+        },
+        "no": {
+          "label": "no deja hollín",
+          "means": "El objeto no deja hollín.",
+          "text": "La persona de la máscara llevaba el objeto envuelto en uno de mis manteles blancos. Me devolvieron el mantel tan blanco como antes. Lo miré dos veces.\n\nEl jefe de sala"
+        }
+      },
+      "below": {
+        "title": "La lámpara",
+        "yes": {
+          "label": "está bajo tierra",
+          "means": "El lugar está bajo tierra.",
+          "text": "La persona de la máscara me pidió prestada la lámpara. “Tengo que ir debajo de la casa”, dijo la máscara. “Allí, detrás de las paredes, solo hay tierra”.\n\nHabitación 17"
+        },
+        "no": {
+          "label": "no está bajo tierra",
+          "means": "El lugar no está bajo tierra.",
+          "text": "La persona de la máscara me devolvió la lámpara. “No la necesito”, dijo la máscara. “Debajo de la casa no pienso ir”.\n\nHabitación 17"
+        }
+      },
+      "tiled": {
+        "title": "Los zapatos",
+        "yes": {
+          "label": "tiene azulejos",
+          "means": "El lugar tiene azulejos.",
+          "text": "La persona de la máscara volvió con una esquirla de azulejo en un zapato. Repiqueteó en el parqué el resto de la velada.\n\nHabitación 3"
+        },
+        "no": {
+          "label": "no tiene azulejos",
+          "means": "El lugar no tiene azulejos.",
+          "text": "La persona de la máscara volvió y se sacudió el polvo de los dos zapatos. “Ni un solo azulejo en esa habitación”, dijo la máscara. “Y encima dicen que esta es una casa moderna”.\n\nHabitación 3"
+        }
+      },
+      "warm": {
+        "title": "La puerta abierta",
+        "yes": {
+          "label": "hace calor",
+          "means": "En ese lugar hace calor.",
+          "text": "Asomé la cabeza por la puerta de esa habitación un momento. Hacía tanto calor que me desabroché el cuello, y eso que solo estaba mirando.\n\nEl pianista"
+        },
+        "no": {
+          "label": "hace frío",
+          "means": "En ese lugar hace frío.",
+          "text": "Asomé la cabeza por la puerta de esa habitación un momento. Hacía tanto frío que me subí el cuello, y eso que solo estaba mirando.\n\nEl pianista"
+        }
+      }
+    },
+    "spots": {
+      "spot_office": {
+        "step": "Conserjería: recoge la nota negra de la cama."
+      },
+      "spot_dining": {
+        "step": "Comedor: recoge la nota negra de la mesa que hay bajo el espejo."
+      },
+      "spot_gallery": {
+        "step": "Galería de invierno: recoge la nota negra del banco de la derecha."
+      },
+      "spot_library": {
+        "step": "Sala de lectura: recoge la nota negra de la mesa de la lámpara verde."
+      },
+      "spot_treatment": {
+        "step": "Hidroterapia: recoge la nota negra del carrito del centro."
+      },
+      "spot_room14": {
+        "step": "Habitación 14: recoge la nota negra de la cama."
+      },
+      "spot_cardroom": {
+        "step": "Sala de juegos: recoge la nota negra de la mesa verde."
+      },
+      "spot_direction": {
+        "step": "Dirección: recoge la nota negra del escritorio grande."
+      },
+      "spot_surgery": {
+        "step": "Consulta: recoge la nota negra de la mesa que hay bajo la lámpara."
+      },
+      "spot_chapel": {
+        "step": "Capilla: recoge la nota negra del banco que hay junto a la puerta."
+      },
+      "spot_tower": {
+        "step": "Campanario: recoge la nota negra del banco de trabajo."
+      },
+      "spot_laundry": {
+        "step": "Lavandería: recoge la nota negra de la mesa de planchar."
+      },
+      "spot_winecellar": {
+        "step": "Bodega: recoge la nota negra de la mesa de las velas."
+      }
+    },
+    "slip": {
+      "label": "Nota negra"
+    }
+  },
+  "guestBook": {
+    "title": "Libro de huéspedes",
+    "questions": [
+      {
+        "text": "El libro de huéspedes está abierto, con una pluma al lado. Arriba, en la página, dice “Huéspedes permanentes”. ¿Firmamos los dos?",
+        "yes": {
+          "label": "Tomar la pluma"
+        },
+        "no": {
+          "label": "Dejarlo"
+        }
+      },
+      {
+        "text": "Quien firma en este libro se queda en esta casa para siempre, y la noche termina aquí. Tu partida está guardada, y después puedes seguir desde antes de firmar. ¿Nos quedamos los dos?",
+        "yes": {
+          "label": "Sí, firmamos los dos"
+        },
+        "no": {
+          "label": "No, queremos ir a casa"
+        }
+      }
+    ]
+  },
+  "notebook": {
+    "journal": {
+      "visited:corridor": {
+        "text": "Aquí iba a dibujar montañas. Las montañas tendrán que esperar."
+      },
+      "call_4": {
+        "text": "Christoph ha llamado. Las tuberías le preguntan lo mismo toda la noche: ¿quién? En 1962 alguien abrió el viejo manantial a propósito, y nadie ha dicho nunca quién fue."
+      },
+      "read:invitation": {
+        "text": "Nochevieja de 1962, baile de máscaras. Sin máscara, no hay salón de baile. El portero es mecánico y no hay quien lo convenza."
+      },
+      "read:house_book": {
+        "text": "Seis personas, seis objetos, seis lugares. Uno de cada. He visto listas de la compra más cortas."
+      },
+      "read:spring_plan": {
+        "text": "El manantial sale por debajo de seis salas. Alguien abrió una de las tapas. Herr Glocke bajó y la cerró. Así que no fue él."
+      },
+      "mask_taken": {
+        "text": "Ya tengo máscara. Soy una liebre. Esto no se dibuja."
+      },
+      "visited:ballroom": {
+        "text": "El Reloj de Medianoche tiene tres aros: quién, con qué y dónde. Los giro y lo digo en voz alta. Delante de todos."
+      },
+      "wrong_1": {
+        "text": "Mal. El reloj suena fuerte, pero no muerde. Lo que está encendido era correcto, y encendido se queda."
+      },
+      "case_solved": {
+        "text": "Lo dije, y cuarenta y una personas se tumbaron. Una no."
+      }
+    },
+    "dedication": "To the world you may be one person; but to one person you may be the world."
+  },
+  "olivia": {
+    "met": "Un perro salchicha. Cómo no."
+  }
+}

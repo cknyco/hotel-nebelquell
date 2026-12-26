@@ -1,0 +1,83 @@
+/* The signs for fingers and the one line of text. Sizes and places come from touchplace.js in pixels: a thumb is as wide on every screen. */
+
+.fingers { position: absolute; inset: 0; pointer-events: none; padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px); }
+.ui:not([data-screen="game"]) .fingers, .ui:not([data-mode="play"], [data-mode="door"]) .fingers { visibility: hidden; }
+/* The display for a large screen is not seen then, only the door that closes over the picture and the lime at its edges. */
+.touch .hud > :not(.lime-edge, .door-veil) { display: none; }
+
+.finger-key, .finger-stick, .finger-words, .finger-line, .finger-hint, .finger-glass, .finger-motor { position: absolute; transition: opacity .2s; }
+.finger-key { display: grid; place-items: center; border-radius: 50%; color: var(--bone); opacity: .9;
+  background: radial-gradient(circle at 36% 28%, #2f5750, #18332f 48%, #0d1a19); box-shadow: inset 0 0 0 1.5px #d6ae62, inset 0 0 0 3px rgb(76 55 21 / .9), inset 0 2px 5px 3px rgb(255 255 255 / .06); }
+.finger-icon { width: 54%; height: 54%; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; } .finger-icon .full { fill: currentColor; }
+.finger-key.small { opacity: .75; box-shadow: inset 0 0 0 1.5px rgb(214 174 98 / .8); } .finger-key.small .finger-icon { stroke-width: 3; }
+.finger-key[data-name="use"]:not(.lit) { opacity: .55; }
+.finger-key.over, .finger-key.over[data-name="use"]:not(.lit) { opacity: .5; }          /* over the picture: half transparent */
+.finger-key.lit { opacity: 1; background: radial-gradient(circle at 36% 28%, #f0cf8c, #c3954a 52%, #7a5a28); color: var(--ink); } .finger-key.over.lit { opacity: .8; }
+.finger-key.called { opacity: 1; box-shadow: inset 0 0 0 2px #f0cf8c, 0 0 0 2px rgb(240 207 140 / .35); }
+.finger-key.held { animation: finger-tap .3s infinite alternate; } @keyframes finger-tap { to { transform: scale(.88); box-shadow: inset 0 0 0 2px var(--bone), 0 0 0 4px rgb(229 138 92 / .7); } }
+.finger-key[data-name="pet"] { opacity: .95; color: var(--ink); background: radial-gradient(circle at 36% 28%, #f0cf8c, #c3954a 52%, #7a5a28); } .finger-key.over[data-name="pet"] { opacity: .8; } .finger-key[data-name="pet"] .finger-icon { width: 66%; height: 66%; stroke: none; }
+.finger-key .finger-icon ~ .finger-icon, .finger-key.blade > .finger-icon:first-child { display: none; } .finger-key.blade > .finger-icon ~ .finger-icon { display: block; }
+.finger-key.urges, .finger-key.over.urges { opacity: 1; color: var(--ink); background: radial-gradient(circle at 36% 28%, #f0cf8c, #c3954a 52%, #7a5a28); animation: finger-urge .55s infinite alternate; }
+@keyframes finger-urge { to { transform: scale(1.12); box-shadow: 0 0 0 5px rgb(240 207 140 / .55); } } .calm .finger-key.urges { animation: none; box-shadow: 0 0 0 5px rgb(240 207 140 / .55); }
+.finger-key.pressed { opacity: 1; transform: scale(.94); }
+.finger-key.away { opacity: 0 !important; }
+
+/* On the crosshair: what is loaded, or the sign for loading; and three marks that say where the finger has slid */
+.finger-count, .finger-again { position: absolute; bottom: 5px; font: 12px / 1 var(--sign); color: var(--brass); } .finger-count:empty { display: none; }
+.finger-again { display: none; width: 18px; height: 18px; bottom: 3px; color: #f0cf8c; } .finger-again .finger-icon { width: 100%; height: 100%; stroke-width: 4.5; } .finger-key.empty .finger-again { display: block; }
+.finger-key:is(.empty, :has(.finger-count:not(:empty))) > .finger-icon { width: 46%; height: 46%; translate: 0 -5px; }
+.finger-mark { position: absolute; width: 7px; height: 7px; margin: -3.5px; border-radius: 50%; border: 1.5px solid var(--brass); background: #0d1a19; opacity: 0; transition: opacity .15s, transform .15s; }
+.finger-mark[data-way="high"] { left: 50%; top: 1px; } .finger-mark[data-way="low"] { left: 50%; top: calc(100% - 1px); } .finger-mark[data-way="away"] { left: 1px; top: 50%; } .finger-key.aims .finger-mark { opacity: 1; }
+.finger-key[data-now="high"] [data-way="high"], .finger-key[data-now="low"] [data-way="low"], .finger-key[data-now="away"] [data-way="away"] { background: #ffe2a4; border-color: #ffe2a4; transform: scale(1.7); }
+.finger-words { opacity: 0; } .finger-words.on { opacity: 1; }
+.finger-words span { position: absolute; left: 50%; translate: -50% 0; white-space: nowrap; font: 13px / 1.2 var(--sign); color: var(--bone); text-shadow: 0 0 3px #000, 0 0 8px #000; }
+.finger-words [data-way="high"] { bottom: calc(100% + 7px); } .finger-words [data-way="low"] { top: calc(100% + 7px); } .finger-words [data-way="away"] { left: auto; right: calc(100% + 10px); top: 50%; translate: 0 -50%; }
+.finger-words[data-now="high"] [data-way="high"], .finger-words[data-now="low"] [data-way="low"], .finger-words[data-now="away"] [data-way="away"] { color: #ffd98a; }
+
+/* A ring that one sees through; the thumb covers the rest. A second ring once he runs. */
+.finger-stick { border-radius: 50%; opacity: .3; box-shadow: inset 0 0 0 1.5px var(--brass); }
+.finger-stick i { position: absolute; inset: 30%; border-radius: 50%; background: radial-gradient(circle at 36% 28%, rgb(58 104 95 / .9), rgb(13 26 25 / .9)); box-shadow: inset 0 0 0 1.5px var(--brass); }
+.finger-stick.held { opacity: .75; transition: none; } .finger-stick.run { box-shadow: inset 0 0 0 2.5px var(--verdigris); }
+
+/* The one line: light letters on a breath of shade, no box */
+.finger-line { translate: -50% 0; display: flex; align-items: center; white-space: nowrap; opacity: 0; font-family: var(--print); color: #f6f2e6; text-shadow: 0 0 2px #000, 0 1px 3px #000, 0 0 10px rgb(0 0 0 / .9); }
+.finger-line.on { opacity: 1; } .finger-line .finger-icon { display: none; flex: none; width: 1.15em; height: 1.15em; margin-right: .4em; stroke-width: 4; color: #f0cf8c; filter: drop-shadow(0 0 2px #000); }
+.finger-line:is([data-kind="prompt"], [data-kind="held"], [data-kind="find"]) { font-family: var(--sign); } .finger-line:is([data-kind="prompt"], [data-kind="held"])[data-means="use"] .finger-icon:first-child, .finger-line[data-kind="prompt"][data-means="pet"] .finger-icon:nth-child(2) { display: block; }
+.finger-line[data-kind="held"] { color: #ffc7a3; } .finger-line[data-kind="sound"] { font-style: italic; opacity: .85; } .finger-line b { margin-right: .5em; font: .93em var(--sign); color: var(--verdigris); } .finger-line b:empty { display: none; }
+.finger-shade { position: absolute; opacity: 0; transition: opacity .3s; background: linear-gradient(transparent, rgb(4 8 8 / .5)); } .finger-shade.on { opacity: 1; }
+
+/* A hint in the black bar, one word under the other, or in one line beside its sign */
+.finger-hint { opacity: 0; font-family: var(--sign); line-height: 1.2; text-align: center; color: #f0cf8c; } .finger-hint.on { opacity: 1; } .finger-hint.beside { white-space: nowrap; text-shadow: 0 0 3px #000, 0 0 8px #000; }
+
+.finger-glass { opacity: 0; } .finger-glass.on { opacity: 1; } .finger-glass .glass-box, .finger-glass .glass { height: 100%; } .finger-glass .glass-word { display: none; } .finger-glass .v-line { stroke-width: 6; }
+.finger-motor { display: grid; place-items: center; border-radius: 50%; background: radial-gradient(closest-side, #0d1a19 76%, transparent 78%), conic-gradient(var(--brass) calc(var(--power) * 360deg), #37433f 0); font: 14px / 1 var(--sign); color: var(--bone); }
+.finger-motor b { font-weight: normal; } .finger-motor.ready { color: #ffe2a4; }
+
+.finger-key.aside, .finger-stick.aside { opacity: 0 !important; }
+.calm .finger-key.held { box-shadow: inset 0 0 0 2px var(--bone), 0 0 0 4px rgb(229 138 92 / .7); }
+/* A control in the list of the pause */
+.finger-cell { display: flex; align-items: center; gap: .7em; } .finger-cell .finger-icon { flex: none; width: 1.7em; height: 1.7em; color: var(--brass); stroke-width: 3; }
+/* Their song: the smallest form of SoundCloud's player, one line of 20 pixels, on a strip of enamel at the upper edge. Until a finger has allowed it to be heard
+   only its play button is seen, as large as a thumb. A terrace has room beside the picture. */
+.touch .song { inset: 6px auto auto 50%; translate: -50% 0; width: 248px; height: 26px; border-radius: 13px; background: #e9e5d8; overflow: hidden; opacity: .9; } .touch .song:not(:has(.seen)) { background: none; }
+.touch .song-frame { color-scheme: light; inset: 3px 0 auto 4px; width: 236px; height: 20px; border-radius: 0; }
+.touch .song.asks { width: 46px; height: 46px; border-radius: 50%; opacity: 1; box-shadow: 0 0 0 2px #d6ae62; } .touch .song.asks .song-frame { inset: 3px auto auto 3px; transform-origin: 0 0; transform: scale(2); }
+/* The sign that turns the radio off, close below: as high as a thumb, though one sees less of it */
+.touch .song-off { inset: 38px auto auto 50%; translate: -50% 0; padding: 5px 14px; border: 0; border-radius: 13px; font-size: 13px; opacity: .9; } .touch .song-off::after { content: ""; position: absolute; inset: -9px -6px; }
+/* Over the picture its names are seen for seven seconds, then only the round button is left. In the bar of a tablet they stay. */
+html:not([data-below]) .ui.touch[data-screen="game"] .song:not(.asks):has(.seen) { animation: song-small .6s 7s forwards !important; } @keyframes song-small { to { width: 28px; opacity: .75; } }
+.ui.touch:is([data-screen="ending"], [data-screen="credits"]) .song { left: auto; right: max(14px, env(safe-area-inset-right, 0px)); translate: none; bottom: auto; }
+.ui.touch[data-screen="terrace"] .song { inset: auto max(10px, env(safe-area-inset-right, 0px)) max(10px, env(safe-area-inset-bottom, 0px)) auto; translate: none; width: min(248px, (100vw - 98vh) / 2 - 20px - env(safe-area-inset-right, 0px)); max-width: none; } .ui.touch[data-screen="terrace"] .song.asks { width: 46px; }
+@media (max-aspect-ratio: 3/2) { .ui.touch[data-screen="terrace"] .song { width: 248px; } }
+
+/* Conversations: two lines at the lower edge of the picture, or in the bar below it, and a small portrait. The room and both men stay in sight.
+   --picture-… come from touchpad.js; a longer text goes on with the next tap, see dialogue.js. */
+.touch .talk { padding: 0; background: none; } .touch .talk::before { content: ""; position: absolute; left: var(--picture-left); width: var(--picture-width); bottom: var(--picture-below); height: 7.5rem; background: linear-gradient(transparent, rgb(4 8 8 / .72)); }
+.touch .talk-box { left: calc(var(--picture-left) + 14px); right: auto; width: calc(var(--picture-width) - 28px); max-width: none; margin: 0; bottom: max(var(--picture-below) + 8px, var(--picture-home) + 4px); gap: 12px; align-items: center; justify-content: center; }
+.touch .talk-box .guest-card { width: 60px; padding: 2px 2px 0; rotate: none; border-radius: 4px; box-shadow: 0 0 0 1.5px var(--verdigris); } .touch .talk-box.christoph .guest-card { box-shadow: 0 0 0 1.5px var(--brass); } .touch .talk-box .guest-photo { height: 46px; border: 0; border-radius: 3px; } .touch .talk-box .guest-name { padding: 0; font: 11.5px / 14px var(--sign); }
+.touch .talk-box .line { flex: 0 1 auto; min-height: 0; padding: 0 1.6em 0 0; background: none; border: 0; } .touch .told .line { padding: 0 1.6em; }
+.touch .talk-box .line-text { max-height: 2.6em; overflow: hidden; font-size: calc(16px * var(--text)); line-height: 1.3; text-wrap: pretty; color: #f6f2e6; text-shadow: 0 0 2px #000, 0 1px 3px #000, 0 0 10px rgb(0 0 0 / .9); }
+.touch .talk-box .line-more { right: 0; bottom: .2em; font-size: calc(15px * var(--text)); color: #f0cf8c; animation: finger-more 1s infinite alternate; } @keyframes finger-more { to { opacity: .35; } }
+html[data-below] .touch .talk::before { display: none; } html[data-below] .touch .talk-box { bottom: calc(var(--picture-home) + (var(--picture-free) - 64px) / 2); }
+/* Whoever was held is still tapping when the line has gone quiet, see STILL in title.js. */
+.touch .gone-menu { animation: come 1.6s 1.6s backwards, finger-late 1.9s; } @keyframes finger-late { from, to { visibility: hidden; } }

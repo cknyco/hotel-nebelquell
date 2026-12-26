@@ -1,0 +1,9 @@
+/* A picture from near by, see js/closeup.js: nothing else in sight but the player of their song. */
+.closeup, .darkness { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.5rem; background: #0b0908;
+  color: var(--bone); font: calc(1.4rem * var(--text, 1)) / 1.3 var(--print); cursor: default; user-select: none; animation: closer .5s ease-out; }
+@keyframes closer { from { opacity: 0; } }
+/* The browser has taken the picture away, see js/ui/darkness.js: one sentence over everything. */
+.darkness { z-index: 9; animation: none; } .darkness p { margin: 0; max-width: 34rem; text-align: center; text-wrap: balance; }
+.closeup-picture { max-width: 90vw; height: 80vh; object-fit: contain; box-shadow: 0 0 4rem rgb(255 190 120 / .1); }
+.closeup p { margin: 0; }
+.closeup:not([hidden]) ~ .ui .hud { visibility: hidden; } .closeup:not([hidden]) ~ .ui .fingers { opacity: 0; }

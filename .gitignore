@@ -1,0 +1,6 @@
+# Blender and Python packages, renders in progress, caches
+.venv/
+build/
+__pycache__/
+.base-ast/
+.DS_Store

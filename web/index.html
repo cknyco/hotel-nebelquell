@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" data-packed>
+<head>
+  <meta charset="utf-8">
+  <title>Hotel Nebelquell</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" data-game="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="description" content="Something very tall, with a bronze bell for a head, has carried off your husband. You have until dawn to bring him home. A survival-horror game in the browser: 22 rooms, 6 endings, in English, Spanish and German.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0f10">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='16' fill='%230a0f10'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23ece8dc' stroke-width='11'/%3E%3Cpath d='M38 58q10-9 20 2t34 14' fill='none' stroke='%237cc0ac' stroke-width='6'/%3E%3C/svg%3E">
+  <link rel="canonical" href="https://cknyco.github.io/hotel-nebelquell/">
+  <link rel="apple-touch-icon" href="front/icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hotel Nebelquell">
+  <meta property="og:title" content="Hotel Nebelquell">
+  <meta property="og:description" content="Something very tall, with a bronze bell for a head, has carried off your husband. You have until dawn to bring him home. A survival-horror game in the browser: 22 rooms, 6 endings, in English, Spanish and German.">
+  <meta property="og:url" content="https://cknyco.github.io/hotel-nebelquell/">
+  <meta property="og:image" content="https://cknyco.github.io/hotel-nebelquell/front/preview.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A hotel gallery at night. A man stands with his back to us; towards him comes somebody very tall with a cracked bronze bell for a head.">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hotel Nebelquell">
+  <meta name="twitter:description" content="Something very tall, with a bronze bell for a head, has carried off your husband. You have until dawn to bring him home. A survival-horror game in the browser: 22 rooms, 6 endings, in English, Spanish and German.">
+  <meta name="twitter:image" content="https://cknyco.github.io/hotel-nebelquell/front/preview.jpg">
+  <meta name="twitter:image:alt" content="A hotel gallery at night. A man stands with his back to us; towards him comes somebody very tall with a cracked bronze bell for a head.">
+  <style id="front-styles">@font-face { font-family: "Nebelquell Sign"; src: url("assets/fonts/sign.woff2") format("woff2"); font-weight: 1 1000; size-adjust: 96%; font-display: swap; } @font-face { font-family: "Nebelquell Print"; src: url("assets/fonts/print.woff2") format("woff2"); font-display: swap; } html:has(.front) { background: #0a0f10; color: #ece8dc; } html:has(.front) body { margin: 0; } html:has(.front) :is(#game, #ui) { display: none; } .front { --sign: "DIN Alternate", "Nebelquell Sign", "Bahnschrift", "Roboto Condensed", sans-serif; --print: "Cochin", "Nebelquell Print", "Palatino Linotype", Georgia, serif; position: relative; min-height: 100vh; min-height: 100dvh; display: grid; align-items: center; justify-items: end; box-sizing: border-box; overflow: hidden; padding: 4.5rem max(clamp(1.25rem, 5vw, 6rem), env(safe-area-inset-right)) 2.5rem max(1.25rem, env(safe-area-inset-left)); font: clamp(1rem, .52rem + .68vw, 1.6rem)/1.5 var(--print); } .front * { box-sizing: border-box; } html:lang(en) .front [data-lang]:not([data-lang="en"]), html:lang(es) .front [data-lang]:not([data-lang="es"]), html:lang(de) .front [data-lang]:not([data-lang="de"]) { display: none; } .front-picture { position: absolute; inset: 0 auto 0 -18%; width: 110%; height: 100%; object-fit: cover; object-position: 50% 40%; } .front::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 42%, rgb(10 15 16 / .82) 60%, #0a0f10 84%), linear-gradient(0deg, rgb(10 15 16 / .55), transparent 30%); } .front-tongues, .front-words { position: relative; z-index: 1; } .front-words { width: min(52%, 32em); } .front h1 { margin: 0 0 1.3em; font-size: 1em; } .front h1 svg { display: block; width: 100%; height: auto; overflow: visible; } .front .wm-letters { fill: none; stroke: #ece8dc; stroke-width: 14; } .front :is(.wm-steam, .wm-stream) { fill: none; stroke: #86cbb6; stroke-width: 2.8; stroke-linecap: round; } .front p { margin: 0; text-wrap: pretty; } .front-story { font-size: 1.5em; line-height: 1.33; } .front-play { display: block; min-width: 10em; min-height: 2.4em; margin: 1.1em 0 1em; padding: .4em 1.8em; font: 1.4em/1.2 var(--sign); letter-spacing: .02em; color: #18211f; background: #ece8dc; border: .125rem solid #1a3f39; border-radius: .6rem; box-shadow: 0 0 0 .25rem #ece8dc, 0 .6rem 1.6rem rgb(0 0 0 / .6); cursor: pointer; } .front-play:hover, .front-play:focus-visible { background: #86cbb6; box-shadow: 0 0 0 .25rem #86cbb6, 0 .6rem 1.6rem rgb(0 0 0 / .6); outline: none; } .front-play[aria-busy="true"] { opacity: .75; cursor: progress; } .front-needs { font-family: var(--sign); font-size: .95em; color: #d8d8cc; margin-bottom: 1em !important; } .front-warning { margin: 0 0 1em !important; padding: .75em 1.05em; font: .95em/1.4 var(--sign); color: #ece8dc; background: linear-gradient(165deg, #2a5f56, #1a3f39); border: .125rem solid #ece8dc; border-radius: .6rem; box-shadow: 0 0 0 .25rem #1a3f39; } .front-warning b { display: block; font-size: 1.15em; } .front-made { color: #c4c9bf; } .front a { color: #a9dccb; text-underline-offset: .15em; } .front-tongues { position: absolute; top: max(1rem, env(safe-area-inset-top)); right: max(clamp(1.25rem, 5vw, 6rem), env(safe-area-inset-right)); display: flex; gap: .25rem; } .front-tongues button { min-height: 2.75rem; padding: .3rem .8rem; font: 1rem/1 var(--sign); color: #ece8dc; background: none; border: 0; border-bottom: .125rem solid transparent; cursor: pointer; } html:lang(en) .front-tongues [lang="en"], html:lang(es) .front-tongues [lang="es"], html:lang(de) .front-tongues [lang="de"] { border-color: #86cbb6; } .front :is(a, .front-tongues button):focus-visible { outline: .125rem solid #86cbb6; outline-offset: .15rem; } @media (max-width: 75rem) { .front-picture { left: -27%; width: 114%; } } @media (max-aspect-ratio: 1/1) { .front { align-items: end; justify-items: stretch; padding-top: min(60vw, 36vh); } .front-picture { inset: 0 0 auto 0; width: 100%; height: max(84vw, 47vh); object-position: 40% 0; } .front::after { background: linear-gradient(0deg, #0a0f10 calc(100% - max(84vw, 47vh)), transparent calc(100% - max(84vw, 47vh) + 56vw)), linear-gradient(180deg, rgb(10 15 16 / .75), transparent 6rem); } .front-words { width: min(100%, 34em); margin: 0 auto; } } @media (min-aspect-ratio: 1/1) and (max-height: 30rem) { .front { padding-top: 3rem; padding-bottom: 1.25rem; font-size: .95rem; } .front-words { width: min(56%, 32em); } .front-picture { object-position: 50% 22%; } .front h1 { margin-bottom: .6rem; } .front h1 svg { width: min(100%, 19rem); } .front-story { font-size: 1.15em; } .front-play { margin: .7em 0 .75em; font-size: 1.25em; } .front-tongues { top: .25rem; } }</style>
+  <link rel="stylesheet" href="style.css" media="not all" id="game-styles">
+</head>
+<body>
+<main class="front" id="front">
+  <img class="front-picture" src="front/gallery.webp" srcset="front/gallery-small.webp 960w, front/gallery.webp 1920w" sizes="(min-aspect-ratio: 1/1) 100vw, 180vw" width="1920" height="1080" fetchpriority="high"
+    alt="A hotel gallery at night, with snow on the carpet. A man stands with his back to us. Towards him comes somebody very tall, with a cracked bronze bell for a head.">
+  <nav class="front-tongues" aria-label="Language / Idioma / Sprache">
+    <button type="button" lang="en" data-speak="en">English</button><button type="button" lang="es" data-speak="es">Español</button><button type="button" lang="de" data-speak="de">Deutsch</button>
+  </nav>
+  <div class="front-words">
+    <h1 aria-label="Hotel Nebelquell"><svg viewBox="-4 -70 734 208" aria-hidden="true"><g class="wm-letters wm-hotel" transform="translate(0 -66) scale(0.32)"><path d="M7 0V100M55 0V100M7 46H55" transform="translate(0 0)"/><path d="M43 7A36 43 0 1 1 42.9 7Z" transform="translate(140 0)"/><path d="M0 7H62M31 7V100" transform="translate(304 0)"/><path d="M7 0V100M7 7H50M7 37H40M7 93H50" transform="translate(444 0)"/><path d="M7 0V93H48" transform="translate(572 0)"/></g><g class="wm-steam"><path d="M384 48C370 34 399 22 384 6S372 -20 389 -38"/><path d="M397 48C383 34 412 22 397 6S385 -20 402 -38"/><path d="M410 48C396 34 425 22 410 6S398 -20 415 -38"/></g><g class="wm-letters"><path d="M7 100V0M55 100V0M7 8L55 74" transform="translate(0 0)"/><path d="M7 0V100M7 7H50M7 37H40M7 93H50" transform="translate(79 0)"/><path d="M7 0V100M7 7H27A15 15 0 0 1 27 37H7M27 37A28 28 0 0 1 27 93H7" transform="translate(146 0)"/><path d="M7 0V100M7 7H50M7 37H40M7 93H50" transform="translate(225 0)"/><path d="M7 0V93H48" transform="translate(292 0)"/><path d="M52 7A43 43 0 1 1 51.9 7Z" transform="translate(346 0)"/><path d="M7 0V64A24 29 0 0 0 55 64V0" transform="translate(467 0)"/><path d="M7 0V100M7 7H50M7 37H40M7 93H50" transform="translate(546 0)"/><path d="M7 0V93H48" transform="translate(613 0)"/><path d="M7 0V93H48" transform="translate(678 0)"/></g><g class="wm-stream"><path d="M361.00 57.38L367.00 56.63L373.00 56.16L379.00 56.00L385.00 56.16L391.00 56.64L397.00 57.38L403.00 58.34L409.00 59.48L415.00 62.45L421.00 67.62L427.00 74.33L433.00 81.95L439.00 89.88L445.00 97.55L451.00 104.40L457.00 109.91L463.00 113.54L469.00 114.80L475.00 114.28L481.00 113.71L487.00 113.16L493.00 112.69L499.00 112.31L505.00 112.08L511.00 112.00L517.00 112.08L523.00 112.32L529.00 112.70L535.00 113.18L541.00 113.72L547.00 114.29L553.00 114.84L559.00 115.32L565.00 115.69L571.00 115.92L577.00 116.00L583.00 115.92L589.00 115.68L595.00 115.30L601.00 114.82L607.00 114.27L613.00 113.71L619.00 113.16L625.00 112.68L631.00 112.31L637.00 112.08L643.00 112.00L649.00 112.08L655.00 112.32L661.00 112.70L667.00 113.18L673.00 113.73L679.00 114.30L685.00 114.84L691.00 115.32L697.00 115.69L703.00 115.92L709.00 116.00L715.00 115.91L721.00 115.67"/><path d="M367.00 64.63L373.00 64.16L379.00 64.00L385.00 64.16L391.00 64.64L397.00 65.38L403.00 66.34L409.00 67.48L415.00 70.38L421.00 75.39L427.00 81.88L433.00 89.24L439.00 96.88L445.00 104.26L451.00 110.85L457.00 116.13L463.00 119.61L469.00 120.80L475.00 120.28L481.00 119.71L487.00 119.16L493.00 118.69L499.00 118.31L505.00 118.08L511.00 118.00L517.00 118.08L523.00 118.32L529.00 118.70L535.00 119.18L541.00 119.72L547.00 120.29L553.00 120.84L559.00 121.32L565.00 121.69L571.00 121.92L577.00 122.00L583.00 121.92L589.00 121.68L595.00 121.30L601.00 120.82L607.00 120.27L613.00 119.71L619.00 119.16L625.00 118.68L631.00 118.31L637.00 118.08L643.00 118.00L649.00 118.08L655.00 118.32L661.00 118.70L667.00 119.18L673.00 119.73L679.00 120.30L685.00 120.84L691.00 121.32"/><path d="M373.00 72.16L379.00 72.00L385.00 72.16L391.00 72.64L397.00 73.38L403.00 74.34L409.00 75.48L415.00 78.31L421.00 83.16L427.00 89.43L433.00 96.52L439.00 103.88L445.00 110.97L451.00 117.30L457.00 122.36L463.00 125.69L469.00 126.80L475.00 126.28L481.00 125.71L487.00 125.16L493.00 124.69L499.00 124.31L505.00 124.08L511.00 124.00L517.00 124.08L523.00 124.32L529.00 124.70L535.00 125.18L541.00 125.72L547.00 126.29L553.00 126.84L559.00 127.32L565.00 127.69L571.00 127.92L577.00 128.00L583.00 127.92L589.00 127.68L595.00 127.30L601.00 126.82L607.00 126.27L613.00 125.71L619.00 125.16L625.00 124.68L631.00 124.31L637.00 124.08L643.00 124.00L649.00 124.08L655.00 124.32L661.00 124.70"/></g></svg></h1>
+    <p class="front-story" data-lang="en">Something very tall, with a bronze bell for a head, has carried off your husband. You have until dawn to bring him home.</p>
+    <p class="front-story" data-lang="es">Algo muy alto, con una campana de bronce por cabeza, se ha llevado a tu marido. Tienes hasta el amanecer para traerlo a casa.</p>
+    <p class="front-story" data-lang="de">Etwas sehr Großes, mit einer Bronzeglocke als Kopf, hat deinen Mann verschleppt. Du hast bis zum Morgengrauen, um ihn heimzubringen.</p>
+    <button class="front-play" type="button" onclick="this.dataset.pressed = ''"><span data-lang="en">Play</span><span data-lang="es">Jugar</span><span data-lang="de">Spielen</span></button>
+    <p class="front-warning" data-lang="en"><b>It is loud and it is frightening.</b> Sudden noise, flashing light, and somebody who does not stop following you. Start with the volume low. Not for children.</p>
+    <p class="front-warning" data-lang="es"><b>Suena fuerte y da miedo.</b> Ruidos repentinos, destellos de luz y alguien que no deja de seguirte. Empieza con el volumen bajo. No es para niños.</p>
+    <p class="front-warning" data-lang="de"><b>Es ist laut und unheimlich.</b> Plötzlicher Lärm, Lichtblitze und jemand, der dir immer weiter folgt. Fang leise an. Nichts für Kinder.</p>
+    <p class="front-needs" data-lang="en">22 rooms, 6 endings. On a computer, or on a telephone held sideways. Sound on. In English, Spanish and German. Free, nothing to install.</p>
+    <p class="front-needs" data-lang="es">22 salas, 6 finales. En un ordenador, o en un teléfono en horizontal. Con sonido. En español, inglés y alemán. Gratis, sin instalar nada.</p>
+    <p class="front-needs" data-lang="de">22 Räume, 6 Enden. Am Computer oder auf dem Telefon im Querformat. Mit Ton. Auf Deutsch, Englisch und Spanisch. Kostenlos, nichts zu installieren.</p>
+    <p class="front-made" data-lang="en">Christoph made this game as a Christmas present for his husband Jhon. Both of them are in it. It was made with Claude, almost all of it from code: <a href="https://github.com/cknyco/hotel-nebelquell">how it was made</a>. No account, no advertising, no statistics; a few songs come from SoundCloud, which is not contacted before one is due.</p>
+    <p class="front-made" data-lang="es">Christoph hizo este juego como regalo de Navidad para su marido Jhon. Los dos salen en él. Se hizo con Claude, casi todo a partir de código: <a href="https://github.com/cknyco/hotel-nebelquell#en-español">cómo se hizo</a>. Sin cuenta, sin publicidad, sin estadísticas; unas pocas canciones vienen de SoundCloud, y no se contacta con él hasta que toca una.</p>
+    <p class="front-made" data-lang="de">Christoph hat dieses Spiel als Weihnachtsgeschenk für seinen Mann Jhon gemacht. Beide kommen darin vor. Es ist mit Claude entstanden, fast ganz aus Code: <a href="https://github.com/cknyco/hotel-nebelquell#auf-deutsch">wie es entstanden ist</a>. Kein Konto, keine Werbung, keine Statistik; ein paar Lieder kommen von SoundCloud, das erst angefragt wird, wenn eines an der Reihe ist.</p>
+  </div>
+</main>
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="ui"><p class="before">Hotel Nebelquell</p></div>
+  <noscript>Hotel Nebelquell needs JavaScript. Hotel Nebelquell necesita JavaScript. Hotel Nebelquell braucht JavaScript.</noscript>
+  <script type="module" src="front/front.js"></script>
+  <link rel="modulepreload" href="js/main.js">
+  <link rel="modulepreload" href="js/audio.js">
+  <link rel="modulepreload" href="js/line.js">
+  <link rel="modulepreload" href="js/view/camera.js">
+  <link rel="modulepreload" href="js/view/math.js">
+  <link rel="modulepreload" href="js/closeup.js">
+  <link rel="modulepreload" href="js/ui/dom.js">
+  <link rel="modulepreload" href="js/i18n.js">
+  <link rel="modulepreload" href="js/gamepad.js">
+  <link rel="modulepreload" href="js/save.js">
+  <link rel="modulepreload" href="js/sim/types.js">
+  <link rel="modulepreload" href="js/guard.js">
+  <link rel="modulepreload" href="js/input.js">
+  <link rel="modulepreload" href="js/touch.js">
+  <link rel="modulepreload" href="js/sim/combat.js">
+  <link rel="modulepreload" href="js/sim/brewing.js">
+  <link rel="modulepreload" href="js/sim/bus.js">
+  <link rel="modulepreload" href="js/sim/geometry.js">
+  <link rel="modulepreload" href="js/sim/health.js">
+  <link rel="modulepreload" href="js/sim/difficulty.js">
+  <link rel="modulepreload" href="js/sim/inventory.js">
+  <link rel="modulepreload" href="js/sim/rng.js">
+  <link rel="modulepreload" href="js/sim/steeped.js">
+  <link rel="modulepreload" href="js/sim/nav.js">
+  <link rel="modulepreload" href="js/sim/story.js">
+  <link rel="modulepreload" href="js/sim/walk.js">
+  <link rel="modulepreload" href="js/sim/stalker.js">
+  <link rel="modulepreload" href="js/phone.js">
+  <link rel="modulepreload" href="js/quality.js">
+  <link rel="modulepreload" href="js/sim/game.js">
+  <link rel="modulepreload" href="js/sim/building.js">
+  <link rel="modulepreload" href="js/sim/camera.js">
+  <link rel="modulepreload" href="js/sim/clock.js">
+  <link rel="modulepreload" href="js/sim/case.js">
+  <link rel="modulepreload" href="js/sim/evidence.js">
+  <link rel="modulepreload" href="js/sim/companion.js">
+  <link rel="modulepreload" href="js/sim/doors.js">
+  <link rel="modulepreload" href="js/sim/radio.js">
+  <link rel="modulepreload" href="js/sim/rounds.js">
+  <link rel="modulepreload" href="js/sim/mask.js">
+  <link rel="modulepreload" href="js/sim/finale.js">
+  <link rel="modulepreload" href="js/sim/guestbook.js">
+  <link rel="modulepreload" href="js/sim/dial.js">
+  <link rel="modulepreload" href="js/sim/hints.js">
+  <link rel="modulepreload" href="js/sim/interact.js">
+  <link rel="modulepreload" href="js/sim/puzzles.js">
+  <link rel="modulepreload" href="js/sim/supplies.js">
+  <link rel="modulepreload" href="js/sim/notebook.js">
+  <link rel="modulepreload" href="js/sim/olivia.js">
+  <link rel="modulepreload" href="js/sim/player.js">
+  <link rel="modulepreload" href="js/sim/help.js">
+  <link rel="modulepreload" href="js/ui/darkness.js">
+  <link rel="modulepreload" href="js/ui/index.js">
+  <link rel="modulepreload" href="js/prompts.js">
+  <link rel="modulepreload" href="js/ui/accuse.js">
+  <link rel="modulepreload" href="js/ui/ballroom.js">
+  <link rel="modulepreload" href="js/ui/art.js">
+  <link rel="modulepreload" href="js/ui/introkit.js">
+  <link rel="modulepreload" href="js/ui/masks.js">
+  <link rel="modulepreload" href="js/ui/casefile.js">
+  <link rel="modulepreload" href="js/ui/clockcamera.js">
+  <link rel="modulepreload" href="js/ui/clockrings.js">
+  <link rel="modulepreload" href="js/ui/pages.js">
+  <link rel="modulepreload" href="js/ui/notebook.js">
+  <link rel="modulepreload" href="js/ui/verdict.js">
+  <link rel="modulepreload" href="js/ui/controller.js">
+  <link rel="modulepreload" href="js/gamepad-learn.js">
+  <link rel="modulepreload" href="js/ui/padpicture.js">
+  <link rel="modulepreload" href="js/ui/dialogue.js">
+  <link rel="modulepreload" href="js/ui/portrait.js">
+  <link rel="modulepreload" href="js/ui/endings.js">
+  <link rel="modulepreload" href="js/ui/scene.js">
+  <link rel="modulepreload" href="js/ui/title.js">
+  <link rel="modulepreload" href="js/ui/facts.js">
+  <link rel="modulepreload" href="js/ui/guestbook.js">
+  <link rel="modulepreload" href="js/ui/help.js">
+  <link rel="modulepreload" href="js/ui/helpwords.js">
+  <link rel="modulepreload" href="js/ui/bells.js">
+  <link rel="modulepreload" href="js/ui/captions.js">
+  <link rel="modulepreload" href="js/ui/icons.js">
+  <link rel="modulepreload" href="js/ui/dials.js">
+  <link rel="modulepreload" href="js/ui/gauge.js">
+  <link rel="modulepreload" href="js/ui/signs.js">
+  <link rel="modulepreload" href="js/ui/hud.js">
+  <link rel="modulepreload" href="js/ui/behind.js">
+  <link rel="modulepreload" href="js/ui/glass.js">
+  <link rel="modulepreload" href="js/ui/hints.js">
+  <link rel="modulepreload" href="js/ui/intro.js">
+  <link rel="modulepreload" href="js/ui/intronow.js">
+  <link rel="modulepreload" href="js/ui/introthen.js">
+  <link rel="modulepreload" href="js/ui/film2a.js">
+  <link rel="modulepreload" href="js/ui/film2b.js">
+  <link rel="modulepreload" href="js/ui/inventory.js">
+  <link rel="modulepreload" href="js/ui/map.js">
+  <link rel="modulepreload" href="js/ui/plan.js">
+  <link rel="modulepreload" href="js/ui/notes.js">
+  <link rel="modulepreload" href="js/ui/pockets.js">
+  <link rel="modulepreload" href="js/ui/stove.js">
+  <link rel="modulepreload" href="js/ui/tags.js">
+  <link rel="modulepreload" href="js/ui/nav.js">
+  <link rel="modulepreload" href="js/ui/night.js">
+  <link rel="modulepreload" href="js/ui/puzzles.js">
+  <link rel="modulepreload" href="js/ui/saves.js">
+  <link rel="modulepreload" href="js/ui/settings.js">
+  <link rel="modulepreload" href="js/ui/touchicons.js">
+  <link rel="modulepreload" href="js/ui/sketch.js">
+  <link rel="modulepreload" href="js/ui/storage.js">
+  <link rel="modulepreload" href="js/ui/song.js">
+  <link rel="modulepreload" href="js/ui/terrace.js">
+  <link rel="modulepreload" href="js/ui/touchhud.js">
+  <link rel="modulepreload" href="js/ui/touchline.js">
+  <link rel="modulepreload" href="js/ui/touchplace.js">
+  <link rel="modulepreload" href="js/ui/touchpad.js">
+  <link rel="modulepreload" href="js/ui/train.js">
+  <link rel="modulepreload" href="js/ui/journey.js">
+  <link rel="modulepreload" href="js/ui/trainland.js">
+  <link rel="modulepreload" href="js/ui/trainthings.js">
+  <link rel="modulepreload" href="js/ui/trainroom.js">
+  <link rel="modulepreload" href="js/ui/trainfolk.js">
+  <link rel="modulepreload" href="js/ui/turnsign.js">
+  <link rel="modulepreload" href="js/view/renderer.js">
+  <link rel="modulepreload" href="js/view/actors.js">
+  <link rel="modulepreload" href="js/view/glsl.js">
+  <link rel="modulepreload" href="js/view/skeleton.js">
+  <link rel="modulepreload" href="js/view/background.js">
+  <link rel="modulepreload" href="js/view/gl.js">
+  <link rel="modulepreload" href="js/view/character.js">
+  <link rel="modulepreload" href="js/view/loader.js">
+  <link rel="modulepreload" href="js/view/effects.js">
+  <link rel="modulepreload" href="js/view/particles.js">
+  <link rel="modulepreload" href="js/view/frame.js">
+  <link rel="modulepreload" href="js/view/items.js">
+  <link rel="modulepreload" href="js/view/lighting.js">
+  <link rel="modulepreload" href="js/view/post.js">
+  <link rel="modulepreload" href="js/view/relight.js">
+  <link rel="modulepreload" href="js/view/shadows.js">
+  <link rel="modulepreload" href="js/view/snow.js">
+  <link rel="modulepreload" href="js/view/water.js">
+</body>
+</html>

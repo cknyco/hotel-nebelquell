@@ -1,0 +1,33 @@
+/* The controller screen: a slate plate with the drawing, a paper card with the question, the answers so far, signs below. */
+
+.pad { display: grid; grid-template: 1fr auto auto / 28rem 1fr; gap: .9rem 2.2rem; padding: 1.8rem 3rem 1.6rem; }
+.pad-plate { padding: 1.4rem 1.8rem; display: flex; flex-direction: column; justify-content: center; text-align: center; min-height: 0; }
+.pad-plate h3 { margin-top: 1rem; font: calc(1.35rem * var(--text)) / 1.25 var(--sign); }
+.pad-plate p { margin-top: .3rem; color: var(--chalk); min-height: 2.9em; }
+.pad-side { display: flex; flex-direction: column; gap: 1.2rem; min-height: 0; }
+.pad-card { flex: 1; padding: .8rem 2.2rem; border-radius: .15rem; display: flex; flex-direction: column; justify-content: center; }
+.pad-ask { margin-top: .4rem; font-size: calc(1.3rem * var(--text)); line-height: 1.3; }
+.pad-remark { margin-top: .4rem; min-height: 1.3em; line-height: 1.3; font-style: italic; color: var(--iron-ink); }
+
+.pad-list { display: grid; grid-template: repeat(5, auto) / 1fr 1fr; grid-auto-flow: column; gap: 0 2rem; list-style: none; }
+.pad-list li { display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 2.35rem; padding: .15rem .5rem; white-space: nowrap;
+  border-bottom: .07rem solid rgb(236 232 220 / .25); font: calc(1.05rem * var(--text)) / 1.3 var(--sign); }
+.pad-list .now { background: var(--brass); color: var(--ink); }
+.pad-list .now span:first-child::before { content: "\203a\a0"; }
+.pad-none { color: var(--chalk); }
+.pad-way-out { grid-column: 1 / -1; text-align: center; color: var(--chalk); }
+.pad-signs { grid-column: 1 / -1; display: flex; justify-content: center; align-items: center; gap: 1.2rem; min-height: 2.6rem; }
+
+.pad-picture { width: 100%; min-height: 0; fill: none; stroke: var(--bone); stroke-width: 3; stroke-linejoin: round; }
+.pad-picture text { fill: var(--bone); stroke: none; text-anchor: middle; font: 17px var(--sign); }
+.pad-picture .pp-word { font-size: 14px; }
+.pp-body { fill: rgb(10 15 16 / .55); }
+.pp-lever > circle:first-child { fill: #22403b; } .pp-thumb { stroke-width: 2; opacity: .6; }
+.pp-level { fill: var(--verdigris); stroke: none; transform-box: fill-box; transform-origin: bottom; transform: scaleY(0); }
+/* pressed: filled. asked for: thick brass line. */
+.pad-picture .on:not(:has(.pp-level)):not(:has(.pp-lever)) :is(circle, rect), .pad-picture path.on, .on > .pp-lever > circle:first-child { fill: var(--verdigris); }
+.pad-picture .on text { fill: var(--ink); }
+.pad-picture .pp-level + text { fill: var(--bone); stroke: #0f1717; stroke-width: 5; paint-order: stroke; }
+.pad-picture .asked, .pp-arrow.on { stroke: var(--brass); stroke-width: 7; animation: pad-ask 1s ease-in-out infinite alternate; }
+.pp-arrow { display: none; } .pp-arrow.on { display: block; stroke-width: 3; fill: var(--brass) !important; }
+@keyframes pad-ask { to { stroke-opacity: .45; } }

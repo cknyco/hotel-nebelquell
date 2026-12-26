@@ -1,0 +1,108 @@
+/* Jhon's sketchbook: a landscape book on a wire, lying in the light of a lamp. Pencil for what he writes, red pencil for what is ruled out,
+   yellow crayon for the one that is left. The strokes are pictures of sketch.js. */
+:root { --hand: "Noteworthy", "Nebelquell Hand", "Segoe Print", "Bradley Hand", "Comic Neue", var(--print); --his-hand: "Bradley Hand", "Segoe Script", "Nebelquell Hand", cursive;
+  --graphite: #2f2d33; --pencil: #a82c17; --page: #f4eddb; --blue: #1f3f63; }
+
+.inventory.with-book { gap: .8rem; padding: .9rem 1.4rem 1rem; background: radial-gradient(70% 90% at 42% 30%, rgb(255 190 96 / .3), transparent 75%),
+  repeating-linear-gradient(1deg, rgb(0 0 0 / .16) 0 .07rem, transparent .07rem .5rem, rgb(255 220 170 / .03) .5rem .56rem, transparent .56rem 1.3rem), repeating-linear-gradient(0deg, #2a1c12 0 7.9rem, #150d08 7.9rem 8rem), #2a1c12; }
+.inventory.with-book > .bar { display: none; }
+.notebook { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: .8rem; }
+.inventory > .notebook { width: min(100%, 67rem); }
+.nb-foot { display: flex; justify-content: flex-end; gap: 1.2rem; min-height: 2.7rem; } .nb-foot .sign-label { font-size: calc(1.2rem * var(--small-text)); }
+
+.nb-book { position: relative; flex: 1; min-height: 0; margin-left: .6rem; padding: .6rem .95rem 1rem .2rem; border-radius: .5rem .9rem .9rem .5rem; perspective: 130rem;
+  background: repeating-linear-gradient(90deg, rgb(255 255 255 / .03) 0 .05rem, transparent .05rem .16rem), repeating-linear-gradient(0deg, rgb(0 0 0 / .14) 0 .05rem, transparent .05rem .16rem), #1f4a4c;
+  box-shadow: 0 1.6rem 3rem rgb(0 0 0 / .6), inset 0 0 0 .08rem rgb(255 255 255 / .12); }
+.nb-page, .nb-under { border-radius: .15rem .5rem .5rem .15rem; background: radial-gradient(90% 110% at 40% 25%, rgb(255 246 214 / .6), transparent 70%), linear-gradient(90deg, rgb(60 40 10 / .3), transparent 4.2rem), var(--paper), var(--page); }
+.nb-page { position: relative; height: 100%; overflow: hidden; padding: 1.1rem 1.7rem .8rem 5.1rem; color: var(--graphite); font-family: var(--hand); }
+.nb-under { position: absolute; inset: .6rem .95rem 1rem .2rem; translate: .22rem .22rem; box-shadow: .12rem .12rem 0 #d8cfb8, .24rem .24rem 0 #efe7d3, .36rem .36rem 0 #cfc5ad, .4rem .5rem .6rem rgb(0 0 0 / .4); }
+.nb-leaf { position: absolute; inset: .6rem .95rem 1rem .2rem; height: auto; transform-origin: 0 50%; backface-visibility: hidden; box-shadow: 0 0 2rem rgb(0 0 0 / .4); }
+.nb-leaf.over { animation: over .55s ease-in forwards; } .nb-leaf.back { animation: fade-off .3s forwards; }
+.calm .nb-leaf { display: none; }
+@keyframes over { to { transform: rotateY(-95deg); } } @keyframes fade-off { to { opacity: 0; } }
+.nb-wire { position: absolute; z-index: 2; left: -1rem; top: .9rem; bottom: 1rem; width: 4.4rem; background: var(--wire) 0 0 / 4.4rem 2.2rem round; pointer-events: none; }
+.nb-page h3 { font: 700 calc(1.75rem * var(--small-text)) / 1.15 var(--hand); padding-bottom: .5rem; background: var(--rule) 0 100% / 100% .45rem no-repeat; }
+.nb-page p { font-family: var(--hand); font-weight: 700; }
+.ui .nb-page :focus { outline: none; }
+
+.sk-columns { height: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem; }
+.sk-columns section { min-height: 0; display: flex; flex-direction: column; }
+.sk-picture { position: relative; display: block; flex: none; } .nb-page .case-picture { background: none; border-radius: 0; }
+
+/* The first page: Christoph's words, in his hand and in ink */
+.sk-dedication { height: 100%; display: flex; flex-direction: column; justify-content: center; gap: 1.6rem; padding: 0 5rem 1rem 3rem; color: #1d3a6e; }
+.sk-dedication p { font: 700 calc(3.3rem * var(--small-text)) / 1.32 var(--his-hand); text-wrap: balance; } .sk-dedication .sk-sign { align-self: flex-end; padding-right: 3rem; font-size: calc(4rem * var(--small-text)); }
+
+/* The evidence: three places under each heading, empty or with a picture and what it means */
+.nb-evidence .sk-columns { height: calc(100% - 2.7rem); }
+.sk-place { flex: 1; min-height: 0; min-width: 0; display: flex; align-items: center; gap: .9rem; padding: 0 .4rem; border: 0; border-radius: .6rem; background: transparent; color: inherit; text-align: left; }
+.sk-place:lang(de) { gap: .4rem; padding: 0 0 0 .2rem; }      /* "rechtshändig" is one long word */
+.sk-place .sk-picture { width: 7.7rem; height: 7.7rem; }
+.sk-place p { font-size: calc(1.6rem * var(--small-text)); line-height: 1.12; }
+.sk-place.empty .sk-picture { display: grid; place-content: center; background: var(--frame) 0 0 / 100% 100%; font: 700 2.8rem / 1 var(--hand); opacity: .42; }
+.sk-place { position: relative; } .sk-place::before { content: ""; position: absolute; inset: .2rem -.5rem; z-index: -1; background: var(--crayon) 0 0 / 100% 100%; opacity: 0; } .nb-page { isolation: isolate; }
+.sk-place:focus::before { opacity: .75; } .sk-place:not(.empty, :focus):hover::before { opacity: .4; }
+.sk-place.waiting > * { visibility: hidden; }
+.sk-place.now .sk-picture { animation: draw 1.5s linear backwards; } .sk-place.now p { animation: write .7s 1.2s backwards; }
+.sk-foot { height: 2.7rem; display: flex; align-items: end; justify-content: space-between; gap: 2rem; font-size: calc(1.2rem * min(var(--text), 1.05)); line-height: 1.15; } .sk-foot b { white-space: nowrap; font-size: 1.35em; }
+
+/* The case: six under each heading */
+.sk-option { position: relative; flex: 1; min-width: 0; min-height: 0; display: flex; align-items: center; gap: .75rem; padding: 0 .3rem; border: 0; border-radius: .5rem; background: transparent; color: inherit; font: inherit; text-align: left; }
+button.sk-option { cursor: pointer; transition: flex-grow .2s ease-out; }
+button.sk-option:focus { outline: none; flex: 0 0 auto; padding-block: .45rem .4rem; }      /* as high as its description; the others share the rest */
+button.sk-option:focus::before { content: ""; position: absolute; inset: .1rem -.5rem; z-index: -1; background: var(--crayon) 0 0 / 100% 100%; opacity: .8; }
+button.sk-option:focus { overflow: visible; }
+.sk-columns section:focus-within h3 { text-decoration: underline wavy var(--pencil); text-underline-offset: .3rem; }
+.sk-read { display: none; min-width: 0; font: 400 calc(1.1rem * min(var(--text), 1.05)) / 1.14 var(--hand); color: var(--graphite); }
+button.sk-option:focus .sk-read { display: block; margin-top: .3rem; }
+.sk-name { display: block; min-width: 0; }
+.sk-how { height: 100%; display: flex; flex-direction: column; gap: 1.05rem; }
+.sk-how > h3 { flex: none; font-size: calc(2.2rem * var(--small-text)); }
+.sk-step { flex: 1; min-height: 0; display: flex; align-items: center; gap: 1.1rem; }
+.sk-num { flex: none; width: 2.2rem; font: 700 calc(2.9rem * var(--small-text)) / 1 var(--hand); text-align: center; }
+.sk-step p { min-width: 0; font: 700 calc(1.7rem * var(--small-text)) / 1.18 var(--hand); }
+.sk-how-pics { flex: none; width: 17rem; display: flex; gap: .4rem; justify-content: center; }
+.sk-how-pics .case-picture { width: 5.2rem; height: 5.2rem; }
+.sk-rule-svg { flex: none; width: 19.5rem; height: auto; }
+.sk-rule-svg .sk-pencil { fill: none; stroke: var(--pencil); stroke-width: 1.7; stroke-linejoin: round; }
+.sk-rule-svg .sk-red { fill: none; stroke: var(--red-pencil, #b8321c); stroke-width: 2.2; stroke-linecap: round; }
+.sk-clock { flex: none; width: 6.4rem; height: 6.4rem; fill: none; stroke: var(--pencil); stroke-width: 3; stroke-linecap: round; }
+.sk-clock .face { stroke-width: 2.4; }
+.sk-option .sk-picture { width: 3.4rem; height: 3.4rem; flex: none; }
+.sk-option b { display: block; font-size: calc(1.42rem * min(var(--text), 1)); line-height: 1.04; }
+.sk-option small { display: block; font-size: calc(1.12rem * min(var(--text), 1.05)); line-height: 1.04; color: var(--pencil); } .sk-option small:empty { display: none; }
+.sk-option b span { background: var(--strike) 0 60% / 0 .62em no-repeat; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.sk-option.out b { color: rgb(47 45 51 / .72); } .sk-option.out b span { background-size: 100% .62em; } .sk-option.out .case-picture { opacity: .4; }
+.sk-option.out .sk-picture::after { content: ""; position: absolute; inset: .1rem; background: var(--cross) 0 0 / 100% 100%; }
+.sk-option.glow::before { content: ""; position: absolute; inset: .35rem -.2rem .35rem 5.3rem; z-index: -1; background: var(--crayon) 0 0 / 100% 100%; }
+.sk-option.glow::after { content: ""; position: absolute; inset: -.25rem -.9rem -.25rem -.8rem; background: var(--round) 0 0 / 100% 100%; }
+.sk-option.glow { z-index: 1; filter: drop-shadow(0 0 .7rem rgb(255 190 40 / .9)); animation: lamp 2.6s ease-in-out infinite alternate; }
+.sk-option.out.now b span { animation: strike .4s backwards; } .sk-option.out.now .sk-picture::after { animation: write .35s .3s backwards; } .sk-option.out.now small { animation: write .5s .45s backwards; }
+.sk-option.glow.now::before { animation: write .7s backwards; } .sk-option.glow.now::after { animation: draw .9s .6s backwards; }
+
+/* A slip lies on the page, and beside it he draws what it is about */
+.nb-slip { display: grid; grid-template-columns: 1fr 15.5rem; gap: 2.6rem; align-items: center; }
+.black-slip { padding: 1.7rem 2.4rem 1.4rem; color: #eef0ee; background: linear-gradient(150deg, #262932, #0c0e12); border: .22rem solid #c8ccd0; outline: .08rem solid #7d838a; outline-offset: -.6rem; border-radius: .25rem;
+  box-shadow: .3rem .9rem 1.6rem rgb(40 24 8 / .55); rotate: -1.1deg; font: calc(1.6rem * var(--text)) / 1.4 var(--print); }
+.nb-page .black-slip :is(h2, p) { font-family: var(--print); font-weight: 400; } .black-slip h2 { margin-bottom: .6rem; font-size: calc(1.8rem * var(--text)); color: #c8ccd0; }
+.black-slip p + p { margin-top: .5rem; } .black-slip .signed { text-align: right; color: #c8ccd0; }
+.sk-means { display: grid; gap: 1rem; } .sk-means p { font-size: calc(1.7rem * var(--small-text)); line-height: 1.18; }
+.sk-means .sk-picture { animation: draw 1.6s .5s linear backwards; } .sk-means p { animation: write 1s 1.8s backwards; }
+
+/* Shared with the house book, whoever speaks behind a mask, and the Midnight Clock */
+.case-picture { display: block; width: 100%; aspect-ratio: 1; object-fit: contain; border-radius: .3rem; background: var(--page); }
+
+@keyframes strike { from { background-size: 0 .62em; } }
+@keyframes write { from { clip-path: inset(-10% 100% -10% -5%); } to { clip-path: inset(-10% -5%); } }
+@keyframes lamp { to { filter: drop-shadow(0 0 1.3rem rgb(255 200 60)); } }
+@property --drawn { syntax: "<percentage>"; inherits: true; initial-value: 130%; }
+@keyframes draw { from { --drawn: 0%; mask: linear-gradient(118deg, #000 var(--drawn), transparent calc(var(--drawn) + 9%)); } to { --drawn: 115%; mask: linear-gradient(118deg, #000 var(--drawn), transparent calc(var(--drawn) + 9%)); } }
+
+/* A found slip of the column, small; its text whole on the cursor. */
+.sk-clue { flex: none; display: flex; align-items: center; gap: .5rem; width: 100%; min-width: 0; padding: .25rem .3rem; border: 0; border-radius: .4rem; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
+.sk-clue .case-picture { width: 2.15rem; height: 2.15rem; flex: none; } .sk-clue:has(+ .sk-option) { margin-bottom: .35rem; border-radius: 0; border-bottom: .09rem dashed rgb(47 45 51 / .45); }
+.sk-clue-text { min-width: 0; flex: 1; padding-bottom: .2rem; font: 400 calc(1.08rem * min(var(--text), 1.05)) / 1.08 var(--hand); color: var(--graphite); } .sk-clue.long .sk-clue-text { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.sk-clue:focus { outline: none; background: rgb(255 210 60 / .45); }
+.sk-clue.long:focus .sk-clue-text { white-space: normal; overflow: visible; text-overflow: clip; }
+/* With a description open the pictures keep their air. */
+button.sk-option:focus .sk-picture { width: 2.8rem; height: 2.8rem; }

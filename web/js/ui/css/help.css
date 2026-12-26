@@ -1,0 +1,32 @@
+/* "What now?": three steps of help for the goal or the puzzle, and the enamel signs over the doors. */
+
+.help { display: grid; place-content: center; padding: .8rem; }
+.help-plate { width: 60rem; max-height: 38.4rem; padding: 1.1rem 2rem 1.3rem; display: flex; flex-direction: column; gap: .7rem; }
+.help-plate header { display: flex; align-items: center; justify-content: space-between; } .help-goal { display: flex; align-items: baseline; gap: 1.1rem; line-height: 1.3; } .help-goal .clock:empty { display: none; }
+.help-steps { display: grid; gap: .7rem; overflow-y: auto; margin: -.4rem; padding: .4rem; } .help-steps .sign { width: 100%; }
+.help-step h3 { font: calc(1.05rem * var(--text)) / 1.3 var(--sign); color: var(--verdigris); margin-bottom: .1rem; } .help-step p { line-height: 1.45; } .help-step kbd { line-height: 1.25; }
+.help-step { display: flow-root; } .help footer { display: flex; flex-wrap: wrap; gap: .6rem 1rem; } .help footer:empty { display: none; }
+
+.puzzle header { position: relative; } .puzzle header .sign { position: absolute; right: 0; top: 0; }
+
+.door-sign { display: inline-block; padding: 0 .6em; white-space: nowrap; font: calc(.95rem * var(--text)) / 1.4 var(--sign); letter-spacing: .06em; color: #1f4a43; background: #f1efe6; border: .1rem solid #f1efe6; border-radius: .15rem; box-shadow: inset 0 0 0 .1rem #1f4a43; }
+.door-sign.lit { color: #0b2013; background: #b9f2c4; border-color: #4c8f5c; box-shadow: 0 0 .8rem rgb(120 240 150 / .5); }
+.way { display: flex; flex-wrap: wrap; gap: .3rem 0; margin: .4rem 0 .3rem; }
+.way-door { position: relative; display: grid; justify-items: center; } .way-door + .way-door { padding-left: 2rem; } .way-door + .way-door::before { content: "\2192"; position: absolute; left: .5rem; color: var(--brass); }
+.way-door > span { display: flex; align-items: center; gap: .35rem; } .way small { font-size: calc(.92rem * var(--text)); line-height: 1.35; color: var(--chalk); }
+.padlock { flex: none; width: calc(1.2rem * var(--text)); fill: var(--iron); stroke: var(--iron); stroke-width: 3; } .padlock path + path { fill: none; }
+.help-papers { list-style: none; display: grid; gap: .25rem; margin-top: .25rem; } .help-papers li { padding-left: .8rem; border-left: .16rem solid var(--brass); line-height: 1.35; }
+.help-papers b { font: calc(1.05rem * var(--text)) / 1.3 var(--sign); } .help-papers i { margin-left: .7em; font: calc(.95rem * var(--text)) / 1.2 var(--sign); color: var(--verdigris); } .help-papers i::before { content: "\2713 "; } .help-papers .read { border-color: var(--verdigris); }
+.help-answer { display: flex; flex-wrap: wrap; gap: .4rem .8rem; margin: .4rem 0 0; } .help-answer div { display: flex; align-items: baseline; gap: .6em; padding: .15rem .8rem .2rem; border: .1rem solid var(--brass); border-radius: .3rem; }
+.help-answer dt { font: calc(.95rem * var(--text)) / 1.3 var(--sign); color: var(--chalk); } .help-answer dd { margin: 0; font: calc(1.2rem * var(--text)) / 1.3 var(--sign); }
+
+.map-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; } .map-foot .sign { flex: none; }
+.map-foot .legend { gap: 1.4rem; font-size: calc(1.05rem * min(var(--text), 1.15)); white-space: nowrap; }
+.map-foot .legend:lang(de) { gap: calc(1.4rem - .55rem * clamp(0, (var(--text) - 1) * 7, 1)); }     /* the longest words of the three languages */
+.m-goal { fill: rgb(255 214 92 / .2); stroke: #ffd65c; stroke-width: .6; animation: goal 2.4s ease-in-out infinite alternate; }
+@keyframes goal { from { stroke-width: .4; } to { stroke-width: .8; } }
+.m-key.goal { width: 1.3rem; height: 1rem; border: .24rem solid #ffd65c; background: rgb(255 214 92 / .3); }
+
+/* "What now?" for the case: the slip, what it concludes, and the count of his marks that do not agree */
+.help-means { font: 700 calc(1.6rem * var(--small-text)) / 1.2 var(--hand); }
+.help-marks { margin-top: .6rem; font-weight: 700; }

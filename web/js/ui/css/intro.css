@@ -1,0 +1,83 @@
+/* The introduction: a picture over the whole window, the words on the dark ground below it, and what moves in the pictures. */
+
+.intro { padding: 0; background: var(--night); cursor: pointer; transition: opacity var(--away, .9s), display var(--away, .9s) allow-discrete; }
+/* When it is left, its picture melts into the first room, or into the title, which already goes on below; the words are gone at once. */
+.intro[hidden] { z-index: 3; opacity: 0; pointer-events: none; }
+.intro[hidden] .intro-foot > * { visibility: hidden; }
+.intro-stage, .intro-picture, .snowfall { position: absolute; inset: 0; overflow: hidden; }
+.intro-picture { background: var(--night); animation: come var(--melt, 1.4s) ease-in-out; } .ui.calm .intro-picture { animation: come var(--melt, 1.4s) !important; }
+.intro-picture:not(:last-child) * { animation-play-state: paused; }
+.intro-picture > .poster { inset: -2%; width: 104%; height: 104%; animation: wander 60s ease-in-out infinite alternate; }
+@keyframes wander { from { transform: translateX(-1.2%); } to { transform: translateX(1.2%); } }
+
+.intro-foot { position: absolute; z-index: 2; left: 50%; bottom: 2.1rem; width: 54rem; margin-left: -27rem; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 1.1rem 2rem; }
+/* The dark ground of the words begins a little above them, however many there are and however large. */
+.intro-foot::before { content: ""; position: absolute; z-index: -1; top: -6.5rem; bottom: -2.1rem; left: calc(27rem - 50vw); width: 100vw; background: linear-gradient(transparent, rgb(7 11 13 / .5) 3.6rem, rgb(7 11 13 / .8) 6.5rem, rgb(7 11 13 / .95) 80%, var(--night)); }
+.intro-words { grid-column: 1 / -1; font-size: calc(1.5rem * var(--text)); line-height: 1.45; text-wrap: pretty; text-shadow: 0 0 .5rem var(--night); }
+.intro-words span { animation: come 1.1s backwards; }
+/* The name of the chapter: the lettering of the title, small above, large below, on black. */
+.intro-words .intro-small { display: block; font: 600 calc(1.1rem * var(--text)) / 1 var(--sign); letter-spacing: .3em; text-transform: uppercase; margin-bottom: .9rem; }
+.intro-words .intro-large { display: block; font: 600 calc(2.8rem * var(--text)) / 1.1 var(--sign); letter-spacing: .02em; } .intro-words { transition: opacity .25s; } .intro-words.going { opacity: 0; transition: opacity .9s; }
+.intro-dots, .intro-keys { opacity: 0; transition: opacity 1.4s; } .named :is(.intro-dots, .intro-keys) { opacity: 1; transition: opacity .3s; }
+.intro-dots { display: flex; gap: .7rem; align-items: center; }
+.intro-dots i { width: .5rem; height: .5rem; border-radius: .25rem; border: .1rem solid var(--bone); }
+.intro-dots .on { width: 1.7rem; background: var(--bone); }
+.intro-keys { display: flex; gap: .6rem; }
+.intro-key { display: flex; align-items: center; gap: .6rem; padding: .3rem .8rem .35rem .35rem; border: 0; border-radius: .3rem; background: rgb(9 14 15 / .7); font: calc(1.05rem * var(--text)) / 1.3 var(--sign); }
+.intro-key:hover { background: var(--patina); }
+
+/* Snow: three sheets of flakes, the near ones larger and faster. Each slides down by exactly one of its tiles. */
+.snowfall { inset: -8rem; rotate: 7deg; }
+.snowfall i { position: absolute; inset: calc(-1 * var(--tile)) 0 0; background-size: var(--tile) var(--tile); animation: snow var(--time) linear infinite; will-change: transform;
+  background-image: radial-gradient(circle at 12% 18%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)), radial-gradient(circle at 47% 7%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)),
+    radial-gradient(circle at 81% 29%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)), radial-gradient(circle at 30% 53%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)),
+    radial-gradient(circle at 66% 62%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)), radial-gradient(circle at 93% 84%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)),
+    radial-gradient(circle at 9% 88%, #fff 0 var(--flake), transparent calc(var(--flake) * 1.5)); }
+.snowfall i:nth-child(1) { --tile: 13rem; --flake: .055rem; --time: 26s; opacity: .5; }
+.snowfall i:nth-child(2) { --tile: 19rem; --flake: .09rem; --time: 23s; opacity: .7; }
+.snowfall i:nth-child(3) { --tile: 29rem; --flake: .15rem; --time: 21s; opacity: .8; }
+@keyframes snow { to { transform: translateY(var(--tile)); } }
+
+/* Movements inside the pictures */
+.ip-ride { animation: ride 70s linear infinite alternate; }
+@keyframes ride { to { transform: translate(300px, -82px); } }
+.ip-sway { transform-box: view-box; animation: sway 7s ease-in-out infinite alternate; }
+@keyframes sway { from { transform: rotate(-2.6deg); } to { transform: rotate(2.6deg); } }
+.ip-glow { animation: glow 6s ease-in-out infinite alternate; }
+@keyframes glow { from { opacity: 1; } to { opacity: .62; } }
+.ip-steam path { fill: none; stroke-linecap: round; stroke-dasharray: 60 40; animation: rise 9s linear infinite; }
+.ip-fall { animation: fall 24s linear infinite; }
+@keyframes fall { to { transform: translateY(240px); } }
+.ip-lift { animation: lift 17s ease-out backwards; }
+@keyframes lift { from { transform: translateY(48px); } }
+.ip-toll { opacity: 0; transform-box: fill-box; transform-origin: 50% 50%; }
+
+/* The blow. Its sound begins with a breath as long as --blow; then everything happens on one frame: light bursts through the crack,
+   the house goes dark for 0.3 s, picture and bell jump, snow slides off the roofs. After 4 s something answers from below. */
+.tolling { --blow: .25s; }
+.tolling > .poster { animation: wander 60s ease-in-out infinite alternate, jolt .8s linear var(--blow); }
+@keyframes jolt { 0%, 100% { translate: none; scale: 1; } 1% { translate: .9% 2.6%; scale: 1.045; rotate: .35deg; } 9% { translate: -1.3% -2.2%; scale: 1.04; rotate: -.3deg; } 18% { translate: 1.1% 1.7%; scale: 1.034; rotate: .2deg; }
+  29% { translate: -.8% -1.2%; scale: 1.026; rotate: -.13deg; } 42% { translate: .5% .8%; scale: 1.018; rotate: .08deg; } 57% { translate: -.3% -.5%; scale: 1.01; rotate: 0deg; } 76% { translate: .12% .2%; scale: 1.004; } }
+.tolling::after { content: ""; position: absolute; inset: 0; opacity: 0; background: radial-gradient(circle at 50% 71%, #f2fff8, rgb(150 235 200 / .7) 22%, rgb(110 200 170 / .25) 55%, transparent 80%); animation: burst .5s ease-out var(--blow); }
+@keyframes burst { from { opacity: .95; } to { opacity: 0; } }
+.tolling .ip-bell .ip-glow { animation: glow 6s ease-in-out infinite alternate, crack 5.4s ease-out var(--blow); }
+@keyframes crack { 0% { opacity: 1; fill: #fff; filter: drop-shadow(0 0 18px #d8ffee) drop-shadow(0 0 50px #7fe0b8); } 16% { opacity: 1; fill: #c8f5df; filter: drop-shadow(0 0 8px #9fe8c8) drop-shadow(0 0 22px #7fe0b8); }
+  40%, 74%, 100% { opacity: .8; fill: #8ecaac; filter: none; } 80% { opacity: 1; fill: #b9efd6; filter: drop-shadow(0 0 14px #7fe0b8); } }
+.ip-dark, .ip-slide { opacity: 0; }
+.tolling .ip-dark { animation: lights .75s linear var(--blow); }
+@keyframes lights { 0%, 40% { opacity: .96; } 44%, 55% { opacity: .15; } 58%, 68% { opacity: .75; } 74% { opacity: .1; } 100% { opacity: 0; } }
+.tolling .ip-slide { animation: slide 1.5s cubic-bezier(.5, 0, .9, .6) calc(var(--blow) + var(--after)); }
+@keyframes slide { from { opacity: 1; transform: none; } 80% { opacity: 1; } to { opacity: 0; transform: translateY(var(--far)); } }
+.tolling .ip-toll { animation: toll 4.6s ease-out calc(var(--blow) + var(--after, 0s)); }
+@keyframes toll { from { opacity: .8; transform: scale(.25); } to { opacity: 0; transform: scale(1); } }
+.tolling .ip-bell { transform-box: view-box; transform-origin: 0 -74px; animation: strike 4.6s ease-out var(--blow); }
+@keyframes strike { 0%, 100% { transform: none; } 3% { transform: rotate(8deg); } 24% { transform: rotate(-4deg); } 42% { transform: rotate(2.4deg); } 62% { transform: rotate(-1.2deg); } }
+/* The calm picture keeps only the light: the crack grows bright and the lamps go down once, both softly. */
+.ui.calm .tolling .ip-bell .ip-glow { animation: crack 5.4s ease-out var(--blow) !important; }
+.ui.calm .tolling .ip-dark { animation: dim 1.2s ease-in-out var(--blow) !important; }
+@keyframes dim { 0%, 100% { opacity: 0; } 12%, 40% { opacity: .8; } }
+@media (prefers-reduced-motion: reduce) {
+  .intro-words span { animation: none; }
+  .ui .tolling .ip-bell .ip-glow { animation: crack 5.4s ease-out var(--blow) !important; }
+  .ui .tolling .ip-dark { animation: dim 1.2s ease-in-out var(--blow) !important; }
+}

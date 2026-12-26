@@ -1,0 +1,80 @@
+{
+ "step_olivia_carpet": {
+  "loop": false,
+  "gain": 0.079,
+  "bus": "sfx",
+  "files": [
+   "olivia/step_olivia_carpet.m4a",
+   "olivia/step_olivia_carpet_2.m4a",
+   "olivia/step_olivia_carpet_3.m4a",
+   "olivia/step_olivia_carpet_4.m4a",
+   "olivia/step_olivia_carpet_5.m4a",
+   "olivia/step_olivia_carpet_6.m4a"
+  ],
+  "seconds": 0.32
+ },
+ "step_olivia_wood": {
+  "loop": false,
+  "gain": 0.1236,
+  "bus": "sfx",
+  "files": [
+   "olivia/step_olivia_wood.m4a",
+   "olivia/step_olivia_wood_2.m4a",
+   "olivia/step_olivia_wood_3.m4a",
+   "olivia/step_olivia_wood_4.m4a",
+   "olivia/step_olivia_wood_5.m4a",
+   "olivia/step_olivia_wood_6.m4a"
+  ],
+  "seconds": 0.32
+ },
+ "step_olivia_tile": {
+  "loop": false,
+  "gain": 0.1122,
+  "bus": "sfx",
+  "files": [
+   "olivia/step_olivia_tile.m4a",
+   "olivia/step_olivia_tile_2.m4a",
+   "olivia/step_olivia_tile_3.m4a",
+   "olivia/step_olivia_tile_4.m4a",
+   "olivia/step_olivia_tile_5.m4a",
+   "olivia/step_olivia_tile_6.m4a"
+  ],
+  "seconds": 0.32
+ },
+ "step_olivia_stone": {
+  "loop": false,
+  "gain": 0.1119,
+  "bus": "sfx",
+  "files": [
+   "olivia/step_olivia_stone.m4a",
+   "olivia/step_olivia_stone_2.m4a",
+   "olivia/step_olivia_stone_3.m4a",
+   "olivia/step_olivia_stone_4.m4a",
+   "olivia/step_olivia_stone_5.m4a",
+   "olivia/step_olivia_stone_6.m4a"
+  ],
+  "seconds": 0.32
+ },
+ "olivia_tag": {
+  "loop": false,
+  "gain": 0.0542,
+  "bus": "sfx",
+  "files": [
+   "olivia/olivia_tag.m4a",
+   "olivia/olivia_tag_2.m4a",
+   "olivia/olivia_tag_3.m4a",
+   "olivia/olivia_tag_4.m4a"
+  ],
+  "seconds": 0.75
+ },
+ "olivia_sigh": {
+  "loop": false,
+  "gain": 0.1178,
+  "bus": "sfx",
+  "files": [
+   "olivia/olivia_sigh.m4a",
+   "olivia/olivia_sigh_2.m4a"
+  ],
+  "seconds": 1.5
+ }
+}

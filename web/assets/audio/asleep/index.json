@@ -1,0 +1,24 @@
+{
+ "mus_asleep": {
+  "loop": true,
+  "gain": 0.3563,
+  "bus": "music",
+  "files": [
+   "asleep/mus_asleep.m4a"
+  ],
+  "seconds": 96.0,
+  "loopStart": 0.25,
+  "loopEnd": 96.25
+ },
+ "mus_homeward": {
+  "loop": true,
+  "gain": 0.7675,
+  "bus": "music",
+  "files": [
+   "asleep/mus_homeward.m4a"
+  ],
+  "seconds": 100.0,
+  "loopStart": 0.25,
+  "loopEnd": 100.25
+ }
+}
